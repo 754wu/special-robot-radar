@@ -2,24 +2,24 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2491；出现一项或以上疑点：1078。
+总资源：2500；出现一项或以上疑点：1112。
 
 ## 分类数量
 
-- 感知建图与导航: 914
-- 小脑与运动控制: 729
-- 基础软件与系统: 266
-- 特种应用与产品: 200
-- 硬件与防爆: 198
-- 大脑与具身智能: 184
+- 感知建图与导航: 915
+- 小脑与运动控制: 722
+- 基础软件与系统: 268
+- 硬件与防爆: 206
+- 特种应用与产品: 204
+- 大脑与具身智能: 185
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 953
-- THIN_ABSTRACT: 185
-- HW_NO_EVIDENCE: 40
+- EXISTING_REVIEW: 991
+- THIN_ABSTRACT: 186
+- HW_NO_EVIDENCE: 42
 - SOFT_ALGORITHM: 18
-- HW_ALGORITHM: 7
+- HW_ALGORITHM: 8
 - BRAIN_POLICY_REVIEW: 5
 - BRAIN_CONTROL: 3
 - APP_ALGORITHM: 2
@@ -27,12 +27,12 @@
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（953 条）
+### EXISTING_REVIEW（991 条）
+- anubhav1772/LeggedRuntime | 当前：基础软件与系统 | 建议：待复核 | https://github.com/anubhav1772/LeggedRuntime
 - wei-hsuan-cheng/legged_robot_teleop | 当前：基础软件与系统 | 建议：待复核 | https://github.com/wei-hsuan-cheng/legged_robot_teleop
 - darshmenon/quadruped-robotics-stack | 当前：基础软件与系统 | 建议：待复核 | https://github.com/darshmenon/quadruped-robotics-stack
 - ROS 2 software update deployment survey (open results) | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/ros-2-software-update-deployment-survey-open-results/60320
 - GauthamCodes/coco-labs | 当前：基础软件与系统 | 建议：待复核 | https://github.com/GauthamCodes/coco-labs
-- anubhav1772/LeggedRuntime | 当前：基础软件与系统 | 建议：待复核 | https://github.com/anubhav1772/LeggedRuntime
 - Ujjawal122/Autonomous_Electrical_Substation_Thermal_Inspection_Robot- | 当前：感知建图与导航 | 建议：待复核 | https://github.com/Ujjawal122/Autonomous_Electrical_Substation_Thermal_Inspection_Robot-
 - BunkerXY/robot-stack-guide | 当前：基础软件与系统 | 建议：待复核 | https://github.com/BunkerXY/robot-stack-guide
 - valerieliang/rubble-rescue-quadruped | 当前：感知建图与导航 | 建议：待复核 | https://github.com/valerieliang/rubble-rescue-quadruped
@@ -40,7 +40,7 @@
 - CoTAMP: Cooperative Task and Motion Planning for Quadruped Robots with Large Language Models | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2611.33911
 - Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2611.34302
 - Geometric Acceleration Obstacles: Physical Boundary Structure and Affine Safety Certificates | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2611.34586
-### THIN_ABSTRACT（185 条）
+### THIN_ABSTRACT（186 条）
 - rajagopal95/bumpy_ws | 当前：基础软件与系统 | 建议：待复核 | https://github.com/rajagopal95/bumpy_ws
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - GH0ST9s/ros2-gazebo-differential-drive-robot | 当前：基础软件与系统 | 建议：待复核 | https://github.com/GH0ST9s/ros2-gazebo-differential-drive-robot
@@ -53,7 +53,7 @@
 - coverMoon/quadruped_control | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/coverMoon/quadruped_control
 - Gait-Aware Command Timing for Decentralized Quadruped Swarms | 当前：小脑与运动控制 | 建议：待复核 | https://doi.org/10.21203/rs.3.rs-11332226/v1
 - bell-ha/visually-impaired-navigation-robot | 当前：特种应用与产品 | 建议：待复核 | https://github.com/bell-ha/visually-impaired-navigation-robot
-### HW_NO_EVIDENCE（40 条）
+### HW_NO_EVIDENCE（42 条）
 - aghasalim/electroclimb | 当前：硬件与防爆 | 建议：待复核 | https://github.com/aghasalim/electroclimb
 - LuxTac: A Flexible, Scalable, and Open-Source Optical Taxel Array with Distributed Three-Axis Force Sensing for Tactile Robot Learning | 当前：硬件与防爆 | 建议：待复核 | https://arxiv.org/abs/2611.23575
 - Ace2932/fennec-portfolio | 当前：硬件与防爆 | 建议：待复核 | https://github.com/Ace2932/fennec-portfolio
@@ -79,7 +79,7 @@
 - Programming Quadruped Robots: A Survey of Locomotion, Control, and Perception | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://doi.org/10.47760/ijcsmc.2026.v15i05.018
 - Bridging the Indoor-Outdoor Gap: Cross-Technology Ranging for Seamless Robot Navigation | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://doi.org/10.48550/arxiv.2604.25541
 - Humanoid Locomotion and Manipulation: Current Progress and Challenges in Control, Planning, and Learning | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://doi.org/10.1109/tmech.2025.3579247
-### HW_ALGORITHM（7 条）
+### HW_ALGORITHM（8 条）
 - GLAMDRING: Gait Learning And Morphology co-Design via Reinforcement LearnING of CPGs | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.48550/arxiv.2609.19452
 - An Adaptive Mobility Architecture for Uneven Surface Navigation Using Rocker–Bogie Kinematic Structuring | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.64751/ajmimc.2026.v5.n2(1).pp86-94
 - Teleoperated Mobile Robot for Pesticide Spraying and Greenhouse Navigation: Numerical Analysis | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.58491/2735-4202.3519
@@ -87,6 +87,7 @@
 - Additively Manufactured Open-Source Quadruped Robots for Multi-Robot SLAM Applications | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.48550/arxiv.2410.00122
 - PaTS-Wheel: A Passively-Transformable Single-Part Wheel for Mobile Robot Navigation on Unstructured Terrain | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.1109/lra.2024.3389828
 - DeforMoBot: A Bio-Inspired Deformable Mobile Robot for Navigation Among Obstacles | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.1109/lra.2023.3273393
+- Research on the Design of Omni-Directional Mobile Robot for Sound Seeking, Positioning and Navigation | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.1109/incet57972.2023.10170055
 ### BRAIN_POLICY_REVIEW（5 条）
 - ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation | 当前：大脑与具身智能 | 建议：小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2610.34370
 - PointWalker: Mapless Quadruped Locomotion Directly From Raw LiDAR Point Clouds | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2610.15548
