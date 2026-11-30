@@ -2,23 +2,23 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2500；出现一项或以上疑点：1112。
+总资源：2523；出现一项或以上疑点：1125。
 
 ## 分类数量
 
-- 感知建图与导航: 915
-- 小脑与运动控制: 722
-- 基础软件与系统: 268
-- 硬件与防爆: 206
-- 特种应用与产品: 204
-- 大脑与具身智能: 185
+- 感知建图与导航: 910
+- 小脑与运动控制: 729
+- 基础软件与系统: 285
+- 特种应用与产品: 208
+- 硬件与防爆: 204
+- 大脑与具身智能: 187
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 991
+- EXISTING_REVIEW: 1005
 - THIN_ABSTRACT: 186
 - HW_NO_EVIDENCE: 42
-- SOFT_ALGORITHM: 18
+- SOFT_ALGORITHM: 19
 - HW_ALGORITHM: 8
 - BRAIN_POLICY_REVIEW: 5
 - BRAIN_CONTROL: 3
@@ -27,19 +27,19 @@
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（991 条）
-- anubhav1772/LeggedRuntime | 当前：基础软件与系统 | 建议：待复核 | https://github.com/anubhav1772/LeggedRuntime
-- wei-hsuan-cheng/legged_robot_teleop | 当前：基础软件与系统 | 建议：待复核 | https://github.com/wei-hsuan-cheng/legged_robot_teleop
-- darshmenon/quadruped-robotics-stack | 当前：基础软件与系统 | 建议：待复核 | https://github.com/darshmenon/quadruped-robotics-stack
-- ROS 2 software update deployment survey (open results) | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/ros-2-software-update-deployment-survey-open-results/60320
-- GauthamCodes/coco-labs | 当前：基础软件与系统 | 建议：待复核 | https://github.com/GauthamCodes/coco-labs
-- Ujjawal122/Autonomous_Electrical_Substation_Thermal_Inspection_Robot- | 当前：感知建图与导航 | 建议：待复核 | https://github.com/Ujjawal122/Autonomous_Electrical_Substation_Thermal_Inspection_Robot-
-- BunkerXY/robot-stack-guide | 当前：基础软件与系统 | 建议：待复核 | https://github.com/BunkerXY/robot-stack-guide
-- valerieliang/rubble-rescue-quadruped | 当前：感知建图与导航 | 建议：待复核 | https://github.com/valerieliang/rubble-rescue-quadruped
-- Autonomous Vineyard Exploration using LiDAR Sensing: A Field Evaluation on Legged-Wheeled Quadruped Robot | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2611.34246
-- CoTAMP: Cooperative Task and Motion Planning for Quadruped Robots with Large Language Models | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2611.33911
-- Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2611.34302
-- Geometric Acceleration Obstacles: Physical Boundary Structure and Affine Safety Certificates | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2611.34586
+### EXISTING_REVIEW（1005 条）
+- mertcookimg/robot-system-quest | 当前：基础软件与系统 | 建议：待复核 | https://github.com/mertcookimg/robot-system-quest
+- VizMini2: RViz and ROS 2 tools on your phone and PC, now open source, no account, no ads | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/vizmini2-rviz-and-ros-2-tools-on-your-phone-and-pc-now-open-source-no-account-no-ads/60414
+- RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2611.35798
+- FIDO the Robot Dog: Learning Dynamics Models via In-the-Wild Fetch | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2611.37297
+- RoboField: Unstructured Scene Generation and Task-Adaptive Simulation | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2611.36161
+- What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2611.35605
+- How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2611.37509
+- EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2611.35934
+- Cubic Doggo 14A Googboi: An open-source quadruped carrying an SO-101 arm | 当前：特种应用与产品 | 建议：待复核 | https://discourse.openrobotics.org/t/cubic-doggo-14a-googboi-an-open-source-quadruped-carrying-an-so-101-arm/60412
+- batchplan-ros update: workcell collisions, planner controls, and batchplan 0.15 | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/batchplan-ros-update-workcell-collisions-planner-controls-and-batchplan-0-15/60411
+- Free hands-on ROS 2 Jazzy course: from turtlesim to a MoveIt 2 pick-and-place (browser lab + real Jazzy) | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/free-hands-on-ros-2-jazzy-course-from-turtlesim-to-a-moveit-2-pick-and-place-browser-lab-real-jazzy/60409
+- ros2-snapshot: save the whole running ROS 2 graph to one YAML file and diff it later | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/ros2-snapshot-save-the-whole-running-ros-2-graph-to-one-yaml-file-and-diff-it-later/60403
 ### THIN_ABSTRACT（186 条）
 - rajagopal95/bumpy_ws | 当前：基础软件与系统 | 建议：待复核 | https://github.com/rajagopal95/bumpy_ws
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
@@ -66,9 +66,9 @@
 - A Soft Worm Robot for Sub-Centimeter Scale Pipeline Inspection | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.1109/lra.2026.3699247
 - A Reconfigured Wheel-Legged Robot for Enhanced Steering and Adaptability | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.1109/lra.2026.3688384
 - CAD-based Optimization of the Medium-sized Unmanned Ground Vehicle | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.18372/1990-5548.88.20978
-### SOFT_ALGORITHM（18 条）
+### SOFT_ALGORITHM（19 条）
 - iit-DLSLab/basic-locomotion-isaaclab | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://github.com/iit-DLSLab/basic-locomotion-isaaclab
-- VLAN: Vision-Language Accessible Navigation | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://arxiv.org/abs/2611.18346
+- VLAN: Vision-Language Accessible Navigation | 当前：基础软件与系统 | 建议：感知导航/小脑 | https://arxiv.org/abs/2611.18346
 - Beyond Infraction Scores: Failure-Boundary Profiles for Closed-Loop Evaluation of Driving and Robot Navigation Agents | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://arxiv.org/abs/2611.06453
 - Rendering-Free Event Frame Simulation for Fast Reinforcement Learning of Autonomous Robot Navigation | 当前：基础软件与系统 | 建议：感知导航/小脑 | https://arxiv.org/abs/2610.37543
 - Towards Reinforcement Learning for Space Robotics: Fast Training and Reliable Real-World Transfer | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://arxiv.org/abs/2610.24241

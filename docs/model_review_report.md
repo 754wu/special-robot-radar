@@ -2,127 +2,122 @@
 
 分类冲突时暂用模型类别并进入二次复核；分类一致则记录已审核、不再重复抽查。
 
-- 规则分类资源：2500
-- 具有当前分类版本模型建议：1444
-- 本次新增建议：83
-- 当日新增待复核候选：7
+- 规则分类资源：2523
+- 具有当前分类版本模型建议：1456
+- 本次新增建议：68
+- 当日新增待复核候选：19
 - 历史待复核候选：0
-- 本次应用审核建议：83
-- 本次新增独立审核事件：83
-- 累计历史审核事件（去重）：2911
-- 累计涉及不同资源：1853
-- 本次实际改变主分类：25
-- 本次API调用次数：31
-- 今日累计API调用次数（北京时间）：31/40
-- 今日P4抽查API调用次数（北京时间）：20/20
-- 本次理论最大审核数：93
-- 本次有效输出率：89.2%
+- 本次应用审核建议：68
+- 本次新增独立审核事件：68
+- 累计历史审核事件（去重）：2979
+- 累计涉及不同资源：1884
+- 本次实际改变主分类：19
+- 本次API调用次数：30
+- 今日累计API调用次数（北京时间）：30/40
+- 今日P4抽查API调用次数（北京时间）：7/20
+- 本次理论最大审核数：90
+- 本次有效输出率：75.6%
 - 固定免费模型：openrouter/free
-- 规则与模型主分类不一致：115
+- 规则与模型主分类不一致：110
 
 ## 失败原因统计
 
-- invalid_fields: 3
 - missing_or_invalid_batch_items: 1
-- output_truncated: 1
+- output_truncated: 5
 
 ## 安全诊断（不含模型原文）
 
 - {"error": "output_truncated", "shape": "empty", "length": 0, "finish_reason": "length", "served_model": "liquid/lfm-3-1.7b:free"}
+- {"error": "output_truncated", "shape": "empty", "length": 0, "finish_reason": "length", "served_model": "liquid/lfm-3-1.7b:free"}
+- {"error": "output_truncated", "shape": "empty", "length": 0, "finish_reason": "length", "served_model": "liquid/lfm-3-1.7b:free"}
+- {"error": "output_truncated", "shape": "empty", "length": 0, "finish_reason": "length", "served_model": "liquid/lfm-3-1.7b:free"}
+- {"error": "output_truncated", "shape": "empty", "length": 0, "finish_reason": "length", "served_model": "liquid/lfm-3-1.7b:free"}
 
 ## 本次分类修改
 
-- Kitjesen/thunder_rl_lab: 小脑与运动控制 -> 小脑与运动控制
-- santi-bnt/EWOK: 小脑与运动控制 -> 特种应用与产品
-- Kitjesen/lope_rl_lab: 小脑与运动控制 -> 小脑与运动控制
-- HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots: 感知建图与导航 -> 感知建图与导航
-- aghasalim/electroclimb: 硬件与防爆 -> 硬件与防爆
-- A ROS2 based Human-In-The-Loop Framework for UAV Search and Rescue Operations: 特种应用与产品 -> 基础软件与系统
-- Feedback Completion Certificates for Repeated Dwell Tasks with Time Windows: 感知建图与导航 -> 小脑与运动控制
-- EgoStudy: How Does Scaling Egocentric Data Affect VLA and WAM Pretraining?: 大脑与具身智能 -> 小脑与运动控制
-- Value function based Reward shaping for safety in quadrupeds: 小脑与运动控制 -> 小脑与运动控制
-- [Release Announcement] BTick – New Release for ROS2: 基础软件与系统 -> 基础软件与系统
-- TacHOI: Contact-Aware Object Reconstruction and Tracking for Egocentric Videos: 感知建图与导航 -> 感知建图与导航
-- Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies: 大脑与具身智能 -> 大脑与具身智能
-- Proprioceptive Simultaneous Base and Terrain Elevation Estimation for Legged Robot Locomotion: 小脑与运动控制 -> 小脑与运动控制
-- DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play: 小脑与运动控制 -> 小脑与运动控制
-- CADENCE: Learning Acyclic Gaits for Model-Based Quadruped Locomotion: 小脑与运动控制 -> 小脑与运动控制
-- Entropy-controlled intrinsic-motivation reinforcement learning for quadruped robot locomotion in complex terrains: 小脑与运动控制 -> 小脑与运动控制
-- Anyone used an AI mobile app builder to make a robot control interface?: 小脑与运动控制 -> 基础软件与系统
-- Dexterous Robot Manipulation from Human Demonstrations via Contact-Anchored Retargeting and Residual Policy Learning: 小脑与运动控制 -> 小脑与运动控制
-- TRIAGE: Efficient Vision-Language-Action Inference Needs Both Reuse and Pruning: 大脑与具身智能 -> 大脑与具身智能
-- PAKE: Learning Whole-Body Loco-Manipulation With Partial Kinematic Embeddings: 小脑与运动控制 -> 小脑与运动控制
-- Hybrid optimization of multimodal SLAM for underground robots with seismic vibration geomagnetic and tactile sensing: 感知建图与导航 -> 感知建图与导航
-- Mind the Phase: Effective Rank and Representation Health in Legged Locomotion: 小脑与运动控制 -> 小脑与运动控制
-- CoSMO: Conformal Semantic Mapping for Open-World Safe Robot Navigation: 感知建图与导航 -> 感知建图与导航
-- Teaching a Robot Dog New Tricks: Diverse Quadruped Skills via Combined Reinforcement and Imitation Learning with Adversarial Task Selection: 小脑与运动控制 -> 小脑与运动控制
-- Humanoid Rickshaw Pulling: Whole-Body Locomotion under Coupled Wheeled Loads: 小脑与运动控制 -> 小脑与运动控制
-- ASENA: Self-evolving Agents for Embodied Navigation: 大脑与具身智能 -> 大脑与具身智能
-- Quadruped Obstacle Avoidance and Footstep Planning With Distributed Low-Cost Time-of-Flight Sensors: 小脑与运动控制 -> 感知建图与导航
-- From LLM-Generated Specifications to Learned Quadruped Locomotion: 小脑与运动控制 -> 小脑与运动控制
-- End-to-End Control of a Quadruped Robot Using Deep Reinforcement Learning: 小脑与运动控制 -> 小脑与运动控制
-- Strengthening Multi-Robot Systems for Search and Rescue: Co-Designing Robotics and Communications Toward 6G: 感知建图与导航 -> 特种应用与产品
-- Experimental Assessment of the Performance of the Snake Robot: 特种应用与产品 -> 硬件与防爆
-- Robot Squid Game: Quadrupedal Locomotion for Traversing Narrow Tunnels: 小脑与运动控制 -> 小脑与运动控制
-- Rid-slam: a robust illumination-and-dynamics-aware RGB-D SLAM framework for indoor environments: 感知建图与导航 -> 感知建图与导航
-- A Research on Fire GSM Service Robot: 特种应用与产品 -> 特种应用与产品
-- Modular Reinforcement Learning For Cooperative Swarms: 小脑与运动控制 -> 大脑与具身智能
-- A Comprehensive Study on UGV’s with Future Applications in Space and Agriculture: 基础软件与系统 -> 特种应用与产品
-- Tegotae -based feedback in CPGs enhances roller skating performance in quadruped locomotion: 小脑与运动控制 -> 小脑与运动控制
-- GTS-SLAM: A Tightly-Coupled GICP and 3D Gaussian Splatting Framework for Robust Dense SLAM in Underground Mines: 感知建图与导航 -> 感知建图与导航
-- Implementation Of Legged Robot Control With Pixy Camera Module Through Image Processing Technique: 小脑与运动控制 -> 感知建图与导航
-- Design and analysis of a spherical wheel-legged hybrid robot with leg adjustment modules for enhanced locomotion performance: 小脑与运动控制 -> 硬件与防爆
-- Autonomous Navigation in Large‐Scale Underground Environments Based on a Purely Topological Understanding of Tunnel Networks: 感知建图与导航 -> 感知建图与导航
-- Research on Gait Planning for Wind Turbine Blade Climbing Robots Based on Variable-Cell Mechanisms: 小脑与运动控制 -> 硬件与防爆
-- Implementation of autonomous firefighting robot for real-time fire detection and suppression: 感知建图与导航 -> 特种应用与产品
-- Performance Evaluation of LiDAR and Ultrasonic Sensors in Autonomous Mobile Robot Navigation: 感知建图与导航 -> 感知建图与导航
-- AMBUSH: Collaborative Capture in Complex Environments With Neural Acceleration: 小脑与运动控制 -> 大脑与具身智能
-- Quadruped Robot-Based Fire Surveillance and 3-D Localization for Structurally Complex Ship Engine Rooms: 感知建图与导航 -> 感知建图与导航
-- AI-Driven Visual Navigation for Smart Lab Tour Guide Robot: 感知建图与导航 -> 感知建图与导航
-- Application of Navigation Path Planning and Trajectory Tracking Control Methods for Agricultural Robots: 感知建图与导航 -> 感知建图与导航
-- Imitation learning for legged robot locomotion: a survey: 小脑与运动控制 -> 感知建图与导航
-- From Earthworms to Robotics: A Review of Worm-Like Locomotion Systems: 小脑与运动控制 -> 小脑与运动控制
-- Spatial multi-locomotion tensegrity mobile robot with modular design: 小脑与运动控制 -> 硬件与防爆
-- Design and Simulation of Path Planning for a Quadruped Robot Leg: 感知建图与导航 -> 小脑与运动控制
-- A Full Overview of Visual SLAM Algorithms: 感知建图与导航 -> 感知建图与导航
-- Design and implementation of two-wheeled self-balancing mobile robot control system based on STM32-MAT and Android: 小脑与运动控制 -> 小脑与运动控制
-- Multi-Loco: Unifying Multi-Embodiment Legged Locomotion via Reinforcement Learning Augmented Diffusion: 小脑与运动控制 -> 小脑与运动控制
-- Design and Analysis of an Adaptable Wheeled-Legged Robot for Vertical Locomotion: 小脑与运动控制 -> 硬件与防爆
-- Preliminary Evaluation of Visual Odometry and Wheel Encoder Trajectories for Mobile Robot Navigation: 感知建图与导航 -> 感知建图与导航
-- FlyingDog: design and implementation of a quadruped robot with flight capability: 硬件与防爆 -> 硬件与防爆
-- TidyBot++: An Open-Source Holonomic Mobile Manipulator for Robot Learning: 小脑与运动控制 -> 硬件与防爆
-- Low-cost multi-sensing fire-fighting robot with obstacle avoidance mechanism: 感知建图与导航 -> 特种应用与产品
-- Research on Motion Control of Wheel-Legged Robot Based on ASMC and LQR: 小脑与运动控制 -> 小脑与运动控制
-- Using the set of informative features of a binding object to construct a decision function by the system of technical vision when localizing mobile robots: 感知建图与导航 -> 感知建图与导航
-- Trotting Gait Optimization Method for a Quadruped Robot: 小脑与运动控制 -> 小脑与运动控制
-- QuadrupedGPT: Towards a Versatile Quadruped Agent in Open-ended Worlds: 大脑与具身智能 -> 大脑与具身智能
-- MAS-DSO: Advancing Direct Sparse Odometry With Multi-Attention Saliency: 感知建图与导航 -> 感知建图与导航
-- Motion Control of a Hybrid Quadruped-Quadrotor Robot: 小脑与运动控制 -> 小脑与运动控制
-- Simultaneous Localization and Mapping of a Mobile Robot With Stereo Camera Using ORB Features: 感知建图与导航 -> 感知建图与导航
-- Integrate Large Language Models (LLMs) with Computer Vision in the Field of Robotics for Computer Vision Image Processing, Simultaneous Localization and Mapping and to Prevent/Secure Robot Malfunctions: 感知建图与导航 -> 感知建图与导航
-- Inspection Robot Navigation Based on Improved TD3 Algorithm: 小脑与运动控制 -> 小脑与运动控制
-- An image enhancement method for cable tunnel inspection robot: 感知建图与导航 -> 基础软件与系统
-- Research on the Design and Gait Planning of a Hexapod Robot Based on Improved Triangular Gait for Lunar Exploration: 硬件与防爆 -> 硬件与防爆
-- Slip considered path planning of a novel angled-spoke based robot in a terrain mixture of granular media and rigid support: 感知建图与导航 -> 感知建图与导航
-- Adaptive walking control for quadruped robot by using oscillation patterns: 小脑与运动控制 -> 小脑与运动控制
-- Pose-graph underwater Simultaneous Localization And Mapping for autonomous monitoring by means of optical and acoustic sensors: 感知建图与导航 -> 感知建图与导航
-- Controlling the Solo12 quadruped robot with deep reinforcement learning: 小脑与运动控制 -> 小脑与运动控制
-- TOWARDS EFFECTIVE STRATEGIES FOR MOBILE ROBOT USING REINFORCEMENT LEARNING AND GRAPH ALGORITHMS: 小脑与运动控制 -> 感知建图与导航
-- Research on the Design of Omni-Directional Mobile Robot for Sound Seeking, Positioning and Navigation: 感知建图与导航 -> 硬件与防爆
-- Design and Implementation of ROS-based 5G Operation and Maintenance Center Inspection Robot Navigation System: 感知建图与导航 -> 感知建图与导航
-- Towards Collaborative Simultaneous Localization and Mapping: A Survey of the Current Research Landscape: 感知建图与导航 -> 感知建图与导航
-- Configuration Design and Gait Analysis of Wheel-Legged Mobile Robot Based on the Rubik’s Cube Mechanism: 小脑与运动控制 -> 硬件与防爆
-- 2D Topological Map Building by UAVs for Ground Robot Navigation: 感知建图与导航 -> 感知建图与导航
-- 3D Point Cloud Reconstruction and SLAM as an Input: 感知建图与导航 -> 感知建图与导航
-- Accurate and Robust Object SLAM With 3D Quadric Landmark Reconstruction in Outdoors: 感知建图与导航 -> 感知建图与导航
+- mertcookimg/robot-system-quest: 特种应用与产品 -> 基础软件与系统
+- VizMini2: RViz and ROS 2 tools on your phone and PC, now open source, no account, no ads: 基础软件与系统 -> 基础软件与系统
+- LocoSusp: Learning Virtual Suspension for Stable Wheeled-Legged Mobile Platforms: 小脑与运动控制 -> 小脑与运动控制
+- FIDO the Robot Dog: Learning Dynamics Models via In-the-Wild Fetch: 特种应用与产品 -> 基础软件与系统
+- What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models: 大脑与具身智能 -> 基础软件与系统
+- How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents: 大脑与具身智能 -> 基础软件与系统
+- Training Humans to Teach Robots: Upskilling, Transfer and Retention of Visuomotor Demonstration Skills: 小脑与运动控制 -> 小脑与运动控制
+- Cubic Doggo 14A Googboi: An open-source quadruped carrying an SO-101 arm: 特种应用与产品 -> 特种应用与产品
+- batchplan-ros update: workcell collisions, planner controls, and batchplan 0.15: 特种应用与产品 -> 基础软件与系统
+- Free hands-on ROS 2 Jazzy course: from turtlesim to a MoveIt 2 pick-and-place (browser lab + real Jazzy): 基础软件与系统 -> 基础软件与系统
+- ros2-snapshot: save the whole running ROS 2 graph to one YAML file and diff it later: 基础软件与系统 -> 基础软件与系统
+- Introducing SensorScope – An Open-Source ROS 2 Jazzy Project: 基础软件与系统 -> 基础软件与系统
+- robot-tokens: a token wallet and spending cap for robot planners (ROS 2, Nav2, and MoveIt 2 adapters): 基础软件与系统 -> 基础软件与系统
+- AGROS: An Integrated Multimodal AI Framework for Autonomous Navigation, Robotic Manipulation, and Intelligent Task Automation: 小脑与运动控制 -> 特种应用与产品
+- PatriotRobot/robot-stack-guide: 特种应用与产品 -> 基础软件与系统
+- Seeing to Drive on a Single Board: Attention-Free Depth for Onboard Robot Navigation: 感知建图与导航 -> 感知建图与导航
+- ObsBridge: Observation-Grounded Conditioning for Ego Trajectory Prediction: 感知建图与导航 -> 感知建图与导航
+- Technical Co-Founder (ROS 2 / PX4 / Swarm Autonomy) — Validated Defense-Tech Pipeline: 大脑与具身智能 -> 基础软件与系统
+- Ramp Autonomy: a ROS 2 / Gazebo stack for ramp ascent and descent on a loaded AMR: 感知建图与导航 -> 基础软件与系统
+- Recent advances in multi-agent human trajectory prediction: A comprehensive review: 基础软件与系统 -> 大脑与具身智能
+- Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation: 大脑与具身智能 -> 大脑与具身智能
+- ButIAmCreep/x30-supermimic-locomotion: 小脑与运动控制 -> 小脑与运动控制
+- VLAN: Vision-Language Accessible Navigation: 基础软件与系统 -> 基础软件与系统
+- eSharp: Diffusion-based Sharp Monocular Metric Event-to-Depth Estimation: 感知建图与导航 -> 感知建图与导航
+- Environmental Perception and Sensing Systems for Intelligent Control: Multi-sensor Fusion and Closed-Loop Control Methods: 小脑与运动控制 -> 感知建图与导航
+- Acoustic–Visual Sensor Fusion for Robot Localization in Buried Pipes: 感知建图与导航 -> 感知建图与导航
+- Hilti-Trimble-Oxford Dataset: 360 Visual-Inertial Benchmark with Floor Plan Priors for SLAM and Localization: 基础软件与系统 -> 基础软件与系统
+- BubbleCBF: Constructive Safety for Second-Order Systems and Application to Autonomous Robot Navigation in Unknown Environments: 感知建图与导航 -> 小脑与运动控制
+- Actuator Reality Shaping for Zero-Shot Sim-to-Real Robot Learning: 小脑与运动控制 -> 小脑与运动控制
+- Autonomous Navigation of a Mobile Robot in a Known Map with Dynamic Obstacles: 感知建图与导航 -> 感知建图与导航
+- LiDAR-Based Indoor Navigation Robot for Search and Rescue (SAR): 感知建图与导航 -> 感知建图与导航
+- Dynamic Policy Learning for Legged Robot With Simplified Model Pretraining and Model-Homotopy-Inspired Transfer: 小脑与运动控制 -> 小脑与运动控制
+- An Adaptive Mobility Architecture for Uneven Surface Navigation Using Rocker–Bogie Kinematic Structuring: 硬件与防爆 -> 硬件与防爆
+- AI-Assisted IoT Firefighting Robot for Intelligent Fire Detection and Real-Time Response: 感知建图与导航 -> 特种应用与产品
+- Robust robotic exploration and mapping using generative occupancy map synthesis: 感知建图与导航 -> 感知建图与导航
+- Adaptive mapless mobile robot navigation using deep reinforcement learning based improved TD3 algorithm: 感知建图与导航 -> 感知建图与导航
+- Design and Implementation of a Servo-Actuated Quadruped Robot with Optimized Locomotion Control: 硬件与防爆 -> 小脑与运动控制
+- An Improved DHA Star and ADA-DWA Fusion Algorithm for Robot Path Planning: 感知建图与导航 -> 感知建图与导航
+- DEVELOPMENT OF THE NAVIGATION SYSTEM OF AN AUTONOMOUS MOBILE ROBOT USING ROS 2: 感知建图与导航 -> 基础软件与系统
+- Balance Control Method for Bipedal Wheel-Legged Robots Based on Friction Feedforward Linear Quadratic Regulator: 小脑与运动控制 -> 小脑与运动控制
+- Air-Ground Collaborative Robots for Fire and Rescue Missions: A Survey from the Mapping and Navigation Perspective: 感知建图与导航 -> 感知建图与导航
+- Latissimus-dorsi-inspired wire mechanism for improving energy efficiency of quadruped robot locomotion: 硬件与防爆 -> 小脑与运动控制
+- FusionPortableV2: A unified multi-sensor dataset for generalized SLAM across diverse platforms and scalable environments: 基础软件与系统 -> 基础软件与系统
+- Quadruped Robot Mastering Obstacle Avoidance: Integrating Perception and Decision-making: 感知建图与导航 -> 感知建图与导航
+- A review of advanced techniques in simultaneous localization and mapping: 感知建图与导航 -> 感知建图与导航
+- Modeling multi-legged robot locomotion with slipping and its experimental validation: 小脑与运动控制 -> 小脑与运动控制
+- Robust Prescribed-Time Predictive Control for Mobile Robot Navigation: 小脑与运动控制 -> 感知建图与导航
+- Dynamic simultaneous localization and mapping based on object tracking in occluded environment: 感知建图与导航 -> 感知建图与导航
+- Quadruped Robot Locomotion Control Using Reinforcement Learning: 小脑与运动控制 -> 小脑与运动控制
+- Another Mechanism for Gait Generation: Mechanical Stabilization Can Spontaneously Realize Walking in a Two-Legged Robot: 硬件与防爆 -> 硬件与防爆
+- DN-SLAM: A Visual SLAM With ORB Features and NeRF Mapping in Dynamic Environments: 感知建图与导航 -> 感知建图与导航
+- RF-SLAM: UHF-RFID Based Simultaneous Tags Mapping and Robot Localization Algorithm for Smart Warehouse Position Service: 感知建图与导航 -> 感知建图与导航
+- Modelling and Simulation of Semi-Autonomous Cars Undercarriage Cleaning Mobile Robot: 感知建图与导航 -> 特种应用与产品
+- Assistive Mobile Robot Navigation and Localization using FastSLAM Algorithm: 感知建图与导航 -> 感知建图与导航
+- A REVIEW OF METHODOLOGIES FOR PATH PLANNING AND OPTIMIZATION OF MOBILE ROBOTS: 感知建图与导航 -> 感知建图与导航
+- SLAM based vision self-navigation robot with RTAB-MAP algorithm: 感知建图与导航 -> 感知建图与导航
+- On Legible and Predictable Robot Navigation in Multi-Agent Environments: 感知建图与导航 -> 感知建图与导航
+- Development of a Spherical Shell Robot with Rolling and Legged Locomotion: 硬件与防爆 -> 硬件与防爆
+- Robot Navigation in Complex Workspaces Using Conformal Navigation Transformations: 感知建图与导航 -> 感知建图与导航
+- Path Planning of Mobile Robot Based on Multi-agent: 感知建图与导航 -> 感知建图与导航
+- Design and Analysis of Mini Fire Fighting Robot: 特种应用与产品 -> 硬件与防爆
+- An Improved Simultaneous Localization and Mapping Method Base on LeGO-LOAM and Motion Compensation: 感知建图与导航 -> 感知建图与导航
+- Locomotion of Underwater Quadruped Robot Based on Ground Reaction Force Optimization: 小脑与运动控制 -> 小脑与运动控制
+- Online Path Planning of Mobile Robots Based on African Vultures Optimization Algorithm in Unknown Environments: 感知建图与导航 -> 感知建图与导航
+- Water Surface Walking and Gait Efficiency Analysis of Legged Locomotion Robot Equipped with Floats on Feet: 小脑与运动控制 -> 小脑与运动控制
+- Concurrent Training of a Control Policy and a State Estimator for Dynamic and Robust Legged Locomotion: 小脑与运动控制 -> 小脑与运动控制
+- Machine learning for robot locomotion: Grounded simulation learning and adaptive planner parameter learning: 小脑与运动控制 -> 小脑与运动控制
+- Robust Vision-Aided Inertial Navigation System for Protection Against Ego-Motion Uncertainty of Unmanned Ground Vehicle: 感知建图与导航 -> 感知建图与导航
 
 ## 分类冲突（前80条）
 
-- santi-bnt/EWOK | 规则：特种应用与产品 | 模型：特种应用与产品 | 理由：3D打印四足机器人硬件平台的设计与集成，包含NXP FRDM-KL25Z和ESP32控制器，旨在提供物理 locomotion 与丰富的交互功能，实现产品级工程成果。 | https://github.com/santi-bnt/EWOK
+- mertcookimg/robot-system-quest | 规则：基础软件与系统 | 模型：基础软件与系统 | 理由：仅称ROS 2游戏化课程，未说明可复用软件、仿真或数据集交付物 | https://github.com/mertcookimg/robot-system-quest
+- FIDO the Robot Dog: Learning Dynamics Models via In-the-Wild Fetch | 规则：基础软件与系统 | 模型：基础软件与系统 | 理由：提出全新数据收集方法为学习动力学提供关键支撑 | https://arxiv.org/abs/2611.37297
+- What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models | 规则：基础软件与系统 | 模型：基础软件与系统 | 理由：本文为迁移学习综述与分类学，未提供机器人系统或模型等明确主贡献，类别难以确定。 | https://arxiv.org/abs/2611.35605
+- How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents | 规则：基础软件与系统 | 模型：基础软件与系统 | 理由：未明确提出新算法或软件工具仅对已有基准进行度量 | https://arxiv.org/abs/2611.37509
+- batchplan-ros update: workcell collisions, planner controls, and batchplan 0.15 | 规则：基础软件与系统 | 模型：基础软件与系统 | 理由：更新batchplan-ros并提供新增技能，属ROS2运动规划软件交付物 | https://discourse.openrobotics.org/t/batchplan-ros-update-workcell-collisions-planner-controls-and-batchplan-0-15/60411
 - Ryon-droid/Climber_legged_rl | 规则：小脑与运动控制 | 模型：基础软件与系统 | 理由：提供可迁移的机器人RL工作空间、模型和部署规划，属于软件系统交付物 | https://github.com/Ryon-droid/Climber_legged_rl
-- A ROS2 based Human-In-The-Loop Framework for UAV Search and Rescue Operations | 规则：基础软件与系统 | 模型：基础软件与系统 | 理由：基于ROS2的UAV搜救人机交互框架与手势导航 | https://arxiv.org/abs/2611.29507
-- Feedback Completion Certificates for Repeated Dwell Tasks with Time Windows | 规则：小脑与运动控制 | 模型：小脑与运动控制 | 理由：提出带时间窗反馈控制器的状态保留与分支运动原语策略恢复方法。 | https://arxiv.org/abs/2611.29525
-- EgoStudy: How Does Scaling Egocentric Data Affect VLA and WAM Pretraining? | 规则：小脑与运动控制 | 模型：小脑与运动控制 | 理由：系统研究自我中心数据规模对VLA/WAM预训练及机器人动作预测的影响。 | https://arxiv.org/abs/2611.30490
+- AGROS: An Integrated Multimodal AI Framework for Autonomous Navigation, Robotic Manipulation, and Intelligent Task Automation | 规则：特种应用与产品 | 模型：特种应用与产品 | 理由：AGROS集成ROS2、SLAM与Nav2导航，构建住宅任务自动化机器人系统。 | https://doi.org/10.26434/chemrxiv.15012903/v1
+- PatriotRobot/robot-stack-guide | 规则：基础软件与系统 | 模型：基础软件与系统 | 理由：仅为机器人栈链接指南，未提出可复用中间件、仿真器或基准 | https://github.com/PatriotRobot/robot-stack-guide
+- Technical Co-Founder (ROS 2 / PX4 / Swarm Autonomy) — Validated Defense-Tech Pipeline | 规则：基础软件与系统 | 模型：基础软件与系统 | 理由：提出面向防务的去中心化指挥控制架构，属基础软件与系统新成果 | https://discourse.openrobotics.org/t/technical-co-founder-ros-2-px4-swarm-autonomy-validated-defense-tech-pipeline/60235
+- Ramp Autonomy: a ROS 2 / Gazebo stack for ramp ascent and descent on a loaded AMR | 规则：基础软件与系统 | 模型：基础软件与系统 | 理由：提供坡道验证的导航软件堆栈，属基础软件与系统 | https://discourse.openrobotics.org/t/ramp-autonomy-a-ros-2-gazebo-stack-for-ramp-ascent-and-descent-on-a-loaded-amr/60220
+- A ROS2 based Human-In-The-Loop Framework for UAV Search and Rescue Operations | 规则：基础软件与系统 | 模型：特种应用与产品 | 理由：提出基于ROS2的人机回环框架，将手势转为UAV导航指令，用于搜救。 | https://arxiv.org/abs/2611.29507
+- Recent advances in multi-agent human trajectory prediction: A comprehensive review | 规则：大脑与具身智能 | 模型：大脑与具身智能 | 理由：系统性综述现有多智能体轨迹预测方法并分析挑战 | https://doi.org/10.1177/02783649261505482
 - What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation | 规则：大脑与具身智能 | 模型：感知建图与导航 | 理由：H2E以LLM规划师会话蒸馏冻结VLA，测试时仅用VLA执行具身导航 | https://arxiv.org/abs/2611.16246
 - xvcenh/wheel-leg | 规则：特种应用与产品 | 模型：基础软件与系统 | 理由：提供了从固件、CAN总线、ROS2到Web仪表盘的完整遥测软件栈。 | https://github.com/xvcenh/wheel-leg
 - DoF-Query Transformer for Adaptive Fusion of Egocentric Vision and Forearm HD-sEMG in Continuous Hand Kinematics | 规则：感知建图与导航 | 模型：大脑与具身智能 | 理由：提出基于ViT和EMG的DoF查询融合解码器，实现20个手关节角度的连续回归 | https://arxiv.org/abs/2611.20196
@@ -130,8 +125,8 @@
 - Quadruped Agile Locomotion: Sparsely Gated Mixture of Experts with Visual Input | 规则：小脑与运动控制 | 模型：大脑与具身智能 | 理由：提出稀疏门控混合专家视觉敏捷运动策略提升 | https://arxiv.org/abs/2604.19344
 - Q-OIL: Optimistic Exploration in Learning from Human Interventions | 规则：小脑与运动控制 | 模型：基础软件与系统 | 理由：基于人类干预进度模型的机器人学习基准测试，类别界定需谨慎 | https://arxiv.org/abs/2611.08576
 - GigaBrain-WBC-0.5: A Behavior World Model for Robust Humanoid Whole-Body Tracking with Environment Interaction | 规则：大脑与具身智能 | 模型：小脑与运动控制 | 理由：行为世界模型联合预测动作状态与行为分布，用于人形全身复杂地形跟踪控制。 | https://arxiv.org/abs/2608.18234
-- Anyone used an AI mobile app builder to make a robot control interface? | 规则：基础软件与系统 | 模型：基础软件与系统 | 理由：未提出新方法或交付物，仅询问生成式应用连接ROS | https://discourse.openrobotics.org/t/anyone-used-an-ai-mobile-app-builder-to-make-a-robot-control-interface/59537
 - WayTrace: A Map-to-Language-to-Trace Hierarchy for Embodied Urban Navigation | 规则：感知建图与导航 | 模型：大脑与具身智能 | 理由：整合地图指令、语言理解与轨迹预测，实现城市环境中的语言指令导航与执行 | https://arxiv.org/abs/2611.05129
+- Environmental Perception and Sensing Systems for Intelligent Control: Multi-sensor Fusion and Closed-Loop Control Methods | 规则：感知建图与导航 | 模型：感知建图与导航 | 理由：标题兼顾感知融合与闭环控制，摘要被截断，两类贡献难以确定主次，需进一步审阅。 | https://doi.org/10.54254/2755-2721/2026.38485
 - Semantically Adaptive Control Barrier Functions with Vision-Language Models for Real-Time Robot Navigation | 规则：感知建图与导航 | 模型：小脑与运动控制 | 理由：提出基于视觉语言模型语义自适应控制约束实时导航安全 | https://arxiv.org/abs/2603.21142
 - Keeping the Franka Emika Panda alive: a ROS 2 stack with a reliable position interface | 规则：基础软件与系统 | 模型：小脑与运动控制 | 理由：异步硬件接口解决位置控制抖动，属低层执行创新 | https://arxiv.org/abs/2608.19740
 - Information-Driven Collaborative Autonomy for Heterogeneous UAV/UGV Teams | 规则：感知建图与导航 | 模型：大脑与具身智能 | 理由：基于ergodic control和贝叶斯多伯努利近似的协同自主框架. | https://arxiv.org/abs/2610.39379
@@ -146,6 +141,7 @@
 - Training in Deployment: Human-in-the-loop Online Post-Training for Robot Manipulation | 规则：小脑与运动控制 | 模型：大脑与具身智能 | 理由：具身基础模型在线人在回合后训练框架TIDE，通过证明条件监督学习实现适配 | https://arxiv.org/abs/2610.29264
 - Upcoming ROS 2 Workshop: Building AI Robots with Vision-Language Models and ROS 2 | 规则：基础软件与系统 | 模型：大脑与具身智能 | 理由：研讨会通知，未展示具体的研究输出、算法或系统设计，仅为主题活动预告。 | https://discourse.openrobotics.org/t/upcoming-ros-2-workshop-building-ai-robots-with-vision-language-models-and-ros-2/59032
 - SOMA: Stack-of-Objects Manipulation using a Quadruped Robot | 规则：小脑与运动控制 | 模型：大脑与具身智能 | 理由：提出全身非手取堆叠强化学习框架与三维推进策略 | https://arxiv.org/abs/2610.20968
+- BubbleCBF: Constructive Safety for Second-Order Systems and Application to Autonomous Robot Navigation in Unknown Environments | 规则：小脑与运动控制 | 模型：小脑与运动控制 | 理由：提出基于气泡构造的二阶安全CBF及速度依赖二次规划安全滤波 | https://arxiv.org/abs/2610.20895
 - Cross-Embodiment Causal Transfer from Human Videos to Robot Manipulation | 规则：小脑与运动控制 | 模型：大脑与具身智能 | 理由：提出CBST方法，实现人类视频到机器人操作的跨形态因果知识迁移并分析了子任务转移中的因果依赖关系 | https://arxiv.org/abs/2610.21798
 - System design of the Ultra Mobility Vehicle: A driving, balancing, and jumping bicycle robot | 规则：硬件与防爆 | 模型：小脑与运动控制 | 理由：通过模拟驱动优化设计空间链路，结合深度RL实现多样运动行为的零-shot转移 | https://doi.org/10.1126/scirobotics.aed3627
 - TRACE: Efficient Transfer Learning for Neural Whole-Body Control Across Humanoid Embodiments | 规则：小脑与运动控制 | 模型：大脑与具身智能 | 理由：利用编码器蒸馏与低秩强化学习实现预训练运动模型的跨具身高效适应 | https://doi.org/10.48550/arxiv.2610.17999
@@ -154,47 +150,39 @@
 - Deep Reinforcement Learning for Autonomous Robotic Systems: A Review of Adaptive Navigation, Motion Planning, And Real-Time Control | 规则：感知建图与导航 | 模型：大脑与具身智能 | 理由：综述DRL在自主机器人导航、运动规划等方面的方法，未提出具体新方法 | https://doi.org/10.55640/ijidml-v03i09-04
 - RegenHarness: A Robot Agent Harness with Evidence-Gated Recursive Self-Improvement | 规则：大脑与具身智能 | 模型：基础软件与系统 | 理由：提出证据门控递归自我改进的机器人代理框架，实现任务规划到技能执行的闭环 | http://arxiv.org/abs/2609.27612v1
 - MimicAgent: Quadruped Skills via Prompt-to-Trajectory Generation | 规则：小脑与运动控制 | 模型：大脑与具身智能 | 理由：提示到轨迹生成框架实现四足机器人动态技能学习。 | https://doi.org/10.48550/arxiv.2609.24145
-- Quadruped Obstacle Avoidance and Footstep Planning With Distributed Low-Cost Time-of-Flight Sensors | 规则：感知建图与导航 | 模型：感知建图与导航 | 理由：提出分布式低成本ToF传感器架构，实现近场地形映射与障碍避免，提升感知建图能力 | https://doi.org/10.1109/lra.2026.3732834
 - Vision‐Language‐Action Models for Embodied Artificial Intelligence: A Comprehensive Survey | 规则：大脑与具身智能 | 模型：基础软件与系统 | 理由：论文核心贡献为VLA模型综述，属文献综述而非技术创新 | https://doi.org/10.1002/rob.70340
 - Efficient Ripeness Monitoring in Open-Facility Environments Using a Quadruped Robot and Panoramic AI Recognition | 规则：感知建图与导航 | 模型：特种应用与产品 | 理由：交付自主巡检型轮腿四足番茄成熟度监测系统，并完成商业温室部署验证 | https://doi.org/10.20944/preprints202608.0999.v1
 - Vision-Language-Action and Vision Language Models for Robot Manipulation: A Comprehensive Review Towards Real-World Applications | 规则：大脑与具身智能 | 模型：基础软件与系统 | 理由：综述论文仅提供分类分析，无新模型或系统交付 | https://doi.org/10.20944/preprints202606.0400.v1
-- Strengthening Multi-Robot Systems for Search and Rescue: Co-Designing Robotics and Communications Toward 6G | 规则：特种应用与产品 | 模型：特种应用与产品 | 理由：多机器人搜救协同系统现场验证部署集成通信与边缘计算 | https://doi.org/10.1109/mcomstd.2026.3678471
 - Deep Reinforcement Learning for Mobile Robot Navigation in Indoor Environments | 规则：感知建图与导航 | 模型：小脑与运动控制 | 理由：深度强化学习用于室内移动机器人导航，提出了深度强化学习方法实现室内环境下的自主导航决策 | https://doi.org/10.1109/raiie70320.2026.11566902
-- Experimental Assessment of the Performance of the Snake Robot | 规则：硬件与防爆 | 模型：硬件与防爆 | 理由：设计并实验测定了三种不同尺寸的气动执行器的压力弯曲角度和压力施加力关系 | https://doi.org/10.25130/tjes.33.1.23
-- Modular Reinforcement Learning For Cooperative Swarms | 规则：大脑与具身智能 | 模型：大脑与具身智能 | 理由：提出模块化空间交互状态的多机器人强化学习方法 | https://doi.org/10.48550/arxiv.2605.04939
-- A Comprehensive Study on UGV’s with Future Applications in Space and Agriculture | 规则：特种应用与产品 | 模型：特种应用与产品 | 理由：标题摘要未提出具体新方法仅综述应用技术缺乏可验证贡献 | https://doi.org/10.55041/ijsrem62474
 - Dynamic Legged Ball Manipulation on Rugged Terrains With Hierarchical Reinforcement Learning | 规则：小脑与运动控制 | 模型：大脑与具身智能 | 理由：提出分层强化学习框架并优化高低层技能切换 | https://doi.org/10.1109/lra.2026.3682979
 - Collision Prediction and Social-Norm-Fusion-Based Social-Navigation Method for Quadruped Robots | 规则：感知建图与导航 | 模型：大脑与具身智能 | 理由：论文提出基于碰撞预测和社会规范的社会导航模型，属于具身智能领域的任务推理贡献 | https://doi.org/10.3390/biomimetics11040228
 - A Review of Fire-Fighting Robots | 规则：感知建图与导航 | 模型：特种应用与产品 | 理由：综述论文没有新算法也没有系统硬件交付物 | https://doi.org/10.56726/irjmets90479
+- AI-Assisted IoT Firefighting Robot for Intelligent Fire Detection and Real-Time Response | 规则：特种应用与产品 | 模型：特种应用与产品 | 理由：标题仅提消防机器人检测响应，摘要无技术细节，创新输出不明确。 | https://doi.org/10.1109/iceesi68020.2026.11583077
 - Comparison of ROS 2 QoS Policies for Real-Time Quadruped Robot Control | 规则：基础软件与系统 | 模型：小脑与运动控制 | 理由：仅对现有质量服务策略进行比较，未提出新控制算法或系统 | https://doi.org/10.1109/infoteh68759.2026.11477650
 - A robot operating system framework for using large language models in embodied AI | 规则：基础软件与系统 | 模型：大脑与具身智能 | 理由：ROS与大语言模型智能体集成框架，支持行为提取与动作执行，主贡献是具身智能体。 | https://doi.org/10.1038/s42256-026-01186-z
 - Review Paper on Fire Fighting Robot Using Arduino | 规则：感知建图与导航 | 模型：特种应用与产品 | 理由：集成传感器与物联网的自主灭火机器人系统 | https://doi.org/10.55041/ijsrem57649
 - SmoothTurn: Learning to Turn Smoothly for Agile Navigation with Quadrupedal Robots | 规则：感知建图与导航 | 模型：小脑与运动控制 | 理由：提出平滑转向学习框架，实现四足机器人敏捷导航中的连续目标切换和动量保持 | https://doi.org/10.48550/arxiv.2603.12842
 - Language-Guided Grasping under Partial Observation for Mobile Manipulation in Field Inspection and Maintenance | 规则：小脑与运动控制 | 模型：大脑与具身智能 | 理由：提出部分观测下语言引导机械臂完整抓取流程 | https://doi.org/10.48550/arxiv.2603.07866
 - Leveraging Edge Impulse for Multi-Class Error-Related Potentials: Edge AI Brain-Robot Interface for Correcting Navigation Errors in Assistive Mobile Robot Wheelchairs | 规则：感知建图与导航 | 模型：大脑与具身智能 | 理由：提出基于边缘AI的多类错误电位脑机接口，用于校正助行轮椅的导航错误 | https://doi.org/10.1109/icara69401.2026.11480283
-- Implementation Of Legged Robot Control With Pixy Camera Module Through Image Processing Technique | 规则：感知建图与导航 | 模型：感知建图与导航 | 理由：基于Pixy摄像头图像处理，动态环境目标检测与避让，测试导航精度 | https://doi.org/10.62671/jowim.v3i1.76
-- Design and analysis of a spherical wheel-legged hybrid robot with leg adjustment modules for enhanced locomotion performance | 规则：硬件与防爆 | 模型：硬件与防爆 | 理由：提出球形轮足混合机器人及腿调节模块的机械结构设计与性能分析 | https://doi.org/10.1016/j.apm.2025.116424
-- Research on Gait Planning for Wind Turbine Blade Climbing Robots Based on Variable-Cell Mechanisms | 规则：硬件与防爆 | 模型：硬件与防爆 | 理由：提出可变单元机构与两种可重构配置，进行步态空间与静态稳定性分析。 | https://doi.org/10.3390/s26020547
-- Implementation of autonomous firefighting robot for real-time fire detection and suppression | 规则：特种应用与产品 | 模型：特种应用与产品 | 理由：标题提出自主灭火机器人系统实现，集成检测抑制，属特种应用与产品。 | https://doi.org/10.1063/5.0320238
-- AMBUSH: Collaborative Capture in Complex Environments With Neural Acceleration | 规则：大脑与具身智能 | 模型：大脑与具身智能 | 理由：设计了包含离散连续参数的伏击策略用于复杂环境多智能体协同捕获 | https://doi.org/10.1109/tase.2026.3726454
 - VLingNav: Embodied Navigation with Adaptive Reasoning and Visual-Assisted Linguistic Memory | 规则：感知建图与导航 | 模型：大脑与具身智能 | 理由：仅有标题与期刊信息，无法判定其核心是高层推理智能体还是导航策略 | https://doi.org/10.1109/tro.2026.3747248
 - Prototypes of intelligent robots for first aid in natural disasters: A bibliometric analysis | 规则：特种应用与产品 | 模型：基础软件与系统 | 理由：本文为灾难机器人研究的文献综述，未提出新算法或系统 | https://doi.org/10.31893/multirev.2026304
-- Imitation learning for legged robot locomotion: a survey | 规则：感知建图与导航 | 模型：感知建图与导航 | 理由：综述类工作，未提出新的算法模型系统，仅为文献综述分析，难以归类研究输出。 | https://doi.org/10.3389/frobt.2025.1678567
+- Design and Implementation of a Servo-Actuated Quadruped Robot with Optimized Locomotion Control | 规则：小脑与运动控制 | 模型：小脑与运动控制 | 理由：标题含机器人设计与步态控制，主贡献不明确 | https://doi.org/10.1109/iccca66364.2025.11325488
 - Comparative analysis of localization methods for autonomous mobile robots using Robot Operating System 2 | 规则：感知建图与导航 | 模型：小脑与运动控制 | 理由：本文对现有定位方法进行了比较分析但未提出新架构或方法，属于算法评估而非核心贡献 | https://doi.org/10.21439/jme.v8i.122
 - The Smallest Impulse-based Firefighting Drone for Rapid Response: Making every second count! | 规则：特种应用与产品 | 模型：硬件与防爆 | 理由：题名指向超小型脉冲消防无人机设计，但摘要未说明结构创新 | https://doi.org/10.1109/ssrr68451.2025.11391279
 - SDA-LLM: Spatial DisAmbiguation via Multi-turn Vision-Language Dialogues for Robot Navigation | 规则：感知建图与导航 | 模型：大脑与具身智能 | 理由：提出多轮VLM空间消歧对话提升导航理解能力 | https://doi.org/10.1109/iros60139.2025.11246115
 - Uncertainty-Aware Autonomous Robotic Inspection Based on Active Vision and Deep Reinforcement Learning | 规则：小脑与运动控制 | 模型：感知建图与导航 | 理由：提出不确定性引导动态视角选择并融合多时刻预测，属视觉感知方法。 | https://doi.org/10.12783/shm2025/37531
 - Integrating large language models for intuitive robot navigation | 规则：感知建图与导航 | 模型：大脑与具身智能 | 理由：提出基于大语言模型的智能体框架，包含路径规划与推理模块，侧重于任务决策。 | https://doi.org/10.3389/frobt.2025.1627937
-- Spatial multi-locomotion tensegrity mobile robot with modular design | 规则：硬件与防爆 | 模型：硬件与防爆 | 理由：设计空间多模式运动张弦一体移动机器人模块化结构 | https://doi.org/10.1016/j.ijmecsci.2025.110501
 - Multi-layer robotic controller for enhancing the safety of mobile robot navigation in human-centered indoor environments | 规则：感知建图与导航 | 模型：小脑与运动控制 | 理由：提出多层次导航系统，室内机器人安全导航核心贡献，属于动作-政策学习。 | https://doi.org/10.3389/frobt.2025.1629931
-- Design and Simulation of Path Planning for a Quadruped Robot Leg | 规则：小脑与运动控制 | 模型：小脑与运动控制 | 理由：摘要缺失具体技术内容，标题仅提四足机器人腿路径规划，贡献不明确 | https://doi.org/10.15866/ireme.v19i7.26465
 - Development and Testing of an Autonomous Mobile Robot for Material Handling Using SLAM and Nav2 | 规则：感知建图与导航 | 模型：特种应用与产品 | 理由：开发集成SLAM和Nav2的物料搬运自主移动机器人系统并进行测试验证 | https://doi.org/10.30880/jamea.2025.06.01.003
+- DEVELOPMENT OF THE NAVIGATION SYSTEM OF AN AUTONOMOUS MOBILE ROBOT USING ROS 2 | 规则：基础软件与系统 | 模型：基础软件与系统 | 理由：构建基于ROS二代架构的移动机器人自主导航系统并测试 | https://doi.org/10.28925/2663-4023.2025.28.824
 - Design of Mechanics and Locomotion System For Box Culverts Inspection Robot | 规则：小脑与运动控制 | 模型：硬件与防爆 | 理由：设计箱涵检查机器人的机械与移动机构，并完成控制调参 | https://doi.org/10.33022/ijcs.v14i3.4907
 - Smart Wireless Power Transfer: A Review of Integrating AI and Sensing for Next-Generation Robotic and IoT Systems | 规则：特种应用与产品 | 模型：硬件与防爆 | 理由：论文综述融合AI与传感的智能无线充电系统，核心在于线圈结构设计与硬件能量传输优化。 | https://doi.org/10.20944/preprints202506.2021.v1
 - NaVILA: Legged Robot Vision-Language-Action Model for Navigation | 规则：大脑与具身智能 | 模型：感知建图与导航 | 理由：仅有标题和会议来源，缺少摘要，无法判断是新模型架构还是导航应用。 | https://doi.org/10.15607/rss.2025.xxi.018
-- Design and Analysis of an Adaptable Wheeled-Legged Robot for Vertical Locomotion | 规则：硬件与防爆 | 模型：硬件与防爆 | 理由：设计四轮腿爬壁机器人及EDF涡流吸附结构，属机械硬件创新 | https://doi.org/10.3390/robotics14060079
 - Improving Sensor Adaptability and Functionality in Cartographer Simultaneous Localization and Mapping | 规则：感知建图与导航 | 模型：基础软件与系统 | 理由：提出了一个扩展Cartographer的传感器自适应SLAM框架，实现多节点与实时3D地形映射. | https://doi.org/10.3390/s25061808
 - Control and monocular visual SLAM of nonholonomic mobile robots | 规则：感知建图与导航 | 模型：小脑与运动控制 | 理由：提出SLAM控制新方法，但细节不足以验证贡献。 | https://doi.org/10.1016/j.ejcon.2024.101171
 - M2CS: A Multimodal and Campus‐Scapes Dataset for Dynamic SLAM and Moving Object Perception | 规则：基础软件与系统 | 模型：感知建图与导航 | 理由：该论文提出M2CS多模态数据集，包含动态SLAM与移动物体感知，属于感知建图与导航创新。 | https://doi.org/10.1002/rob.22468
 - Automated system of scaffold point cloud data acquisition using a robot dog | 规则：特种应用与产品 | 模型：基础软件与系统 | 理由：系统实现自动化点云获取，属于软件工具交付，证据充分 | https://doi.org/10.1016/j.autcon.2024.105944
-- TidyBot++: An Open-Source Holonomic Mobile Manipulator for Robot Learning | 规则：硬件与防爆 | 模型：硬件与防爆 | 理由：开源全向移动底座移动操作机器人硬件设计与遥操作接口 | https://doi.org/10.48550/arxiv.2412.10447
+- Latissimus-dorsi-inspired wire mechanism for improving energy efficiency of quadruped robot locomotion | 规则：小脑与运动控制 | 模型：小脑与运动控制 | 理由：提出线圈脊柱机构将屈伸转化为前肢推进提升能效 | https://doi.org/10.1080/01691864.2024.2441261
+- Review of Self-Learning Systems Based on End-to-End Deep Learning in Bionic Robots | 规则：小脑与运动控制 | 模型：大脑与具身智能 | 理由：综述自学系统在仿生机器人中的应用，未提出新方法，仅回顾现有工作 | https://doi.org/10.54254/2755-2721/97/20241337
+- Integration of Various ROS Packages for Autonomous Navigation and Mapping of Mobile Robot | 规则：感知建图与导航 | 模型：基础软件与系统 | 理由：主要交付为ROS包集成导航建图系统，非新算法 | https://doi.org/10.1109/tensymp61132.2024.10752146
+- Transformer-based vision-language alignment for robot navigation and question answering | 规则：感知建图与导航 | 模型：大脑与具身智能 | 理由：提出视觉语言模型新对齐方法，用于具身导航问答 | https://doi.org/10.1016/j.inffus.2024.102351
