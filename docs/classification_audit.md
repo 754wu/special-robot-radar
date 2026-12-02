@@ -2,45 +2,45 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2558；出现一项或以上疑点：1125。
+总资源：2576；出现一项或以上疑点：1128。
 
 ## 分类数量
 
-- 感知建图与导航: 920
-- 小脑与运动控制: 733
-- 基础软件与系统: 298
-- 特种应用与产品: 207
-- 硬件与防爆: 206
+- 感知建图与导航: 918
+- 小脑与运动控制: 741
+- 基础软件与系统: 307
+- 特种应用与产品: 211
+- 硬件与防爆: 205
 - 大脑与具身智能: 194
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1003
-- THIN_ABSTRACT: 187
+- EXISTING_REVIEW: 1004
+- THIN_ABSTRACT: 184
 - HW_NO_EVIDENCE: 42
-- SOFT_ALGORITHM: 19
+- SOFT_ALGORITHM: 18
 - HW_ALGORITHM: 8
 - BRAIN_POLICY_REVIEW: 4
+- NAV_AGENT_REVIEW: 2
 - BRAIN_CONTROL: 2
 - APP_ALGORITHM: 2
-- NAV_AGENT_REVIEW: 1
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1003 条）
+### EXISTING_REVIEW（1004 条）
+- HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.01281
+- Resource-Efficient Cloud-Assisted VLA Robot Manipulation Robust Against Communication Delay | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.00984
+- RETAIN: Online Visual Query Localisation with Bounded Object-Level Memory | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.00920
+- ReKAP: Residual Koopman Adaptation of Pretrained World Models | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.00711
+- RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction? | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.00957
+- WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.00969
 - Aswinmurugan4455/ros2-robotics-learning | 当前：基础软件与系统 | 建议：待复核 | https://github.com/Aswinmurugan4455/ros2-robotics-learning
 - Support Open Source this Holiday Season! | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/support-open-source-this-holiday-season/60474
 - Norbit WBMS ROS2 driver, existent or ongoing efforts? | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/norbit-wbms-ros2-driver-existent-or-ongoing-efforts/60464
 - How can I use CPU Lidar on Gazebo Harmonic? | 当前：感知建图与导航 | 建议：待复核 | https://discourse.openrobotics.org/t/how-can-i-use-cpu-lidar-on-gazebo-harmonic/60463
 - Ros2_pulse 0.9: topic rates per DDS domain, now in apt testing for Humble to Lyrical | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/ros2-pulse-0-9-topic-rates-per-dds-domain-now-in-apt-testing-for-humble-to-lyrical/60453
-- PaletteSim: Fast Multi-Engine Neural Simulation | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2611.38697
-- Nothing to Disagree About: Ensemble Disagreement as an Uncertainty Estimate in Frozen-Feature World Models | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2611.38748
-- DFM-WAM: Discrete Flow Matching World-Action Models from Pretraining to Post-Training | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2611.39651
-- Gravis: Embodied-Native Pretraining for Generalizable World Action Models | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2611.40617
-- I spent Thanksgiving break turning ordinary sensors into intelligent ROS 2 network nodes! 🤖 | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/i-spent-thanksgiving-break-turning-ordinary-sensors-into-intelligent-ros-2-network-nodes/60442
-- ROS F.A.I.R.y: a dashcam for your robot's field missions (ROS 2 Jazzy) | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/ros-f-a-i-r-y-a-dashcam-for-your-robots-field-missions-ros-2-jazzy/60430
-- Teleop2servo: gamepad and keyboard teleoperation for MoveIt 2 Servo | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/teleop2servo-gamepad-and-keyboard-teleoperation-for-moveit-2-servo/60425
-### THIN_ABSTRACT（187 条）
+- ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2611.39103
+### THIN_ABSTRACT（184 条）
 - rajagopal95/bumpy_ws | 当前：基础软件与系统 | 建议：待复核 | https://github.com/rajagopal95/bumpy_ws
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - GH0ST9s/ros2-gazebo-differential-drive-robot | 当前：基础软件与系统 | 建议：待复核 | https://github.com/GH0ST9s/ros2-gazebo-differential-drive-robot
@@ -66,7 +66,7 @@
 - A Soft Worm Robot for Sub-Centimeter Scale Pipeline Inspection | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.1109/lra.2026.3699247
 - A Reconfigured Wheel-Legged Robot for Enhanced Steering and Adaptability | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.1109/lra.2026.3688384
 - CAD-based Optimization of the Medium-sized Unmanned Ground Vehicle | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.18372/1990-5548.88.20978
-### SOFT_ALGORITHM（19 条）
+### SOFT_ALGORITHM（18 条）
 - iit-DLSLab/basic-locomotion-isaaclab | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://github.com/iit-DLSLab/basic-locomotion-isaaclab
 - VLAN: Vision-Language Accessible Navigation | 当前：基础软件与系统 | 建议：感知导航/小脑 | https://arxiv.org/abs/2611.18346
 - Beyond Infraction Scores: Failure-Boundary Profiles for Closed-Loop Evaluation of Driving and Robot Navigation Agents | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://arxiv.org/abs/2611.06453
@@ -93,11 +93,12 @@
 - PointWalker: Mapless Quadruped Locomotion Directly From Raw LiDAR Point Clouds | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2610.15548
 - MAPL: Multi-Objective Preference Learning for Robot Locomotion | 当前：大脑与具身智能 | 建议：小脑与运动控制（待复核）；待复核 | http://arxiv.org/abs/2606.25398v1
 - Neural Scene Representation for Locomotion on Structured Terrain | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://doi.org/10.1109/lra.2022.3184779
+### NAV_AGENT_REVIEW（2 条）
+- Does Research-Paper Context Improve LLM-Generated Quadruped Navigation? An Exploratory Simulation Study | 当前：感知建图与导航 | 建议：大脑与具身智能（待复核）；待复核 | https://arxiv.org/abs/2611.32381
+- Self-Organizing Memory Based on Adaptive Resonance Theory for Vision and Language Navigation | 当前：感知建图与导航 | 建议：大脑与具身智能（待复核） | https://doi.org/10.3390/math11194192
 ### BRAIN_CONTROL（2 条）
 - PointWalker: Mapless Quadruped Locomotion Directly From Raw LiDAR Point Clouds | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2610.15548
 - Neural Scene Representation for Locomotion on Structured Terrain | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://doi.org/10.1109/lra.2022.3184779
 ### APP_ALGORITHM（2 条）
 - Inspection Robot of Industrial Park Plant Based on Deep Learning | 当前：特种应用与产品 | 建议：具体算法主类 | https://doi.org/10.25236/ajets.2024.070215
 - An Indoor Autonomous Inspection and Firefighting Robot Based on SLAM and Flame Image Recognition | 当前：特种应用与产品 | 建议：具体算法主类；待复核 | https://doi.org/10.3390/fire6030093
-### NAV_AGENT_REVIEW（1 条）
-- Self-Organizing Memory Based on Adaptive Resonance Theory for Vision and Language Navigation | 当前：感知建图与导航 | 建议：大脑与具身智能（待复核） | https://doi.org/10.3390/math11194192
