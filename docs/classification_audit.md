@@ -2,21 +2,21 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2601；出现一项或以上疑点：1136。
+总资源：2618；出现一项或以上疑点：1144。
 
 ## 分类数量
 
-- 感知建图与导航: 924
-- 小脑与运动控制: 752
-- 基础软件与系统: 311
+- 感知建图与导航: 931
+- 小脑与运动控制: 759
+- 基础软件与系统: 312
 - 特种应用与产品: 213
 - 硬件与防爆: 205
-- 大脑与具身智能: 196
+- 大脑与具身智能: 198
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1009
-- THIN_ABSTRACT: 184
+- EXISTING_REVIEW: 1016
+- THIN_ABSTRACT: 185
 - HW_NO_EVIDENCE: 43
 - SOFT_ALGORITHM: 18
 - HW_ALGORITHM: 9
@@ -28,20 +28,20 @@
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1009 条）
+### EXISTING_REVIEW（1016 条）
+- Aizazbadar/LLM-based-autonomous-warehouse-mobile-robot-using-ROS-2 | 当前：感知建图与导航 | 建议：待复核 | https://github.com/Aizazbadar/LLM-based-autonomous-warehouse-mobile-robot-using-ROS-2
+- Aron0709/quadruped-rl | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/Aron0709/quadruped-rl
+- zxinyu-robot/portfolio | 当前：感知建图与导航 | 建议：待复核 | https://github.com/zxinyu-robot/portfolio
+- OpenRUA: What if coding agents just used native ROS 2 directly? | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/openrua-what-if-coding-agents-just-used-native-ros-2-directly/60592
 - denglinc/legged_estimation | 当前：感知建图与导航 | 建议：待复核 | https://github.com/denglinc/legged_estimation
 - AntonioLAvila/quadruped_walking | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/AntonioLAvila/quadruped_walking
 - Robot Only Looks Once: Advancing ERP-Native Open-Vocabulary Panoramic Referring Segmentation for Embodied Target Acquisition and Inspection | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.04024
 - Not Where You Think: Which Steps Matter to Robot Policies | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.03212
+- HAM-VLN: Harnessing Hierarchical Agentic Memory for Zero-Shot Vision-and-Language Navigation | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2607.29600
 - RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.03019
 - USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.03411
 - AffordCraft: Scalable Construction of Task-Ready Simulation Assets from Single Images | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2610.06643
-- HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.01281
-- Resource-Efficient Cloud-Assisted VLA Robot Manipulation Robust Against Communication Delay | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.00984
-- RETAIN: Online Visual Query Localisation with Bounded Object-Level Memory | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.00920
-- ReKAP: Residual Koopman Adaptation of Pretrained World Models | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.00711
-- RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction? | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.00957
-### THIN_ABSTRACT（184 条）
+### THIN_ABSTRACT（185 条）
 - rajagopal95/bumpy_ws | 当前：基础软件与系统 | 建议：待复核 | https://github.com/rajagopal95/bumpy_ws
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - GH0ST9s/ros2-gazebo-differential-drive-robot | 当前：基础软件与系统 | 建议：待复核 | https://github.com/GH0ST9s/ros2-gazebo-differential-drive-robot
