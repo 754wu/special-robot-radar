@@ -2,16 +2,32 @@
 
 模型最多审核两次，首次复核后第4至第7天安排二次复核；若API额度或故障未能及时执行则持续优先重试。两次后仍不明确的资源列于此处。
 
-- 资源数量：942
+- 资源数量：961
 
 - mertcookimg/robot-system-quest | 基础软件与系统 | https://github.com/mertcookimg/robot-system-quest
+- Aswinmurugan4455/ros2-robotics-learning | 基础软件与系统 | https://github.com/Aswinmurugan4455/ros2-robotics-learning
+- Support Open Source this Holiday Season! | 基础软件与系统 | https://discourse.openrobotics.org/t/support-open-source-this-holiday-season/60474
+- Norbit WBMS ROS2 driver, existent or ongoing efforts? | 基础软件与系统 | https://discourse.openrobotics.org/t/norbit-wbms-ros2-driver-existent-or-ongoing-efforts/60464
+- How can I use CPU Lidar on Gazebo Harmonic? | 基础软件与系统 | https://discourse.openrobotics.org/t/how-can-i-use-cpu-lidar-on-gazebo-harmonic/60463
+- Ros2_pulse 0.9: topic rates per DDS domain, now in apt testing for Humble to Lyrical | 基础软件与系统 | https://discourse.openrobotics.org/t/ros2-pulse-0-9-topic-rates-per-dds-domain-now-in-apt-testing-for-humble-to-lyrical/60453
+- PaletteSim: Fast Multi-Engine Neural Simulation | 基础软件与系统 | https://arxiv.org/abs/2611.38697
+- Nothing to Disagree About: Ensemble Disagreement as an Uncertainty Estimate in Frozen-Feature World Models | 大脑与具身智能 | https://arxiv.org/abs/2611.38748
+- Gravis: Embodied-Native Pretraining for Generalizable World Action Models | 大脑与具身智能 | https://arxiv.org/abs/2611.40617
+- I spent Thanksgiving break turning ordinary sensors into intelligent ROS 2 network nodes! 🤖 | 基础软件与系统 | https://discourse.openrobotics.org/t/i-spent-thanksgiving-break-turning-ordinary-sensors-into-intelligent-ros-2-network-nodes/60442
+- Announcement of the upcoming meeting on 7 December | 基础软件与系统 | https://discourse.openrobotics.org/t/announcement-of-the-upcoming-meeting-on-7-december/60424
 - VizMini2: RViz and ROS 2 tools on your phone and PC, now open source, no account, no ads | 基础软件与系统 | https://discourse.openrobotics.org/t/vizmini2-rviz-and-ros-2-tools-on-your-phone-and-pc-now-open-source-no-account-no-ads/60414
+- What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models | 基础软件与系统 | https://arxiv.org/abs/2611.35605
+- How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents | 基础软件与系统 | https://arxiv.org/abs/2611.37509
+- EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data | 基础软件与系统 | https://arxiv.org/abs/2611.35934
+- Cubic Doggo 14A Googboi: An open-source quadruped carrying an SO-101 arm | 特种应用与产品 | https://discourse.openrobotics.org/t/cubic-doggo-14a-googboi-an-open-source-quadruped-carrying-an-so-101-arm/60412
 - batchplan-ros update: workcell collisions, planner controls, and batchplan 0.15 | 基础软件与系统 | https://discourse.openrobotics.org/t/batchplan-ros-update-workcell-collisions-planner-controls-and-batchplan-0-15/60411
 - Free hands-on ROS 2 Jazzy course: from turtlesim to a MoveIt 2 pick-and-place (browser lab + real Jazzy) | 基础软件与系统 | https://discourse.openrobotics.org/t/free-hands-on-ros-2-jazzy-course-from-turtlesim-to-a-moveit-2-pick-and-place-browser-lab-real-jazzy/60409
 - ros2-snapshot: save the whole running ROS 2 graph to one YAML file and diff it later | 基础软件与系统 | https://discourse.openrobotics.org/t/ros2-snapshot-save-the-whole-running-ros-2-graph-to-one-yaml-file-and-diff-it-later/60403
 - anubhav1772/LeggedRuntime | 基础软件与系统 | https://github.com/anubhav1772/LeggedRuntime
+- AELF: Active Terrain‐Aware UAV Exploration Using a Lightweight Framework | 感知建图与导航 | https://doi.org/10.1002/rob.70393
 - wei-hsuan-cheng/legged_robot_teleop | 基础软件与系统 | https://github.com/wei-hsuan-cheng/legged_robot_teleop
 - darshmenon/quadruped-robotics-stack | 基础软件与系统 | https://github.com/darshmenon/quadruped-robotics-stack
+- Robotics and Automation for Precision FieldOperations in Crop Production: Architectures,Applications, Evidence and Barriers | 特种应用与产品 | https://doi.org/10.68235/c8q6vg81
 - ROS 2 software update deployment survey (open results) | 基础软件与系统 | https://discourse.openrobotics.org/t/ros-2-software-update-deployment-survey-open-results/60320
 - GauthamCodes/coco-labs | 基础软件与系统 | https://github.com/GauthamCodes/coco-labs
 - Ujjawal122/Autonomous_Electrical_Substation_Thermal_Inspection_Robot- | 特种应用与产品 | https://github.com/Ujjawal122/Autonomous_Electrical_Substation_Thermal_Inspection_Robot-
@@ -489,6 +505,7 @@
 - Comparative analysis of localization methods for autonomous mobile robots using Robot Operating System 2 | 感知建图与导航 | https://doi.org/10.21439/jme.v8i.122
 - The Application of Optimized Database Technology in the Structural Pattern Recognition of Coal Conveying Belt Status | 感知建图与导航 | https://doi.org/10.21203/rs.3.rs-7510317/v1
 - Development and Implementation of a 2D Vision-Guided Robotic System for Industrial Inspection and Manipulation | 特种应用与产品 | https://doi.org/10.1109/telecom66943.2025.11304072
+- From Earthworms to Robotics: A Review of Worm-Like Locomotion Systems | 小脑与运动控制 | https://doi.org/10.56028/aetr.15.1.1392.2025
 - Recent Advances in Legged Robot Locomotion and Control | 小脑与运动控制 | https://doi.org/10.56028/aetr.15.1.1363.2025
 - A Tightly Coupled Approach for Simultaneous Anchor and Tag Localization With Multi-UWB-Tag System | 感知建图与导航 | https://doi.org/10.1109/jsen.2025.3631699
 - Learning Human-Like Bipedal Locomotion for Quadruped Robot | 小脑与运动控制 | https://doi.org/10.1109/icairc68035.2025.11385025
@@ -512,10 +529,12 @@
 - Edge AI-Based LSTM Voice-Controlled Mobile Robot for Industrial Pipe Inspection | 特种应用与产品 | https://doi.org/10.1109/icat66432.2025.11189277
 - UAV-VLN: End-to-End Vision Language guided Navigation for UAVs | 感知建图与导航 | https://doi.org/10.1109/ecmr65884.2025.11163198
 - A review of LiDAR simultaneous localization and mapping techniques for multi-robot | 基础软件与系统 | https://doi.org/10.1017/s0263574725102178
+- Spatial multi-locomotion tensegrity mobile robot with modular design | 小脑与运动控制 | https://doi.org/10.1016/j.ijmecsci.2025.110501
 - AUTONOMOUS NAVIGATION FOR MOBILE ROBOT USING COMPUTER VISION | 感知建图与导航 | https://doi.org/10.56726/irjmets81768
 - AUTONOMOUS MOBILE ROBOT MANIPULATION WITH VISION-BASED NAVIGATION | 感知建图与导航 | https://doi.org/10.56726/irjmets81867
 - Deep Reinforcement Learning with PSO Algorithm in Agile Dodge Actions of Quadruped Robot | 小脑与运动控制 | https://doi.org/10.1109/icma65362.2025.11120702
 - Multi-layer robotic controller for enhancing the safety of mobile robot navigation in human-centered indoor environments | 感知建图与导航 | https://doi.org/10.3389/frobt.2025.1629931
+- Design and Simulation of Path Planning for a Quadruped Robot Leg | 小脑与运动控制 | https://doi.org/10.15866/ireme.v19i7.26465
 - ROS2-based Robot Anomaly Detection System Using Vision-language Model | 感知建图与导航 | https://doi.org/10.5302/j.icros.2025.25.0090
 - Quadruped Robot Locomotion Based on Deep Learning Rules | 小脑与运动控制 | https://doi.org/10.3390/engproc2025087100
 - Multi-Modal Switching Motion Control for Two-Wheel-Legged Robots | 小脑与运动控制 | https://doi.org/10.23919/ccc64809.2025.11179534
@@ -879,6 +898,7 @@
 - An Overview on Visual SLAM: From Tradition to Semantic | 感知建图与导航 | https://doi.org/10.3390/rs14133010
 - Neural Scene Representation for Locomotion on Structured Terrain | 大脑与具身智能 | https://doi.org/10.1109/lra.2022.3184779
 - Inspection Robot Design for Underwater Structure in Complex Flow Environment | 特种应用与产品 | https://doi.org/10.1109/icosr57188.2022.00043
+- Novel exterior cover design for radiant heat resistance of firefighting robots in large-scale petrochemical complex fires | 硬件与防爆 | https://doi.org/10.1186/s40648-022-00229-5
 - Accuracy Estimation for Autonomous Navigation of a Quadruped Robot in Construction Progress Monitoring | 感知建图与导航 | https://doi.org/10.1061/9780784483893.134
 - Strategies for Generating Footsteps of Biped Robots in Narrow Sight | 感知建图与导航 | https://doi.org/10.3390/s22103817
 - A deep reinforcement learning approach for multi-agent mobile robot patrolling | 感知建图与导航 | https://doi.org/10.1007/s41315-022-00235-1
@@ -945,4 +965,3 @@
 - Adaptive Mimic: Deep Reinforcement Learning of Parameterized Bipedal Walking from Infeasible References | 小脑与运动控制 | https://doi.org/10.48550/arxiv.2112.03735
 - Assessing the feasibility of monocular visual simultaneous localization and mapping for live sewer pipes: a field robotics study | 感知建图与导航 | https://doi.org/10.1109/icar53236.2021.9659486
 - Motion Generation of Crawling-like Locomotion Robot Composed of Two Identical Units with Passive Wobbling Mass and Its Extension to Paper Feeding | 小脑与运动控制 | https://doi.org/10.1109/icar53236.2021.9659368
-- Actions Selection During a Mobile Robot Navigation for the Autonomous Recharging Problem | 大脑与具身智能 | https://doi.org/10.13053/cys-25-4-4050

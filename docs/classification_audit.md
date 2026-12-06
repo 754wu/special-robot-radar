@@ -2,23 +2,23 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2618；出现一项或以上疑点：1144。
+总资源：2628；出现一项或以上疑点：1155。
 
 ## 分类数量
 
 - 感知建图与导航: 931
-- 小脑与运动控制: 759
-- 基础软件与系统: 312
-- 特种应用与产品: 213
-- 硬件与防爆: 205
-- 大脑与具身智能: 198
+- 小脑与运动控制: 766
+- 基础软件与系统: 315
+- 特种应用与产品: 215
+- 硬件与防爆: 204
+- 大脑与具身智能: 197
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1016
-- THIN_ABSTRACT: 185
+- EXISTING_REVIEW: 1027
+- THIN_ABSTRACT: 184
 - HW_NO_EVIDENCE: 43
-- SOFT_ALGORITHM: 18
+- SOFT_ALGORITHM: 19
 - HW_ALGORITHM: 9
 - BRAIN_POLICY_REVIEW: 4
 - NAV_AGENT_REVIEW: 2
@@ -28,7 +28,10 @@
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1016 条）
+### EXISTING_REVIEW（1027 条）
+- NikoHsu/VLN-Dog | 当前：感知建图与导航 | 建议：待复核 | https://github.com/NikoHsu/VLN-Dog
+- mertcookimg/robot-system-quest | 当前：基础软件与系统 | 建议：待复核 | https://github.com/mertcookimg/robot-system-quest
+- How realistic is it to switch into a robotics software developer job at 50+? | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/how-realistic-is-it-to-switch-into-a-robotics-software-developer-job-at-50/60620
 - Aizazbadar/LLM-based-autonomous-warehouse-mobile-robot-using-ROS-2 | 当前：感知建图与导航 | 建议：待复核 | https://github.com/Aizazbadar/LLM-based-autonomous-warehouse-mobile-robot-using-ROS-2
 - Aron0709/quadruped-rl | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/Aron0709/quadruped-rl
 - zxinyu-robot/portfolio | 当前：感知建图与导航 | 建议：待复核 | https://github.com/zxinyu-robot/portfolio
@@ -38,10 +41,7 @@
 - Robot Only Looks Once: Advancing ERP-Native Open-Vocabulary Panoramic Referring Segmentation for Embodied Target Acquisition and Inspection | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.04024
 - Not Where You Think: Which Steps Matter to Robot Policies | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.03212
 - HAM-VLN: Harnessing Hierarchical Agentic Memory for Zero-Shot Vision-and-Language Navigation | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2607.29600
-- RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.03019
-- USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.03411
-- AffordCraft: Scalable Construction of Task-Ready Simulation Assets from Single Images | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2610.06643
-### THIN_ABSTRACT（185 条）
+### THIN_ABSTRACT（184 条）
 - rajagopal95/bumpy_ws | 当前：基础软件与系统 | 建议：待复核 | https://github.com/rajagopal95/bumpy_ws
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - GH0ST9s/ros2-gazebo-differential-drive-robot | 当前：基础软件与系统 | 建议：待复核 | https://github.com/GH0ST9s/ros2-gazebo-differential-drive-robot
@@ -67,7 +67,8 @@
 - Enhanced Acoustic Adhesion Enabling Agile and Small Wall‐Climbing Robot Design With Anisotropic Origami Structure | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.1002/advs.78084
 - A Soft Worm Robot for Sub-Centimeter Scale Pipeline Inspection | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.1109/lra.2026.3699247
 - A Reconfigured Wheel-Legged Robot for Enhanced Steering and Adaptability | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.1109/lra.2026.3688384
-### SOFT_ALGORITHM（18 条）
+### SOFT_ALGORITHM（19 条）
+- MOLA cloud: free online LiDAR SLAM from ROS bags, plus camera and LiDAR-camera calibration | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://discourse.openrobotics.org/t/mola-cloud-free-online-lidar-slam-from-ros-bags-plus-camera-and-lidar-camera-calibration/60188
 - iit-DLSLab/basic-locomotion-isaaclab | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://github.com/iit-DLSLab/basic-locomotion-isaaclab
 - VLAN: Vision-Language Accessible Navigation | 当前：基础软件与系统 | 建议：感知导航/小脑 | https://arxiv.org/abs/2611.18346
 - Beyond Infraction Scores: Failure-Boundary Profiles for Closed-Loop Evaluation of Driving and Robot Navigation Agents | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://arxiv.org/abs/2611.06453
@@ -79,7 +80,6 @@
 - MRREP: Mixed Reality-Based Hand-Drawn Reference Path Editing Interface for Mobile Robot Navigation | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://doi.org/10.1109/ro-man72286.2026.11714993
 - Programming Quadruped Robots: A Survey of Locomotion, Control, and Perception | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://doi.org/10.47760/ijcsmc.2026.v15i05.018
 - Bridging the Indoor-Outdoor Gap: Cross-Technology Ranging for Seamless Robot Navigation | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://doi.org/10.48550/arxiv.2604.25541
-- Humanoid Locomotion and Manipulation: Current Progress and Challenges in Control, Planning, and Learning | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://doi.org/10.1109/tmech.2025.3579247
 ### HW_ALGORITHM（9 条）
 - GLAMDRING: Gait Learning And Morphology co-Design via Reinforcement LearnING of CPGs | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.48550/arxiv.2609.19452
 - An Adaptive Mobility Architecture for Uneven Surface Navigation Using Rocker–Bogie Kinematic Structuring | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.64751/ajmimc.2026.v5.n2(1).pp86-94
