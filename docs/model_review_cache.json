@@ -22061,26 +22061,6 @@
     "model_confidence": "MEDIUM",
     "source": "OpenRouter free router (metadata only)"
   },
-  "bb97fdc9b672a902f28e6c75f9ec1beb61a229dca536c67decc2015839191b8d": {
-    "primary_category": "感知建图与导航",
-    "secondary_categories": [],
-    "reason": "特刊综述缺乏具体新方法，仅概述野外视觉应用，无法锚定主要贡献。",
-    "needs_review": true,
-    "main_contribution": "未见具体新方法或可交付成果",
-    "model_confidence": "LOW",
-    "source": "OpenRouter free router (metadata only)",
-    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
-  },
-  "298bd97c8c6d249b3c30e67cc7259f43d141d76f807991fa55acc6db64073a4d": {
-    "primary_category": "小脑与运动控制",
-    "secondary_categories": [],
-    "reason": "提出四足机器人直接力矩控制与比例位置控制的强化学习环境，属低层运动策略学习。",
-    "needs_review": true,
-    "main_contribution": "四足机器人直接力矩控制与比例位置控制的强化学习环境",
-    "model_confidence": "HIGH",
-    "source": "OpenRouter free router (metadata only)",
-    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
-  },
   "90a4295d5ddcd6a951ac1c8cf6899ae25fed6d26aaae8551918d3c6f37056680": {
     "primary_category": "基础软件与系统",
     "secondary_categories": [],
@@ -22105,25 +22085,6 @@
     "reason": "开源机器人监控仪表盘工具，实时汇总节点和主题状态",
     "needs_review": false,
     "main_contribution": "开源机器人监控仪表盘工具",
-    "model_confidence": "HIGH",
-    "source": "OpenRouter free router (metadata only)"
-  },
-  "1ddf7325224ecef0547a2e99dbcf7b9c89899fcb853905d22ca67e78bd574bd6": {
-    "primary_category": "基础软件与系统",
-    "secondary_categories": [],
-    "reason": "提出从单图像通过检索构建任务就绪仿真资产的方法",
-    "needs_review": true,
-    "main_contribution": "单图像检索构建任务就绪仿真资产的方法",
-    "model_confidence": "MEDIUM",
-    "source": "OpenRouter free router (metadata only)",
-    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
-  },
-  "f36aaa9f62b7c414da12efff3878e5b44f96cb58ac9bfd35c960b29b81d9b840": {
-    "primary_category": "大脑与具身智能",
-    "secondary_categories": [],
-    "reason": "提出分层代理记忆架构实现长时程零样本导航推理",
-    "needs_review": false,
-    "main_contribution": "HAM-VLN hierarchical agentic memory for zero-shot VLN",
     "model_confidence": "HIGH",
     "source": "OpenRouter free router (metadata only)"
   },
@@ -22154,26 +22115,6 @@
     "main_contribution": "Jacobian多目标优化策略安全恢复方法",
     "model_confidence": "HIGH",
     "source": "OpenRouter free router (metadata only)"
-  },
-  "a7fe09f8e271b4f92b945f67236cff961d0faad324010e7893d8fa5d597d8a5d": {
-    "primary_category": "基础软件与系统",
-    "secondary_categories": [],
-    "reason": "主交付为持续修复并生成仿真就绪物体的建模系统工具",
-    "needs_review": true,
-    "main_contribution": "自改进物理类型程序化建模资产生成系统",
-    "model_confidence": "HIGH",
-    "source": "OpenRouter free router (metadata only)",
-    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
-  },
-  "3d5af0160e30b886494594b901bd1a3288ef029380ebd57b9c13184bad04f038": {
-    "primary_category": "小脑与运动控制",
-    "secondary_categories": [],
-    "reason": "实证分析扰动与修正对操作策略成败影响，属动作控制研究",
-    "needs_review": true,
-    "main_contribution": "机器人策略关键步骤影响的实证分析",
-    "model_confidence": "MEDIUM",
-    "source": "OpenRouter free router (metadata only)",
-    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
   },
   "6dc0a1ea0aadf454ac0aaf484b6c5756279db07fc5733a16ec3857ce28f34056": {
     "primary_category": "大脑与具身智能",
@@ -22231,24 +22172,6 @@
     "source": "OpenRouter free router (metadata only)",
     "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
   },
-  "deec7d4d8f7e399db73e2bf1d962b513b6f0dd9eb0c8a9e4c38f9dc01405618f": {
-    "primary_category": "基础软件与系统",
-    "secondary_categories": [],
-    "reason": "提出RoboSimReady基准和可重用测试协议评估代理从真实观测构建仿真环境",
-    "needs_review": false,
-    "main_contribution": "RoboSimReady基准和可重用测试协议评估代理从真实观测构建仿真环境",
-    "model_confidence": "MEDIUM",
-    "source": "OpenRouter free router (metadata only)"
-  },
-  "2afb2579f6b6f65c8007f7be90b264110381fecc2d73050997867439ec4578c0": {
-    "primary_category": "基础软件与系统",
-    "secondary_categories": [],
-    "reason": "发布可复用的C-SLAM优化评测数据集与基准，核心交付为基准资源",
-    "needs_review": false,
-    "main_contribution": "COSMO-Bench协作SLAM优化基准与24个数据集",
-    "model_confidence": "HIGH",
-    "source": "OpenRouter free router (metadata only)"
-  },
   "7c7d978fa44ceb70abf6609587833f1dc7297f91876be67b182563bc316c7e1e": {
     "primary_category": "小脑与运动控制",
     "secondary_categories": [],
@@ -22266,34 +22189,6 @@
     "main_contribution": "方向感知城市级视觉语言导航框架DA-Nav及ReDA数据集",
     "model_confidence": "HIGH",
     "source": "OpenRouter free router (metadata only)"
-  },
-  "213d34d639e85ce92f8f405f4438002ee457f71a52ca5c0917679c934965dd28": {
-    "primary_category": "感知建图与导航",
-    "secondary_categories": [],
-    "reason": "以局部空间为基本单元的多尺度导航框架，实现在线环境理解与计算",
-    "needs_review": false,
-    "main_contribution": "以局部空间为基本单元的多尺度导航框架",
-    "model_confidence": "MEDIUM",
-    "source": "OpenRouter free router (metadata only)"
-  },
-  "66d596a6f23516cd2d5eb2937de8b05575a6b5554a80186a5a036a8be78a278f": {
-    "primary_category": "感知建图与导航",
-    "secondary_categories": [],
-    "reason": "基于轻量级检测架构的大棚环境实时行检测与导航系统，实现每帧快速推理",
-    "needs_review": false,
-    "main_contribution": "基于轻量级检测架构的大棚环境实时行检测与导航系统",
-    "model_confidence": "MEDIUM",
-    "source": "OpenRouter free router (metadata only)"
-  },
-  "a90903e5ee3d1548cb68f4b24af0f9d47b6e22f25ccd7e2aa0d140b71bb5949b": {
-    "primary_category": "小脑与运动控制",
-    "secondary_categories": [],
-    "reason": "基于预测误差最小化的具身预测模型多任务学习与全身控制，实现门开启",
-    "needs_review": true,
-    "main_contribution": "基于预测误差最小化的具身预测模型多任务学习与全身控制",
-    "model_confidence": "MEDIUM",
-    "source": "OpenRouter free router (metadata only)",
-    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
   },
   "830d60c7b10106f05f973e61513b2893f9ce5caa11cf8ddda13459e492472907": {
     "primary_category": "基础软件与系统",
@@ -22320,15 +22215,6 @@
     "needs_review": false,
     "main_contribution": "Upfreq Studio集成仿真的AI机器人开发环境",
     "model_confidence": "HIGH",
-    "source": "OpenRouter free router (metadata only)"
-  },
-  "9f0bf88c01fcc8013d38a2d2bad241eac303ae00d26d7b2a2632d26d69e5bfc9": {
-    "primary_category": "感知建图与导航",
-    "secondary_categories": [],
-    "reason": "VLM作高层导航指令，PPO控制器执行四足运动，属导航策略学习而非具身推理。",
-    "needs_review": false,
-    "main_contribution": "VLM提供高层导航指令，PPO强化学习控制器执行四足运动控制，实现语言指令导航",
-    "model_confidence": "MEDIUM",
     "source": "OpenRouter free router (metadata only)"
   },
   "4c63f88dd8fed148d788907702ac330ac67118221c459735c2d7398d7f54cd7d": {
@@ -23400,5 +23286,407 @@
     "model_confidence": "HIGH",
     "source": "OpenRouter free router (metadata only)",
     "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "91642eb7b9003baf88959ec835f92603e4e560ac27184a4cff77f4c1a538d702": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "提出552B规模VLA模型，实现可训练动作DiT，提升样本效率与泛化",
+    "needs_review": true,
+    "main_contribution": "ScaleVLA 552B模型，可训练动作DiT",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "940cd267f42d267456c2a53c709a8f3db285f748bc019932c04a2ebd4656bdbd": {
+    "primary_category": "特种应用与产品",
+    "secondary_categories": [],
+    "reason": "仅描述机器人设计，未体现新颖技术，缺乏明确创新",
+    "needs_review": true,
+    "main_contribution": "Raspberry Pi 5工业过程监测机器人设计",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "c7173cb0d7a0537f10f63a40b6520ea095dabd989d69e9c46554c6ce4b68dfa3": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "仅提出疑问，未展示新方法或交付物，缺乏技术突破",
+    "needs_review": true,
+    "main_contribution": "移动 robot 状态估计与导航管线设计",
+    "model_confidence": "LOW",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "39e1de51b77152777e03fa3d350740aceab5ea748cbd5ebbf027a50daf821be9": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "可微分自动标定与EKF/MHE状态估计，属于机器人定位与状态估计，非运动控制。",
+    "needs_review": false,
+    "main_contribution": "可微分自动标定与EKF/MHE本体感知状态估计",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "298bd97c8c6d249b3c30e67cc7259f43d141d76f807991fa55acc6db64073a4d": {
+    "primary_category": "小脑与运动控制",
+    "secondary_categories": [],
+    "reason": "四足RL直接力矩与PD位置控制属运动策略与低层执行，非导航感知或软件工具。",
+    "needs_review": true,
+    "main_contribution": "四足RL直接力矩与PD位置控制",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "8e6758abca0b67928029f5864ab163dc52644dc174d688baaf2fa85f783ff7b0": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "ERP全景开放词汇指代分割属视觉语言像素定位与感知，非具身代理推理或导航策略。",
+    "needs_review": false,
+    "main_contribution": "ERP全景开放词汇指代分割框架OV-PRS",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "3d5af0160e30b886494594b901bd1a3288ef029380ebd57b9c13184bad04f038": {
+    "primary_category": "小脑与运动控制",
+    "secondary_categories": [],
+    "reason": "该工作分析动作策略误差敏感阶段而非新策略，诊断方法与控制学习边界模糊需复核",
+    "needs_review": true,
+    "main_contribution": "提出“破坏/修复”双指标诊断VLA策略各阶段敏感性的评测方法",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "f36aaa9f62b7c414da12efff3878e5b44f96cb58ac9bfd35c960b29b81d9b840": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "核心是VLN导航中的记忆与世界图机制，属导航策略贡献而非通用智能体规划",
+    "needs_review": false,
+    "main_contribution": "构建决策耦合的智能体自写记忆与深度世界图用于零样本VLN长程导航",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "30435c5f8a8f76184853b3567289fa02a53845ee280722fb0176dfe1246b39bf": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "提出跨具身共享表征的世界模型架构，属具身基础模型表征贡献",
+    "needs_review": true,
+    "main_contribution": "基于视频扩散主干、仅用人类自我中心视频后训练的跨具身动作-接触世界模型",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "a7fe09f8e271b4f92b945f67236cff961d0faad324010e7893d8fa5d597d8a5d": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "提出自改进物理类型化程序化建模系统，生成可仿真日常物体资产，属仿真软件工具。",
+    "needs_review": true,
+    "main_contribution": "自改进物理类型化程序化建模系统（USDCraft v2）生成可仿真日常物体资产",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "1ddf7325224ecef0547a2e99dbcf7b9c89899fcb853905d22ca67e78bd574bd6": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "单图检索拟合铰接资产，构建任务就绪仿真资产，主要贡献是仿真资产构建软件。",
+    "needs_review": true,
+    "main_contribution": "单图检索拟合铰接资产的任务就绪仿真资产构建系统（AffordCraft）",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "df6eddbc51aebe3b0f140c30a323329983e0355b1579d21c989892c76b4c47a6": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "提出残差在线自适应预测器，用于预训练世界模型在线修正，验证四足机器人状态预测。",
+    "needs_review": false,
+    "main_contribution": "残差在线自适应预测器用于预训练世界模型在线修正（ReKAP）",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "deec7d4d8f7e399db73e2bf1d962b513b6f0dd9eb0c8a9e4c38f9dc01405618f": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "提出RoboSimReady基准与测试协议，主打可复用仿真世界构建，属软件工具。",
+    "needs_review": false,
+    "main_contribution": "RoboSimReady Real2Sim基准与仿真就绪测试协议",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "11facb2fecfa9fbca83a6419c31ea8d5df7e759fd87501848c4b45ea96258026": {
+    "primary_category": "特种应用与产品",
+    "secondary_categories": [],
+    "reason": "为危险品处理机器人综述，未提出本文新方法或产品，贡献不足。",
+    "needs_review": true,
+    "main_contribution": "危险品处理机器人综述，无本文新方法或产品",
+    "model_confidence": "LOW",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "213d34d639e85ce92f8f405f4438002ee457f71a52ca5c0917679c934965dd28": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "提出EMS-Nav多尺度导航框架，以局部空间组织感知与导航，属空间导航。",
+    "needs_review": false,
+    "main_contribution": "EMS-Nav多尺度导航框架，以局部空间组织感知与导航",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "2afb2579f6b6f65c8007f7be90b264110381fecc2d73050997867439ec4578c0": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "发布协同SLAM优化基准数据集，包含24个真实世界激光雷达数据集，主输出为可重用基准。",
+    "needs_review": false,
+    "main_contribution": "协同SLAM优化基准数据集(COSMO-Bench)",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "9f0bf88c01fcc8013d38a2d2bad241eac303ae00d26d7b2a2632d26d69e5bfc9": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "基于视觉语言模型与强化学习集成的四足指令跟随导航，主导航策略属感知建图与导航范畴。",
+    "needs_review": false,
+    "main_contribution": "基于视觉语言模型与强化学习集成的四足指令跟随导航系统",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "66d596a6f23516cd2d5eb2937de8b05575a6b5554a80186a5a036a8be78a278f": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "基于LaneATT架构的大棚实时行行检测与导航系统，主贡献为视觉感知与导航策略。",
+    "needs_review": false,
+    "main_contribution": "基于LaneATT架构的大棚实时行行检测与导航系统",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "a90903e5ee3d1548cb68f4b24af0f9d47b6e22f25ccd7e2aa0d140b71bb5949b": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "该文提出了一种模块集成方法并利用预测误差最小化降低训练成本，属于大脑与具身智能创新。",
+    "needs_review": true,
+    "main_contribution": "提出模块切换机制基于预测误差最小化，构建门开启实体预测模型",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "bb97fdc9b672a902f28e6c75f9ec1beb61a229dca536c67decc2015839191b8d": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "标题为专题论文集、仅作领域概述，缺乏具体算法或交付成果，无法确认主要贡献。",
+    "needs_review": true,
+    "main_contribution": "发布专题论文集关于场地机器人与视觉系统的研究",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "94e9899f9508f9e28459a859a2d25a3ea0b15fa9a469d2d70a45e28f003afba1": {
+    "primary_category": "小脑与运动控制",
+    "secondary_categories": [],
+    "reason": "提出利用弗鲁德数根据足迹间距估计恐龙速度的运动力学方法",
+    "needs_review": true,
+    "main_contribution": "利用弗鲁德数根据足迹间距估计恐龙速度的方法",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "57568a2070295d5545225a4f2440aafb7f86d87be3034259f7500d2713918c3c": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "提出模块化边缘智能体支持语义导航与操作回放",
+    "needs_review": false,
+    "main_contribution": "模块化边缘智能体支持语义导航与操作回放",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "e7ce26310c9f0d0a8ae16a99ae95d55e64fbb09623e6e8e927a356e80f6d66a5": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "提供交互式语义地图编辑浏览器导入导出与A星路由工具",
+    "needs_review": true,
+    "main_contribution": "交互式语义地图编辑浏览器导入导出与A星路由工具",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "3f703d8b79d9c7bda189c3bf2f18e3f883b384ac71df6c354e92208f4003e21e": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "ROS2驱动为Lynxs10提供中间件，属基础软件，无新算法",
+    "needs_review": true,
+    "main_contribution": "ROS2驱动为Lynxs10提供中间件，属基础软件，无新算法",
+    "model_confidence": "LOW",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "11e57e18f738d6b8f24fb0e622e0b2b4ae2b964299ac78ac08ead2daa8ec7423": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "学习的导航协同层在多机器人环境中实现自主决策，提升任务完成率和速度",
+    "needs_review": false,
+    "main_contribution": "学习的导航协同层 (navRl)",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "7775409391aa4ae63706db9195bc294c7c9e89361b116468d6a674c056fac806": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "DexWAM是基于人类示范的通用世界动作模型，属大脑与具身智能的新范式",
+    "needs_review": false,
+    "main_contribution": "DexWAM通用世界动作模型",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "dcd1b467965417d0dacdaccb9b932598de0768ef1564399b4798e900d754ff57": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "PAI-Router是模型即服务路由中间件，统一AI与机器人执行，属基础软件。",
+    "needs_review": false,
+    "main_contribution": "PAI-Router模型即服务路由中间件，统一物理AI API与机器人执行接口",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "e179c1b326fdba8164750456a0818125972cb42383e4ae913efd01fb3ada269f": {
+    "primary_category": "小脑与运动控制",
+    "secondary_categories": [],
+    "reason": "提出混合系统控制敏感度分析与盐化矩阵扩展，应用于多接触事件下的腿式运动控制。",
+    "needs_review": false,
+    "main_contribution": "混合系统多接触事件控制敏感度分析与盐化矩阵扩展方法",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "a5d76e2ae55b5b1a4bd8a0adb1ee8de796ea60da7e0450c2a24521f057f56a5d": {
+    "primary_category": "小脑与运动控制",
+    "secondary_categories": [],
+    "reason": "ESM-VLA将事件关联空间记忆转化为操作动作条件，属于基于VLA操作动作生成",
+    "needs_review": false,
+    "main_contribution": "ESM-VLA事件关联空间记忆与操作动作条件生成框架",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "e78452adec35e4884a3a895064590a14cae528e0d784f0810f6e129179df3f54": {
+    "primary_category": "小脑与运动控制",
+    "secondary_categories": [],
+    "reason": "论文提出机器人基座放置优化框架但分类需结合运动控制语义",
+    "needs_review": true,
+    "main_contribution": "Flexible framework for robot base placement via optimization routine",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "166f56bdf54402489145915c22877d9432cdc5173145d029e8d5be0d79cc0445": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "论文提出开发期代理分叉扩展协议但属智能体开发方法",
+    "needs_review": true,
+    "main_contribution": "Development-time agent fork scaling protocol for LLM-free robot policies",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "602c93514139a47c0b407f27edb12eb5d779f9e3a23f645a6b0192a6c6158078": {
+    "primary_category": "特种应用与产品",
+    "secondary_categories": [],
+    "reason": "提出统一AI、嵌入式、仿真与机械设计的自主配送机器人系统",
+    "needs_review": false,
+    "main_contribution": "统一AI、嵌入式、仿真与机械设计的自主配送机器人系统",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "2771aa70778bfc067e0d8101bb0000277bec0a04dc5d43b40ef08a526a88a6eb": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "提出基于时序逻辑的视觉-语言-动作模型TL-VLA",
+    "needs_review": false,
+    "main_contribution": "基于时序逻辑的视觉-语言-动作模型TL-VLA",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "3eb9270aa4957548203a8cd6ed5ee784d00b8c28c5386073bae59b46d9ab0fa4": {
+    "primary_category": "小脑与运动控制",
+    "secondary_categories": [],
+    "reason": "提出级联保真度MPC实现无调参全身控制框架",
+    "needs_review": true,
+    "main_contribution": "级联保真度MPC无调参全身控制框架",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "ed57d60c9a6b4d5deeed570adb1fc042fac5daa546bb1984a26e8298bae76e80": {
+    "primary_category": "硬件与防爆",
+    "secondary_categories": [],
+    "reason": "设计三种行驶机构并共享传感计算核心完成管道测试",
+    "needs_review": true,
+    "main_contribution": "设计三种可更换行驶机构并共享传感计算核心",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "309231315cec36f71f306c703a0f46b8d000f86fc1503914041f81f1768fda1a": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "提出各语义类别球性高程几何先验并融合视觉模型预测",
+    "needs_review": true,
+    "main_contribution": "提出各语义类别球性高程几何先验并融合视觉模型输出三维语义建图",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "06441587faee6ca24bf85e33585a8650538e14d105afd0d0508e8ecc1cece4e8": {
+    "primary_category": "小脑与运动控制",
+    "secondary_categories": [],
+    "reason": "扩展深度强化学习策略到腿轮机器人并构建长距离自主导航",
+    "needs_review": false,
+    "main_contribution": "扩展深度强化学习策略到腿轮机器人并构建长距离自主导航",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "9e34a94ea6e0401013ec900d6dde9b3ebb1f6647962847667943880edbbe76ee": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "提出Sim-to-Real转移分析框架及扰动自适应微调方法，提供完整训练部署管道",
+    "needs_review": false,
+    "main_contribution": "Sim-to-Real转移分析框架及扰动自适应微调方法",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "32075a130b92c70534cec98b9425c0ec58a15ced9eb4d266a01ef4e1922b8a11": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "提出K9D grounding架构，实现无记忆操作",
+    "needs_review": false,
+    "main_contribution": "K9D grounding架构，实现无记忆操作",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "fbb6262480042fbaaa2d7521321ff408a3692480c303e64af1442ab94f12f75b": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "提出RadarTrack相位基odometry框架，实现雷达单芯片全向位移估计",
+    "needs_review": false,
+    "main_contribution": "RadarTrack相位基odometry框架，实现雷达单芯片全向位移估计",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "1d6c200efcfd7c8c0f20eec7052a8946c0de8288a6582dc8aa2a69529e633550": {
+    "primary_category": "小脑与运动控制",
+    "secondary_categories": [],
+    "reason": "基于控制屏障函数的实时感知运动控制方法为六轮伸缩腿机器人",
+    "needs_review": false,
+    "main_contribution": "Real-time Perceptive Motion Control via Control Barrier Functions with Analytical Smoothing",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "fa78e2c3542fdc874d785f3410154eb808b43666e39b8db5de6515563dae410f": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "基于仿真足部跌落的地形可行性感知编码器用于人形机器人步态学习",
+    "needs_review": false,
+    "main_contribution": "SOLE: Simulated Foot Drops for Foothold Affordance Estimation and Perceptive Locomotion",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "586c170dfa97d759a33c6b7a164bec040bfea85e65f942f820f59601087f83e8": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "多机器人气体源定位的传输感知分层方法基于浓度风场边界流量比较",
+    "needs_review": false,
+    "main_contribution": "STAR: Hierarchical Multi-robot Gas Source Localization via Transport Sensing",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
   }
 }
