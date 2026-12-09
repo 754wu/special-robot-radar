@@ -2,25 +2,25 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2669；出现一项或以上疑点：1177。
+总资源：2713；出现一项或以上疑点：1201。
 
 ## 分类数量
 
-- 感知建图与导航: 938
-- 小脑与运动控制: 782
-- 基础软件与系统: 321
-- 特种应用与产品: 215
+- 感知建图与导航: 948
+- 小脑与运动控制: 795
+- 基础软件与系统: 333
+- 特种应用与产品: 217
+- 大脑与具身智能: 213
 - 硬件与防爆: 207
-- 大脑与具身智能: 206
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1049
-- THIN_ABSTRACT: 184
+- EXISTING_REVIEW: 1072
+- THIN_ABSTRACT: 185
 - HW_NO_EVIDENCE: 46
 - SOFT_ALGORITHM: 21
 - HW_ALGORITHM: 10
-- BRAIN_POLICY_REVIEW: 5
+- BRAIN_POLICY_REVIEW: 6
 - BRAIN_CONTROL: 3
 - NAV_AGENT_REVIEW: 2
 - APP_ALGORITHM: 2
@@ -28,20 +28,21 @@
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1049 条）
-- DarmawanRobotics/s10_ros2 | 当前：基础软件与系统 | 建议：待复核 | https://github.com/DarmawanRobotics/s10_ros2
-- guma-robots/unitree-layered-semantic-map | 当前：基础软件与系统 | 建议：待复核 | https://github.com/guma-robots/unitree-layered-semantic-map
-- aghasalim/electroclimb | 当前：硬件与防爆 | 建议：待复核 | https://github.com/aghasalim/electroclimb
+### EXISTING_REVIEW（1072 条）
+- drtikov/microbrainsforagents | 当前：基础软件与系统 | 建议：待复核 | https://github.com/drtikov/microbrainsforagents
+- som-anshu/house_cleaner_ws | 当前：特种应用与产品 | 建议：待复核 | https://github.com/som-anshu/house_cleaner_ws
 - SUSTechWLA/edge-agent-ros | 当前：大脑与具身智能 | 建议：待复核 | https://github.com/SUSTechWLA/edge-agent-ros
-- NavRl Vs OpenRMF for fleets | 当前：感知建图与导航 | 建议：待复核 | https://discourse.openrobotics.org/t/navrl-vs-openrmf-for-fleets/60704
-- Empowerment in Hybrid Dynamical Systems | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.09137
-- One Look Is All You Need: Robot Manipulation Without Memorization, 93.8% on LIBERO-PRO | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.08663
-- nacibulkeCZ/bricq | 当前：硬件与防爆 | 建议：待复核 | https://github.com/nacibulkeCZ/bricq
-- Simulator-as-Proxy World Model for Robot Manipulation | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2611.32786
-- AOPSI: Assisted On-Policy Self-Improvement for World Action Models | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.07980
-- NikoHsu/VLN-Dog | 当前：感知建图与导航 | 建议：待复核 | https://github.com/NikoHsu/VLN-Dog
-- mertcookimg/robot-system-quest | 当前：基础软件与系统 | 建议：待复核 | https://github.com/mertcookimg/robot-system-quest
-### THIN_ABSTRACT（184 条）
+- Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.11864
+- Scaling Quadruped World Models: A 120-Million-Parameter Predictive Model of the Unitree Go2 | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.11790
+- AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing | 当前：大脑与具身智能 | 建议：小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2612.12289
+- Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.12066
+- Scale2Act: Exploring Efficient Embodied Pretraining Recipe with Egocentric and Robot Experience | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.13357
+- VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.13613
+- Gravis: Embodied-Native Pretraining for Generalizable World Action Models | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2611.40617
+- Motion2Force: Motion-Conditioned Interaction-Force Augmentation for Humanoid Whole-Body Control | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.12764
+- Rover: an indoor object-search robot on ROS 2 Humble, with the safety veto kept outside ROS, now driving itself in a real home | 当前：特种应用与产品 | 建议：待复核 | https://discourse.openrobotics.org/t/rover-an-indoor-object-search-robot-on-ros-2-humble-with-the-safety-veto-kept-outside-ros-now-driving-itself-in-a-real-home/60742
+### THIN_ABSTRACT（185 条）
+- youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation | 当前：感知建图与导航 | 建议：待复核 | https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation
 - rajagopal95/bumpy_ws | 当前：基础软件与系统 | 建议：待复核 | https://github.com/rajagopal95/bumpy_ws
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - GH0ST9s/ros2-gazebo-differential-drive-robot | 当前：基础软件与系统 | 建议：待复核 | https://github.com/GH0ST9s/ros2-gazebo-differential-drive-robot
@@ -53,7 +54,6 @@
 - jinyang-ops/go2-sim-test-bench | 当前：基础软件与系统 | 建议：待复核 | https://github.com/jinyang-ops/go2-sim-test-bench
 - sujaypaul27/Firefighting-Robot-AquaFlare | 当前：特种应用与产品 | 建议：待复核 | https://github.com/sujaypaul27/Firefighting-Robot-AquaFlare
 - coverMoon/quadruped_control | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/coverMoon/quadruped_control
-- Gait-Aware Command Timing for Decentralized Quadruped Swarms | 当前：小脑与运动控制 | 建议：待复核 | https://doi.org/10.21203/rs.3.rs-11332226/v1
 ### HW_NO_EVIDENCE（46 条）
 - aghasalim/electroclimb | 当前：硬件与防爆 | 建议：待复核 | https://github.com/aghasalim/electroclimb
 - nacibulkeCZ/bricq | 当前：硬件与防爆 | 建议：待复核 | https://github.com/nacibulkeCZ/bricq
@@ -91,7 +91,8 @@
 - PaTS-Wheel: A Passively-Transformable Single-Part Wheel for Mobile Robot Navigation on Unstructured Terrain | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.1109/lra.2024.3389828
 - DeforMoBot: A Bio-Inspired Deformable Mobile Robot for Navigation Among Obstacles | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.1109/lra.2023.3273393
 - Research on the Design of Omni-Directional Mobile Robot for Sound Seeking, Positioning and Navigation | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.1109/incet57972.2023.10170055
-### BRAIN_POLICY_REVIEW（5 条）
+### BRAIN_POLICY_REVIEW（6 条）
+- AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing | 当前：大脑与具身智能 | 建议：小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2612.12289
 - ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation | 当前：大脑与具身智能 | 建议：小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2610.34370
 - PointWalker: Mapless Quadruped Locomotion Directly From Raw LiDAR Point Clouds | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2610.15548
 - MAPL: Multi-Objective Preference Learning for Robot Locomotion | 当前：大脑与具身智能 | 建议：小脑与运动控制（待复核）；待复核 | http://arxiv.org/abs/2606.25398v1

@@ -2,10 +2,14 @@
 
 模型最多审核两次，首次复核后第4至第7天安排二次复核；若API额度或故障未能及时执行则持续优先重试。两次后仍不明确的资源列于此处。
 
-- 资源数量：989
+- 资源数量：992
 
+- som-anshu/house_cleaner_ws | 特种应用与产品 | https://github.com/som-anshu/house_cleaner_ws
+- Gravis: Embodied-Native Pretraining for Generalizable World Action Models | 大脑与具身智能 | https://arxiv.org/abs/2611.40617
 - aghasalim/electroclimb | 硬件与防爆 | https://github.com/aghasalim/electroclimb
 - mertcookimg/robot-system-quest | 基础软件与系统 | https://github.com/mertcookimg/robot-system-quest
+- Aizazbadar/LLM-based-autonomous-warehouse-mobile-robot-using-ROS-2 | 大脑与具身智能 | https://github.com/Aizazbadar/LLM-based-autonomous-warehouse-mobile-robot-using-ROS-2
+- zxinyu-robot/portfolio | 基础软件与系统 | https://github.com/zxinyu-robot/portfolio
 - denglinc/legged_estimation | 感知建图与导航 | https://github.com/denglinc/legged_estimation
 - AntonioLAvila/quadruped_walking | 小脑与运动控制 | https://github.com/AntonioLAvila/quadruped_walking
 - Not Where You Think: Which Steps Matter to Robot Policies | 小脑与运动控制 | https://arxiv.org/abs/2612.03212
@@ -26,7 +30,6 @@
 - ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation | 大脑与具身智能 | https://arxiv.org/abs/2611.39103
 - PaletteSim: Fast Multi-Engine Neural Simulation | 基础软件与系统 | https://arxiv.org/abs/2611.38697
 - Nothing to Disagree About: Ensemble Disagreement as an Uncertainty Estimate in Frozen-Feature World Models | 大脑与具身智能 | https://arxiv.org/abs/2611.38748
-- Gravis: Embodied-Native Pretraining for Generalizable World Action Models | 大脑与具身智能 | https://arxiv.org/abs/2611.40617
 - Hands-Free Hazards: Robotic Innovations in Chemical and Radioactive Material Handling | 特种应用与产品 | https://doi.org/10.3390/eng7120673
 - I spent Thanksgiving break turning ordinary sensors into intelligent ROS 2 network nodes! 🤖 | 基础软件与系统 | https://discourse.openrobotics.org/t/i-spent-thanksgiving-break-turning-ordinary-sensors-into-intelligent-ros-2-network-nodes/60442
 - Announcement of the upcoming meeting on 7 December | 基础软件与系统 | https://discourse.openrobotics.org/t/announcement-of-the-upcoming-meeting-on-7-december/60424
@@ -269,7 +272,6 @@
 - Upcoming ROS 2 Workshop: Building AI Robots with Vision-Language Models and ROS 2 | 基础软件与系统 | https://discourse.openrobotics.org/t/upcoming-ros-2-workshop-building-ai-robots-with-vision-language-models-and-ros-2/59032
 - Beyond Callback Scheduling: Choosing Where Computation Executes in ROS 2 with C++26 | 基础软件与系统 | https://discourse.openrobotics.org/t/beyond-callback-scheduling-choosing-where-computation-executes-in-ros-2-with-c-26/59021
 - Founding Robotics Engineer - Subsea/Autonomy | 基础软件与系统 | https://discourse.openrobotics.org/t/founding-robotics-engineer-subsea-autonomy/59020
-- som-anshu/house_cleaner_ws | 特种应用与产品 | https://github.com/som-anshu/house_cleaner_ws
 - ACE-Brain-0.6: Scaling Spatial Grounding for Physical Foundation Models | 大脑与具身智能 | https://arxiv.org/abs/2610.27040
 - A Head Camera Is (Almost) All You Need: An Electronics-Free UMI Glove Labelled and Observed by One Moving Camera | 硬件与防爆 | https://arxiv.org/abs/2610.27622
 - Fast Motion Retargeting Pipeline for Scalable Humanoid Robot Learning | 小脑与运动控制 | https://arxiv.org/abs/2610.28470
@@ -352,6 +354,7 @@
 - SmellDiffusion: Diffusion-Based Quadruped Navigation with Olfactory Scene Graphs | 感知建图与导航 | https://doi.org/10.48550/arxiv.2609.20624
 - Feedback-Modulated Harmonic Policies for Quadruped Locomotion | 小脑与运动控制 | http://arxiv.org/abs/2609.17946v1
 - GLAMDRING: Gait Learning And Morphology co-Design via Reinforcement LearnING of CPGs | 硬件与防爆 | https://doi.org/10.48550/arxiv.2609.19452
+- Embedding Physics Priors in Robot Learning: A Survey | 基础软件与系统 | https://doi.org/10.48550/arxiv.2609.22319
 - Gait-Dependent Effects on Quadruped Locomotion for Load-Carrying using Passive Mechanism | 小脑与运动控制 | http://arxiv.org/abs/2609.11059v2
 - Quadruped Obstacle Avoidance and Footstep Planning With Distributed Low-Cost Time-of-Flight Sensors | 感知建图与导航 | https://doi.org/10.1109/lra.2026.3732834
 - From LLM-Generated Specifications to Learned Quadruped Locomotion | 小脑与运动控制 | http://arxiv.org/abs/2609.07111v1
