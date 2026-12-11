@@ -2,20 +2,20 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2730；出现一项或以上疑点：1217。
+总资源：2752；出现一项或以上疑点：1248。
 
 ## 分类数量
 
-- 感知建图与导航: 952
-- 小脑与运动控制: 799
-- 基础软件与系统: 339
-- 大脑与具身智能: 217
-- 特种应用与产品: 216
-- 硬件与防爆: 207
+- 感知建图与导航: 962
+- 小脑与运动控制: 800
+- 基础软件与系统: 343
+- 大脑与具身智能: 221
+- 特种应用与产品: 218
+- 硬件与防爆: 208
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1089
+- EXISTING_REVIEW: 1125
 - THIN_ABSTRACT: 185
 - HW_NO_EVIDENCE: 46
 - SOFT_ALGORITHM: 20
@@ -28,19 +28,19 @@
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1089 条）
+### EXISTING_REVIEW（1125 条）
+- shanto006/Vision-Based-Quadruped-Assistant-Robot | 当前：感知建图与导航 | 建议：待复核 | https://github.com/shanto006/Vision-Based-Quadruped-Assistant-Robot
+- daiyuqing98/Chemscape | 当前：特种应用与产品 | 建议：待复核 | https://github.com/daiyuqing98/Chemscape
 - drtikov/microbrainsforagents | 当前：基础软件与系统 | 建议：待复核 | https://github.com/drtikov/microbrainsforagents
+- Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.15069
+- Quantised GBP: Information Theoretic Compression For Multi-Robot Communication | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.17096
+- What Happens to the Goal? Distinct Failures of Policy Alignment in Goal Misgeneralization | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2610.19731
+- Adaptive Arbitration in Command Space for Target Following Under Passability Mismatch | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.16210
+- Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.16946
 - survive-in-night/SteadyBot | 当前：基础软件与系统 | 建议：待复核 | https://github.com/survive-in-night/SteadyBot
 - Humobot1812/CAVE_DIVER_6_Wheeled_Rover | 当前：特种应用与产品 | 建议：待复核 | https://github.com/Humobot1812/CAVE_DIVER_6_Wheeled_Rover
 - darshmenon/quadruped-robotics-stack | 当前：基础软件与系统 | 建议：待复核 | https://github.com/darshmenon/quadruped-robotics-stack
 - melanicandra/ASRC-Project-1 | 当前：基础软件与系统 | 建议：待复核 | https://github.com/melanicandra/ASRC-Project-1
-- RobotDLSS: Sim-to-Real Rendering from Reference Images | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.14021
-- NablaEngine: Efficient Differentiable Simulation with Exact Gradients of Convex Soft-Contact Dynamics for Robotics | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.14423
-- AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.15111
-- Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.15069
-- Running the Universal Robots ROS 2 driver on the camera: OAK 4 Lite ToF on a UR7e wrist | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/running-the-universal-robots-ros-2-driver-on-the-camera-oak-4-lite-tof-on-a-ur7e-wrist/60761
-- som-anshu/house_cleaner_ws | 当前：特种应用与产品 | 建议：待复核 | https://github.com/som-anshu/house_cleaner_ws
-- SUSTechWLA/edge-agent-ros | 当前：大脑与具身智能 | 建议：待复核 | https://github.com/SUSTechWLA/edge-agent-ros
 ### THIN_ABSTRACT（185 条）
 - youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation | 当前：感知建图与导航 | 建议：待复核 | https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation
 - rajagopal95/bumpy_ws | 当前：基础软件与系统 | 建议：待复核 | https://github.com/rajagopal95/bumpy_ws

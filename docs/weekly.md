@@ -1,8 +1,8 @@
 # 特种机器人七日技术简报
 
-生成时间：2026-12-10T16:25:31.962091+00:00
+生成时间：2026-12-11T17:43:29.998892+00:00
 
-最近 7 天首次记录 **166** 条；本轮新增 **0** 条；总库存 **2730** 条。
+最近 7 天首次记录 **163** 条；本轮新增 **0** 条；总库存 **2752** 条。
 
 **注意：**‘七日’按首次入库时间统计，不代表论文发表于最近七天；相关度评分只是初筛优先级，不是成熟度或质量评级。
 
@@ -10,8 +10,6 @@
 
 - [Design and Development of a Modular Pipe-Inspection Robot with Interchangeable Locomotion Systems](https://doi.org/10.54327/set2027/v7.i1.433) | 论文（摘要） | 特种场景直接相关 | 匹配度 77/100
   - 行业筛选：特种场景直接相关；方向：小脑与运动控制；关联：工业与能源巡检。来源期刊/会议：Science Engineering and Technology。This study describes an energy and water (EW) infrastructure modular pipe-inspection robot i（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
-- [Unlocking the full potential of a highly dynamic soft electrohydraulic crawler](https://doi.org/10.21203/rs.3.rs-11928421/v1) | 论文（摘要） | 特种场景直接相关 | 匹配度 71/100
-  - 行业筛选：特种场景直接相关；方向：小脑与运动控制；关联：消防与应急救援。来源期刊/会议：Research Square。Small-scale terrestrial soft robots hold well-recognized great application potential for navigating complex uns（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [SPPIRO: a Soft, Power-autonomous, Proprioceptive In-pipe Robot for adaptive inspection in complex pipeline environments](https://doi.org/10.1038/s44182-026-00093-0) | 论文（摘要） | 特种场景直接相关 | 匹配度 71/100
   - 行业筛选：特种场景直接相关；方向：特种应用与产品；关联：工业与能源巡检。来源期刊/会议：npj Robotics。Subterranean and industrial pipelines are critical infrastructure for transporting water, oil, and gas, yet their （仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [nacibulkeCZ/bricq](https://github.com/nacibulkeCZ/bricq) | 代码仓库更新 | 可迁移的机器人关键技术 | 匹配度 68/100
@@ -20,11 +18,13 @@
 ## 基础软件与系统
 
 - [FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments](https://arxiv.org/abs/2612.12106) | 论文（摘要） | 特种场景直接相关 | 匹配度 80/100
-  - 行业筛选：特种场景直接相关；方向：基础软件与系统；关联：消防与应急救援。arXiv:2612.12106v1 Announce Type: new Abstract: Multi-agent robotic systems offer a promising approach to search and rescue in indoor f（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+  - 行业筛选：特种场景直接相关；方向：基础软件与系统；关联：消防与应急救援。arXiv:2612.12106v2 Announce Type: replace Abstract: Multi-agent robotic systems offer a promising approach to search and rescue in indo（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [QuadVerse: An Integrated Framework Aligning Visual-Physical Reality for Quadruped Simulation](https://doi.org/10.48550/arxiv.2606.07118) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 74/100
   - 行业筛选：可迁移的机器人关键技术；方向：基础软件与系统；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：arXiv。Simulation is central to robot learning, yet the sim-to-real gap remains a major bottleneck. Existing approaches often ta（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Heterogeneous Robot Teams With Unified Perception and Autonomy: How Team CSIRO Data61 Tied for the Top Score at the DARPA Subterranean Challenge](https://doi.org/10.1109/tfr.2024.3522063) | 论文（摘要） | 特种场景直接相关 | 匹配度 72/100
   - 行业筛选：特种场景直接相关；方向：感知建图与导航；关联：野外与特种地形。来源期刊/会议：IEEE transactions on field robotics.。The Defense Advanced Research Projects Agency (DARPA) Subterranean Challenge (SubT Challen（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation](https://doi.org/10.48550/arxiv.2612.14607) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 70/100
+  - 行业筛选：可迁移的机器人关键技术；方向：基础软件与系统；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：arXiv。Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indo（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [melanicandra/ASRC-Project-1](https://github.com/melanicandra/ASRC-Project-1) | 代码仓库更新 | 可迁移的机器人关键技术 | 匹配度 69/100
   - 行业筛选：可迁移的机器人关键技术；方向：特种应用与产品；关联：特种机器人共性技术（需核验应用适配性）。Autonomous Mobile Robot using ROS 2 Jazzy and Gazebo Harmonic – Project 1 Arsitektur dan Sistem Robot Cerdas.（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [EgoHome: Benchmarking Fine-Grained Egocentric Annotations across Temporal Granularities](https://arxiv.org/abs/2612.08218) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 64/100
@@ -33,8 +33,6 @@
   - 行业筛选：可迁移的机器人关键技术；方向：基础软件与系统；关联：特种机器人共性技术（需核验应用适配性）。Hi Marinetronics fellows! I’m building a multi-sensor payload (in a BlueRobotics enclosure with Dome Port) Pressure sensor 9 DOFs MEMS （仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [OpenRUA: What if coding agents just used native ROS 2 directly?](https://discourse.openrobotics.org/t/openrua-what-if-coding-agents-just-used-native-ros-2-directly/60592) | 社区动态 | 可迁移的机器人关键技术 | 匹配度 63/100
   - 行业筛选：可迁移的机器人关键技术；方向：基础软件与系统；关联：特种机器人共性技术（需核验应用适配性）。Hi everyone, Most LLM-for-robotics projects start by building a custom layer between the model and the robot: bespoke action primitives（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
-- [RobotDLSS: Sim-to-Real Rendering from Reference Images](https://arxiv.org/abs/2612.14021) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 62/100
-  - 行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2612.14021v1 Announce Type: new Abstract: Simulation is fundamental to scaling robot learning, yet images rendered in simulation （仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 
 ## 小脑与运动控制
 
@@ -48,12 +46,12 @@
   - 行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：arXiv。Legged robots require accurate perception of both their internal states and surrounding environments to traverse challeng（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Mini Pupper v4 on an obstacle course: ROS 2 navigation with a reinforcement-learned walk](https://discourse.openrobotics.org/t/mini-pupper-v4-on-an-obstacle-course-ros-2-navigation-with-a-reinforcement-learned-walk/60564) | 社区动态 | 可迁移的机器人关键技术 | 匹配度 72/100
   - 行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。Hi everyone, We at MangDang have been teaching our small quadruped, Mini Pupper v4, to walk for the last couple of months. Recently we （仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [A Foot Resistive Force Model for Legged Locomotion on Muddy Terrains](https://doi.org/10.1109/tmech.2026.3694687) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 72/100
+  - 行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：IEEE/ASME Transactions on Mechatronics。Legged robots face significant challenges in moving and navigating on deformable and hig（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Parkour in the wild: Learning a general and extensible agile locomotion policy using multi-expert distillation and RL fine-tuning](https://doi.org/10.1177/02783649261455067) | 论文（摘要） | 特种场景直接相关 | 匹配度 72/100
   - 行业筛选：特种场景直接相关；方向：小脑与运动控制；关联：消防与应急救援。来源期刊/会议：The International Journal of Robotics Research。Legged robots are well-suited for navigating terrains inaccessible to wheeled ro（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Quadruped Robot’s Gait Planning and Kinematic Analysis](https://doi.org/10.54254/2755-2721/111/2024ch0116) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 72/100
   - 行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Applied and Computational Engineering。Quadruped robots imitate the gait of animals in nature to achieve flexible and stable mov（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
-- [Shield-Loco: Shielding Locomotion Policies with Predictive Safety Filtering](https://doi.org/10.48550/arxiv.2606.07193) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 69/100
-  - 行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：arXiv。Reinforcement learning (RL) policies enable dynamic legged locomotion but lack mechanisms to avoid violations of safety c（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 
 ## 大脑与具身智能
 
@@ -78,27 +76,29 @@
 
 - [An IoT-Based Autonomous Firefighting Robot Using Multi-Sensor Fusion for Early Fire Detection](https://doi.org/10.3991/ijoe.v22i12.62486) | 论文（摘要） | 特种场景直接相关 | 匹配度 87/100
   - 行业筛选：特种场景直接相关；方向：感知建图与导航；关联：消防与应急救援。来源期刊/会议：International Journal of Online and Biomedical Engineering (iJOE)。Fire incidents in indoor environments require rapid detection（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [shanto006/Vision-Based-Quadruped-Assistant-Robot](https://github.com/shanto006/Vision-Based-Quadruped-Assistant-Robot) | 代码仓库更新 | 特种场景直接相关 | 匹配度 82/100
+  - 行业筛选：特种场景直接相关；方向：感知建图与导航；关联：消防与应急救援。A 12-DOF Wi-Fi-controlled quadruped assistant robot with ESP32-S3 locomotion control, ESP32-CAM live video streaming, and a web-based c（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [Real-time Obstacle Avoidance and Trajectory Optimization for Unstructured Terrain Robots](https://doi.org/10.65102/is20261263) | 论文（摘要） | 特种场景直接相关 | 匹配度 80/100
+  - 行业筛选：特种场景直接相关；方向：感知建图与导航；关联：消防与应急救援、野外与特种地形。来源期刊/会议：Ingegneria Sismica。Unstructured environment Autonomous navigation is a relatively new field of high priority research in roboti（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [SCOUTS: Multi-rescuee Escorting and Risk Clearance in Unknown Environments under Limited Communication](https://arxiv.org/abs/2612.16691) | 论文（摘要） | 特种场景直接相关 | 匹配度 79/100
+  - 行业筛选：特种场景直接相关；方向：感知建图与导航；关联：消防与应急救援。arXiv:2612.16691v1 Announce Type: new Abstract: Multi-robot teams are increasingly deployed in missions where multiple rescuees must tr（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [High-fidelity tunnel inspection and defect quantification via enhanced 3D Gaussian splatting and multimodal large language models](https://doi.org/10.1016/j.undsp.2026.10.003) | 论文（摘要） | 特种场景直接相关 | 匹配度 76/100
   - 行业筛选：特种场景直接相关；方向：特种应用与产品；关联：矿山与地下空间。来源期刊/会议：Underground Space。Timely detection and physically scaled area estimation of tunnel surface defects are essential for structural（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [AI-Powered Autonomous Robotic Inspection for Smart Renewable Energy Systems and Industrial Automation: Boustrophedon Coverage Path Planning and Long-Tail Photovoltaic Defect Classification](https://doi.org/10.1109/icrera71598.2026.11801683) | 论文（摘要） | 特种场景直接相关 | 匹配度 76/100
   - 行业筛选：特种场景直接相关；方向：感知建图与导航；关联：工业与能源巡检。来源期刊/会议：2026 15th International Conference on Renewable Energy Research and Applications (ICRERA)。（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
-- [Special Issue on Field Robotics with Vision Systems](https://doi.org/10.20965/jrm.2021.p1215) | 论文（摘要） | 特种场景直接相关 | 匹配度 76/100
-  - 行业筛选：特种场景直接相关；方向：感知建图与导航；关联：野外与特种地形。来源期刊/会议：Journal of Robotics and Mechatronics。 Field robotics has been undergoing rapid progress in recent years. It addresses a wide ra（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [CO-SIMULATION MODELLING AND AI-INSPIRED OBSTACLE AVOIDANCE OF A DIFFERENTIAL-DRIVE MOBILE ROBOT USING ROS AND MATLAB/SIMULINK](https://doi.org/10.17683/ijomam/issue26/v2.3) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 75/100
   - 行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：International Journal of Mechatronics and Applied Mechanics。This paper presents a complete co-simulation and rapid-prototyping （仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Simulation of Mobile Robot Navigation System using Hector SLAM on ROS](https://doi.org/10.30871/ji.v16i1.5755) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 75/100
   - 行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：JURNAL INTEGRASI。 The ability to move from one point to the destination point autonomously is very necessary in AMR robots, to （仅按标题/摘要/仓库简介筛选，未验证实际部署。）
-- [A Review of Deep Reinforcement Learning and SLAM Fusion for Mobile Robot Navigation](https://doi.org/10.54254/2755-2721/2026.ld39778) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 74/100
-  - 行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Applied and Computational Engineering。To meet the need for coordinated localization, mapping, decision-making, and control when（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
-- [Attention augmented soft actor critic with hindsight experience replay and adaptive curriculum learning for autonomous mobile robot navigation in dynamic cluttered environments](https://doi.org/10.1007/s44163-026-02919-0) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 74/100
-  - 行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Discover Artificial Intelligence。Scaling deep reinforcement learning (DRL) for autonomous mobile robot navigation to cluttered,（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 
 ## 特种应用与产品
 
-- [Hands-Free Hazards: Robotic Innovations in Chemical and Radioactive Material Handling](https://doi.org/10.3390/eng7120673) | 论文（摘要） | 特种场景直接相关 | 匹配度 83/100
-  - 行业筛选：特种场景直接相关；方向：感知建图与导航；关联：消防与应急救援、排爆与高风险作业。来源期刊/会议：Eng—Advances in Engineering。Robotic systems are increasingly used to minimize human exposure to hazardous chemicals and radioac（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Humobot1812/CAVE_DIVER_6_Wheeled_Rover](https://github.com/Humobot1812/CAVE_DIVER_6_Wheeled_Rover) | 代码仓库更新 | 特种场景直接相关 | 匹配度 80/100
   - 行业筛选：特种场景直接相关；方向：感知建图与导航；关联：防爆石化与危险环境。Autonomous 6-wheeled subterranean rover with rocker suspension, dual RGB/thermal vision on a 2-DOF gimbal, 6-channel hazardous gas tele（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [Design and Greenhouse Sensing-Layer Validation of a Low-Cost Modular Agricultural Robot for Environmental Sensing, Telemetry and Remote Supervision in Precision Agriculture](https://doi.org/10.3390/agronomy16121139) | 论文（摘要） | 特种场景直接相关 | 匹配度 79/100
+  - 行业筛选：特种场景直接相关；方向：特种应用与产品；关联：野外与特种地形。来源期刊/会议：Agronomy。Wireless sensor networks (WSNs), IoT-enabled sensing, and mobile platforms are increasingly used in precision agricult（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [daiyuqing98/Chemscape](https://github.com/daiyuqing98/Chemscape) | 代码仓库更新 | 特种场景直接相关 | 匹配度 75/100
+  - 行业筛选：特种场景直接相关；方向：特种应用与产品；关联：防爆石化与危险环境、工业与能源巡检。Open-source virtual chemical plant workshops (Scenes 001 & 002) for industrial inspection robot training (OpenUSD / Isaac Sim / glTF)（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Rover: an indoor object-search robot on ROS 2 Humble, with the safety veto kept outside ROS, now driving itself in a real home](https://discourse.openrobotics.org/t/rover-an-indoor-object-search-robot-on-ros-2-humble-with-the-safety-veto-kept-outside-ros-now-driving-itself-in-a-real-home/60742) | 社区动态 | 可迁移的机器人关键技术 | 匹配度 72/100
   - 行业筛选：可迁移的机器人关键技术；方向：基础软件与系统；关联：特种机器人共性技术（需核验应用适配性）。Rover is an open-source indoor robot that searches a house for an object you name: your keys, a shoe, the TV remote. It runs on a Waves（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 
