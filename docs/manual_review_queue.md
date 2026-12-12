@@ -2,12 +2,17 @@
 
 模型最多审核两次，首次复核后第4至第7天安排二次复核；若API额度或故障未能及时执行则持续优先重试。两次后仍不明确的资源列于此处。
 
-- 资源数量：1015
+- 资源数量：1024
 
 - darshmenon/quadruped-robotics-stack | 基础软件与系统 | https://github.com/darshmenon/quadruped-robotics-stack
 - som-anshu/house_cleaner_ws | 特种应用与产品 | https://github.com/som-anshu/house_cleaner_ws
+- SUSTechWLA/edge-agent-ros | 基础软件与系统 | https://github.com/SUSTechWLA/edge-agent-ros
 - Gravis: Embodied-Native Pretraining for Generalizable World Action Models | 大脑与具身智能 | https://arxiv.org/abs/2611.40617
+- DarmawanRobotics/s10_ros2 | 基础软件与系统 | https://github.com/DarmawanRobotics/s10_ros2
+- guma-robots/unitree-layered-semantic-map | 基础软件与系统 | https://github.com/guma-robots/unitree-layered-semantic-map
 - aghasalim/electroclimb | 硬件与防爆 | https://github.com/aghasalim/electroclimb
+- Empowerment in Hybrid Dynamical Systems | 小脑与运动控制 | https://arxiv.org/abs/2612.09137
+- One Look Is All You Need: Robot Manipulation Without Memorization, 93.8% on LIBERO-PRO | 大脑与具身智能 | https://arxiv.org/abs/2612.08663
 - nacibulkeCZ/bricq | 硬件与防爆 | https://github.com/nacibulkeCZ/bricq
 - Simulator-as-Proxy World Model for Robot Manipulation | 基础软件与系统 | https://arxiv.org/abs/2611.32786
 - AOPSI: Assisted On-Policy Self-Improvement for World Action Models | 小脑与运动控制 | https://arxiv.org/abs/2612.07980
@@ -19,6 +24,7 @@
 - OpenRUA: What if coding agents just used native ROS 2 directly? | 基础软件与系统 | https://discourse.openrobotics.org/t/openrua-what-if-coding-agents-just-used-native-ros-2-directly/60592
 - denglinc/legged_estimation | 感知建图与导航 | https://github.com/denglinc/legged_estimation
 - Annealed Particle Consensus for Multimodal Motion Planning | 感知建图与导航 | https://arxiv.org/abs/2612.07001
+- BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies | 大脑与具身智能 | https://arxiv.org/abs/2612.07080
 - AntonioLAvila/quadruped_walking | 小脑与运动控制 | https://github.com/AntonioLAvila/quadruped_walking
 - Not Where You Think: Which Steps Matter to Robot Policies | 小脑与运动控制 | https://arxiv.org/abs/2612.03212
 - HAM-VLN: Harnessing Hierarchical Agentic Memory for Zero-Shot Vision-and-Language Navigation | 感知建图与导航 | https://arxiv.org/abs/2607.29600
@@ -29,6 +35,7 @@
 - Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents | 大脑与具身智能 | https://arxiv.org/abs/2612.05002
 - HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation | 大脑与具身智能 | https://arxiv.org/abs/2612.01281
 - Resource-Efficient Cloud-Assisted VLA Robot Manipulation Robust Against Communication Delay | 小脑与运动控制 | https://arxiv.org/abs/2612.00984
+- SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion | 小脑与运动控制 | https://arxiv.org/abs/2612.01397
 - ReKAP: Residual Koopman Adaptation of Pretrained World Models | 大脑与具身智能 | https://arxiv.org/abs/2612.00711
 - RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction? | 基础软件与系统 | https://arxiv.org/abs/2612.00957
 - WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image | 基础软件与系统 | https://arxiv.org/abs/2612.00969
@@ -117,6 +124,7 @@
 - JointGV: Structure-Aware Correction of Visual World Models with Parallel Graph Dynamics for Long-Horizon Modeling | 大脑与具身智能 | https://arxiv.org/abs/2611.22543
 - xvcenh/wheel-leg | 特种应用与产品 | https://github.com/xvcenh/wheel-leg
 - Founding Machine Learning - World Models at One Robot.io SF,CA | 大脑与具身智能 | https://discourse.openrobotics.org/t/founding-machine-learning-world-models-at-one-robot-io-sf-ca/59929
+- Improving Zero-shot 3D Semantic Mapping in Offroad with Geometric Priors | 感知建图与导航 | https://doi.org/10.48550/arxiv.2611.24696
 - FlightOps invite-only beta: see why a ROS 2 launch is broken while it runs (Humble, Jazzy) | 基础软件与系统 | https://discourse.openrobotics.org/t/flightops-invite-only-beta-see-why-a-ros-2-launch-is-broken-while-it-runs-humble-jazzy/59905
 - Wled_ros_driver: control WLED LED strips from ROS 2 | 基础软件与系统 | https://discourse.openrobotics.org/t/wled-ros-driver-control-wled-led-strips-from-ros-2/59891
 - iit-DLSLab/basic-locomotion-isaaclab | 基础软件与系统 | https://github.com/iit-DLSLab/basic-locomotion-isaaclab
@@ -136,6 +144,7 @@
 - PROOF: Perceptive Robustness via Out-of-Distribution Fallback for Legged Locomotion | 小脑与运动控制 | https://arxiv.org/abs/2611.18305
 - Racing the Clock: Teaching VLNs Budget-Conditioned Object Search | 感知建图与导航 | https://arxiv.org/abs/2611.17442
 - Grounding Object-to-Object Hazard Reasoning into 3D Risk Fields for Task-Conditioned Safety | 大脑与具身智能 | https://arxiv.org/abs/2611.17566
+- Long-Distance Real-World Navigation of the Legged-Wheeled Robot Go2-W Using Deep Reinforcement Learning | 感知建图与导航 | https://arxiv.org/abs/2606.21387
 - Runtime governability in ROS 2: where should changing operating conditions be handled? | 基础软件与系统 | https://discourse.openrobotics.org/t/runtime-governability-in-ros-2-where-should-changing-operating-conditions-be-handled/59823
 - DarmawanRobotics/Pashupati | 特种应用与产品 | https://github.com/DarmawanRobotics/Pashupati
 - cohend2012/ROS2_Nav2_Mako | 感知建图与导航 | https://github.com/cohend2012/ROS2_Nav2_Mako
@@ -423,6 +432,7 @@
 - Deep Reinforcement Learning for Mobile Robot Navigation in Indoor Environments | 感知建图与导航 | https://doi.org/10.1109/raiie70320.2026.11566902
 - A Multi-Scale Structured Exploration Mechanism for Deep Reinforcement Learning in Quadruped Robot Control | 小脑与运动控制 | https://doi.org/10.1109/csis-iac70275.2026.11585057
 - Leg Motion Control of a Flyable Dual-Wheel-Legged Robot Based on ADRC | 小脑与运动控制 | https://doi.org/10.1109/ccdc69976.2026.11560444
+- NavRL++: A System-Level Framework for Improving Sim-to-Real Transfer in Reinforcement Learning-Based Robot Navigation | 感知建图与导航 | https://doi.org/10.48550/arxiv.2605.15559
 - Toward Seamless Physical Human-Humanoid Interaction: Insights from Control, Intent, and Modeling with a Vision for What Comes Next | 大脑与具身智能 | https://doi.org/10.1007/s10846-026-02401-0
 - SR-Platform: An Agentic Pipeline for Natural Language-Driven Robot Simulation Environment Synthesis | 基础软件与系统 | https://doi.org/10.48550/arxiv.2605.14700
 - Experimental Assessment of the Performance of the Snake Robot | 硬件与防爆 | https://doi.org/10.25130/tjes.33.1.23
@@ -1018,4 +1028,3 @@
 - Minimum‐time row transition control of a vision‐guided agricultural robot | 小脑与运动控制 | https://doi.org/10.1002/rob.22053
 - Generalization Bounded Implicit Learning of Nearly Discontinuous Functions | 小脑与运动控制 | https://doi.org/10.48550/arxiv.2112.06881
 - Structure optimization and gait analysis of parallel quadruped robot | 硬件与防爆 | https://doi.org/10.1117/12.2625261
-- Design and Implementation of Intelligent EOD System Based on Six-Rotor UAV | 硬件与防爆 | https://doi.org/10.3390/drones5040146
