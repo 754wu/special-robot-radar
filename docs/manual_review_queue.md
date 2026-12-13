@@ -2,26 +2,39 @@
 
 模型最多审核两次，首次复核后第4至第7天安排二次复核；若API额度或故障未能及时执行则持续优先重试。两次后仍不明确的资源列于此处。
 
-- 资源数量：1024
+- 资源数量：1043
 
+- drtikov/microbrainsforagents | 基础软件与系统 | https://github.com/drtikov/microbrainsforagents
 - darshmenon/quadruped-robotics-stack | 基础软件与系统 | https://github.com/darshmenon/quadruped-robotics-stack
 - som-anshu/house_cleaner_ws | 特种应用与产品 | https://github.com/som-anshu/house_cleaner_ws
 - SUSTechWLA/edge-agent-ros | 基础软件与系统 | https://github.com/SUSTechWLA/edge-agent-ros
+- Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots | 小脑与运动控制 | https://arxiv.org/abs/2612.11864
+- Scaling Quadruped World Models: A 120-Million-Parameter Predictive Model of the Unitree Go2 | 大脑与具身智能 | https://arxiv.org/abs/2612.11790
+- Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware | 大脑与具身智能 | https://arxiv.org/abs/2612.12066
+- Scale2Act: Exploring Efficient Embodied Pretraining Recipe with Egocentric and Robot Experience | 基础软件与系统 | https://arxiv.org/abs/2612.13357
+- VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms | 基础软件与系统 | https://arxiv.org/abs/2612.13613
 - Gravis: Embodied-Native Pretraining for Generalizable World Action Models | 大脑与具身智能 | https://arxiv.org/abs/2611.40617
+- Motion2Force: Motion-Conditioned Interaction-Force Augmentation for Humanoid Whole-Body Control | 小脑与运动控制 | https://arxiv.org/abs/2612.12764
+- Rover: an indoor object-search robot on ROS 2 Humble, with the safety veto kept outside ROS, now driving itself in a real home | 特种应用与产品 | https://discourse.openrobotics.org/t/rover-an-indoor-object-search-robot-on-ros-2-humble-with-the-safety-veto-kept-outside-ros-now-driving-itself-in-a-real-home/60742
+- SBOM generation for ROS 2 packages : existing initiatives and collaboration opportunities | 基础软件与系统 | https://discourse.openrobotics.org/t/sbom-generation-for-ros-2-packages-existing-initiatives-and-collaboration-opportunities/60731
 - DarmawanRobotics/s10_ros2 | 基础软件与系统 | https://github.com/DarmawanRobotics/s10_ros2
 - guma-robots/unitree-layered-semantic-map | 基础软件与系统 | https://github.com/guma-robots/unitree-layered-semantic-map
 - aghasalim/electroclimb | 硬件与防爆 | https://github.com/aghasalim/electroclimb
 - Empowerment in Hybrid Dynamical Systems | 小脑与运动控制 | https://arxiv.org/abs/2612.09137
 - One Look Is All You Need: Robot Manipulation Without Memorization, 93.8% on LIBERO-PRO | 大脑与具身智能 | https://arxiv.org/abs/2612.08663
+- MULTIMODAL CONTROL METHODS FOR A MOBILE ROBO | 小脑与运动控制 | https://doi.org/10.17683/ijomam/issue26/v2.5
+- MultiModal UW Dataset and ROS2 Synchronization | 基础软件与系统 | https://discourse.openrobotics.org/t/multimodal-uw-dataset-and-ros2-synchronization/60672
 - nacibulkeCZ/bricq | 硬件与防爆 | https://github.com/nacibulkeCZ/bricq
 - Simulator-as-Proxy World Model for Robot Manipulation | 基础软件与系统 | https://arxiv.org/abs/2611.32786
 - AOPSI: Assisted On-Policy Self-Improvement for World Action Models | 小脑与运动控制 | https://arxiv.org/abs/2612.07980
+- Input-Output Identification of Rhythmic Hybrid Dynamical Systems via Discrete-Time Harmonic Transfer Functions and Lifting | 小脑与运动控制 | https://doi.org/10.48550/arxiv.2612.11291
 - NikoHsu/VLN-Dog | 感知建图与导航 | https://github.com/NikoHsu/VLN-Dog
 - mertcookimg/robot-system-quest | 基础软件与系统 | https://github.com/mertcookimg/robot-system-quest
 - How realistic is it to switch into a robotics software developer job at 50+? | 基础软件与系统 | https://discourse.openrobotics.org/t/how-realistic-is-it-to-switch-into-a-robotics-software-developer-job-at-50/60620
 - Aizazbadar/LLM-based-autonomous-warehouse-mobile-robot-using-ROS-2 | 大脑与具身智能 | https://github.com/Aizazbadar/LLM-based-autonomous-warehouse-mobile-robot-using-ROS-2
 - zxinyu-robot/portfolio | 基础软件与系统 | https://github.com/zxinyu-robot/portfolio
 - OpenRUA: What if coding agents just used native ROS 2 directly? | 基础软件与系统 | https://discourse.openrobotics.org/t/openrua-what-if-coding-agents-just-used-native-ros-2-directly/60592
+- Mini Pupper v4 on an obstacle course: ROS 2 navigation with a reinforcement-learned walk | 小脑与运动控制 | https://discourse.openrobotics.org/t/mini-pupper-v4-on-an-obstacle-course-ros-2-navigation-with-a-reinforcement-learned-walk/60564
 - denglinc/legged_estimation | 感知建图与导航 | https://github.com/denglinc/legged_estimation
 - Annealed Particle Consensus for Multimodal Motion Planning | 感知建图与导航 | https://arxiv.org/abs/2612.07001
 - BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies | 大脑与具身智能 | https://arxiv.org/abs/2612.07080
@@ -51,6 +64,7 @@
 - I spent Thanksgiving break turning ordinary sensors into intelligent ROS 2 network nodes! 🤖 | 基础软件与系统 | https://discourse.openrobotics.org/t/i-spent-thanksgiving-break-turning-ordinary-sensors-into-intelligent-ros-2-network-nodes/60442
 - Announcement of the upcoming meeting on 7 December | 基础软件与系统 | https://discourse.openrobotics.org/t/announcement-of-the-upcoming-meeting-on-7-december/60424
 - VizMini2: RViz and ROS 2 tools on your phone and PC, now open source, no account, no ads | 基础软件与系统 | https://discourse.openrobotics.org/t/vizmini2-rviz-and-ros-2-tools-on-your-phone-and-pc-now-open-source-no-account-no-ads/60414
+- Robot View: Calibrated RGB-D and LiDAR Mapping Across Viewer Restarts on an Articulated Mobile Robot | 感知建图与导航 | https://arxiv.org/abs/2611.35826
 - A Simulated LiDAR-Inertial Odometry Benchmark with Exact Trajectory and Map Ground Truth | 基础软件与系统 | https://arxiv.org/abs/2611.35334
 - What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models | 基础软件与系统 | https://arxiv.org/abs/2611.35605
 - How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents | 基础软件与系统 | https://arxiv.org/abs/2611.37509
@@ -112,6 +126,7 @@
 - RoboDx: Repair and Diagnosis of Faults in Robot Software | 基础软件与系统 | https://arxiv.org/abs/2611.23816
 - Effects of Locomotion and Viewpoint Control on Immersive Robot Telepresence for Navigation and Inspection | 感知建图与导航 | https://arxiv.org/abs/2611.23939
 - HINT-WAM: Hindsight-Informed Training for World Action Models | 大脑与具身智能 | https://arxiv.org/abs/2611.24789
+- WorldComposer: Generative High-Fidelity Simulation with Digital Cousins for Generalizable Robot Learning and Evaluation | 基础软件与系统 | https://arxiv.org/abs/2604.15805
 - A survey of natural language interaction and environmental perception in intelligent robotics | 大脑与具身智能 | https://doi.org/10.1007/s42452-026-09890-6
 - Fault correlation for ROS 2: one cause, many faults (and what automotive does about it) | 基础软件与系统 | https://discourse.openrobotics.org/t/fault-correlation-for-ros-2-one-cause-many-faults-and-what-automotive-does-about-it/59959
 - CADENCE: Learning Acyclic Gaits for Model-Based Quadruped Locomotion | 小脑与运动控制 | https://arxiv.org/abs/2611.23102
@@ -672,6 +687,7 @@
 - Probabilistic Terrain Analysis Using Semantic Criteria for Legged Robot Locomotion | 感知建图与导航 | http://hdl.handle.net/10261/428167
 - Multi-Modal Compliant Quadruped Robot Based on CPG Control Network | 硬件与防爆 | https://doi.org/10.3390/electronics13245015
 - Propulsion Method of Modular Robot Using Different Types of Locomotion Modules | 硬件与防爆 | https://doi.org/10.20965/jrm.2024.p1419
+- Research on Parameter Compensation Method and Control Strategy of Mobile Robot Dynamics Model Based on Digital Twin | 小脑与运动控制 | https://doi.org/10.3390/s24248101
 - Latissimus-dorsi-inspired wire mechanism for improving energy efficiency of quadruped robot locomotion | 小脑与运动控制 | https://doi.org/10.1080/01691864.2024.2441261
 - Accessible Soft Electronics with Silver‐Gelatin Conductive Hydrogel Composite | 硬件与防爆 | https://doi.org/10.1002/admt.202401193
 - Review on Robotic Systems for Environmental Monitoring | 基础软件与系统 | https://doi.org/10.1109/ojim.2024.3493875
@@ -700,6 +716,7 @@
 - Garment Recognition and Reconstruction Using Object Simultaneous Localization and Mapping | 感知建图与导航 | https://doi.org/10.3390/s24237622
 - Review of Self-Learning Systems Based on End-to-End Deep Learning in Bionic Robots | 小脑与运动控制 | https://doi.org/10.54254/2755-2721/97/20241337
 - Motion Control of Wheel-Legged Robots: Theoretical and Experimental Validation | 小脑与运动控制 | https://doi.org/10.1109/ifeea64237.2024.10878627
+- Cafe-Mpc: A Cascaded-Fidelity Model Predictive Control Framework With Tuning-Free Whole-Body Control | 小脑与运动控制 | https://doi.org/10.1109/tro.2024.3504132
 - Path planning of mobile robot based on ant colony algorithm-improved genetic algorithm | 感知建图与导航 | https://doi.org/10.1117/12.3032661
 - A Comprehensive Review of Mobile Robot Navigation Using Deep Reinforcement Learning Algorithms in Crowded Environments | 感知建图与导航 | https://doi.org/10.1007/s10846-024-02198-w
 - Design and Control Co-Optimization for Dynamic Loco-Manipulation With a Robotic Arm on a Quadruped Robot | 小脑与运动控制 | https://doi.org/10.1115/1.4066852
@@ -913,6 +930,7 @@
 - Convolutional Auto-Encoder and Independent Component Analysis Based Automatic Place Recognition for Moving Robot in Invariant Season Condition | 感知建图与导航 | https://doi.org/10.1007/s44230-022-00013-z
 - Advances in legged robots control, perception and learning | 小脑与运动控制 | https://doi.org/10.1049/csy2.12075
 - Locomotion Systems for Land-based Mobile Robots | 感知建图与导航 | https://doi.org/10.31663/tqujes.12.2.447(2022)
+- Hilti-Oxford Dataset: A Millimeter-Accurate Benchmark for Simultaneous Localization and Mapping | 基础软件与系统 | https://doi.org/10.1109/lra.2022.3226077
 - GRU-Attention based TD3 Network for Mobile Robot Navigation | 感知建图与导航 | https://doi.org/10.23919/iccas55662.2022.10003950
 - Autonomous Navigation of Lab Assisting Mobile Robot Using SLAM | 感知建图与导航 | https://doi.org/10.1109/indicon56171.2022.10039850
 - Reinforcement Learning based Control of a Quadruped Robot | 小脑与运动控制 | https://doi.org/10.1109/indicon56171.2022.10039800
@@ -1015,6 +1033,7 @@
 - Unmanned Aerial Vehicles Motion Control with Fuzzy Tuning of Cascaded-PID Gains | 小脑与运动控制 | https://doi.org/10.3390/machines10010012
 - Fast and Robust Registration of Partially Overlapping Point Clouds | 感知建图与导航 | https://doi.org/10.1109/lra.2021.3137888
 - Accurate and Robust Object SLAM With 3D Quadric Landmark Reconstruction in Outdoors | 感知建图与导航 | https://doi.org/10.1109/lra.2021.3137896
+- Robert McNeill Alexander. 7 July 1934—21 March 2016 | 小脑与运动控制 | https://doi.org/10.1098/rsbm.2021.0030
 - Crab-inspired compliant leg design method for adaptive locomotion of a multi-legged robot | 硬件与防爆 | https://doi.org/10.1088/1748-3190/ac45e6
 - Hand-Eye Calibration of EOD Robot by Solving the AXB = YCZD Problem | 感知建图与导航 | https://doi.org/10.1109/access.2021.3136850
 - Special Issue on Field Robotics with Vision Systems | 感知建图与导航 | https://doi.org/10.20965/jrm.2021.p1215

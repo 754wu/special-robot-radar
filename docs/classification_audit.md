@@ -2,22 +2,22 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2764；出现一项或以上疑点：1253。
+总资源：2775；出现一项或以上疑点：1259。
 
 ## 分类数量
 
-- 感知建图与导航: 969
-- 小脑与运动控制: 799
+- 感知建图与导航: 975
+- 小脑与运动控制: 801
 - 基础软件与系统: 347
-- 大脑与具身智能: 222
+- 大脑与具身智能: 224
 - 特种应用与产品: 220
-- 硬件与防爆: 207
+- 硬件与防爆: 208
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1130
+- EXISTING_REVIEW: 1137
 - THIN_ABSTRACT: 185
-- HW_NO_EVIDENCE: 46
+- HW_NO_EVIDENCE: 47
 - SOFT_ALGORITHM: 20
 - HW_ALGORITHM: 10
 - BRAIN_POLICY_REVIEW: 7
@@ -28,23 +28,23 @@
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1130 条）
+### EXISTING_REVIEW（1137 条）
+- rokbenko/roboglot | 当前：大脑与具身智能 | 建议：待复核 | https://github.com/rokbenko/roboglot
+- survive-in-night/SteadyBot | 当前：基础软件与系统 | 建议：待复核 | https://github.com/survive-in-night/SteadyBot
 - drtikov/microbrainsforagents | 当前：基础软件与系统 | 建议：待复核 | https://github.com/drtikov/microbrainsforagents
-- thomasthelliez/robotics-engineering-examples | 当前：感知建图与导航 | 建议：待复核 | https://github.com/thomasthelliez/robotics-engineering-examples
-- Aerial Robotics Meeting - December 17th 2026 | 当前：特种应用与产品 | 建议：待复核 | https://discourse.openrobotics.org/t/aerial-robotics-meeting-december-17th-2026/60853
+- thomasthelliez/robotics-engineering-examples | 当前：基础软件与系统 | 建议：待复核 | https://github.com/thomasthelliez/robotics-engineering-examples
+- Aerial Robotics Meeting - December 17th 2026 | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/aerial-robotics-meeting-december-17th-2026/60853
 - Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.15069
 - Quantised GBP: Information Theoretic Compression For Multi-Robot Communication | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.17096
 - What Happens to the Goal? Distinct Failures of Policy Alignment in Goal Misgeneralization | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2610.19731
 - Adaptive Arbitration in Command Space for Target Following Under Passability Mismatch | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.16210
 - Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.16946
 - Design and Evaluation Framework for a Compact Autonomous Mobile Robot for Obstacle-Aware Material Transport | 当前：基础软件与系统 | 建议：待复核 | https://doi.org/10.48175/ijarsct-41760
-- survive-in-night/SteadyBot | 当前：基础软件与系统 | 建议：待复核 | https://github.com/survive-in-night/SteadyBot
 - Humobot1812/CAVE_DIVER_6_Wheeled_Rover | 当前：特种应用与产品 | 建议：待复核 | https://github.com/Humobot1812/CAVE_DIVER_6_Wheeled_Rover
-- darshmenon/quadruped-robotics-stack | 当前：基础软件与系统 | 建议：待复核 | https://github.com/darshmenon/quadruped-robotics-stack
 ### THIN_ABSTRACT（185 条）
+- YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation | 当前：感知建图与导航 | 建议：待复核 | https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation
 - rajagopal95/bumpy_ws | 当前：基础软件与系统 | 建议：待复核 | https://github.com/rajagopal95/bumpy_ws
-- YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - GH0ST9s/ros2-gazebo-differential-drive-robot | 当前：基础软件与系统 | 建议：待复核 | https://github.com/GH0ST9s/ros2-gazebo-differential-drive-robot
 - cohend2012/ROS2_Nav2_Mako | 当前：感知建图与导航 | 建议：待复核 | https://github.com/cohend2012/ROS2_Nav2_Mako
 - Xygarde69/Robotic_centaur_WBC | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/Xygarde69/Robotic_centaur_WBC
@@ -54,7 +54,7 @@
 - jinyang-ops/go2-sim-test-bench | 当前：基础软件与系统 | 建议：待复核 | https://github.com/jinyang-ops/go2-sim-test-bench
 - sujaypaul27/Firefighting-Robot-AquaFlare | 当前：特种应用与产品 | 建议：待复核 | https://github.com/sujaypaul27/Firefighting-Robot-AquaFlare
 - coverMoon/quadruped_control | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/coverMoon/quadruped_control
-### HW_NO_EVIDENCE（46 条）
+### HW_NO_EVIDENCE（47 条）
 - aghasalim/electroclimb | 当前：硬件与防爆 | 建议：待复核 | https://github.com/aghasalim/electroclimb
 - nacibulkeCZ/bricq | 当前：硬件与防爆 | 建议：待复核 | https://github.com/nacibulkeCZ/bricq
 - Design and Development of a Modular Pipe-Inspection Robot with Interchangeable Locomotion Systems | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.54327/set2027/v7.i1.433
