@@ -2,9 +2,10 @@
 
 模型最多审核两次，首次复核后第4至第7天安排二次复核；若API额度或故障未能及时执行则持续优先重试。两次后仍不明确的资源列于此处。
 
-- 资源数量：1043
+- 资源数量：1040
 
 - drtikov/microbrainsforagents | 基础软件与系统 | https://github.com/drtikov/microbrainsforagents
+- nacibulkeCZ/bricq | 硬件与防爆 | https://github.com/nacibulkeCZ/bricq
 - darshmenon/quadruped-robotics-stack | 基础软件与系统 | https://github.com/darshmenon/quadruped-robotics-stack
 - som-anshu/house_cleaner_ws | 特种应用与产品 | https://github.com/som-anshu/house_cleaner_ws
 - SUSTechWLA/edge-agent-ros | 基础软件与系统 | https://github.com/SUSTechWLA/edge-agent-ros
@@ -24,7 +25,6 @@
 - One Look Is All You Need: Robot Manipulation Without Memorization, 93.8% on LIBERO-PRO | 大脑与具身智能 | https://arxiv.org/abs/2612.08663
 - MULTIMODAL CONTROL METHODS FOR A MOBILE ROBO | 小脑与运动控制 | https://doi.org/10.17683/ijomam/issue26/v2.5
 - MultiModal UW Dataset and ROS2 Synchronization | 基础软件与系统 | https://discourse.openrobotics.org/t/multimodal-uw-dataset-and-ros2-synchronization/60672
-- nacibulkeCZ/bricq | 硬件与防爆 | https://github.com/nacibulkeCZ/bricq
 - Simulator-as-Proxy World Model for Robot Manipulation | 基础软件与系统 | https://arxiv.org/abs/2611.32786
 - AOPSI: Assisted On-Policy Self-Improvement for World Action Models | 小脑与运动控制 | https://arxiv.org/abs/2612.07980
 - Input-Output Identification of Rhythmic Hybrid Dynamical Systems via Discrete-Time Harmonic Transfer Functions and Lifting | 小脑与运动控制 | https://doi.org/10.48550/arxiv.2612.11291
@@ -1044,6 +1044,3 @@
 - Mechanism analysis of cheetah’s high-speed locomotion based on digital reconstruction | 小脑与运动控制 | https://doi.org/10.1016/j.birob.2021.100033
 - Adaptive gait planning for quadruped robot based on center of inertia over rough terrain | 小脑与运动控制 | https://doi.org/10.1016/j.birob.2021.100031
 - Machine learning for robot locomotion: Grounded simulation learning and adaptive planner parameter learning | 小脑与运动控制 | https://doi.org/10.1109/bigdata52589.2021.9671792
-- Minimum‐time row transition control of a vision‐guided agricultural robot | 小脑与运动控制 | https://doi.org/10.1002/rob.22053
-- Generalization Bounded Implicit Learning of Nearly Discontinuous Functions | 小脑与运动控制 | https://doi.org/10.48550/arxiv.2112.06881
-- Structure optimization and gait analysis of parallel quadruped robot | 硬件与防爆 | https://doi.org/10.1117/12.2625261
