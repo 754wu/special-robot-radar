@@ -2,23 +2,23 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2792；出现一项或以上疑点：1274。
+总资源：2827；出现一项或以上疑点：1284。
 
 ## 分类数量
 
-- 感知建图与导航: 976
-- 小脑与运动控制: 804
-- 基础软件与系统: 353
-- 大脑与具身智能: 226
-- 特种应用与产品: 221
-- 硬件与防爆: 212
+- 感知建图与导航: 987
+- 小脑与运动控制: 815
+- 基础软件与系统: 355
+- 大脑与具身智能: 230
+- 特种应用与产品: 227
+- 硬件与防爆: 213
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1153
+- EXISTING_REVIEW: 1163
 - THIN_ABSTRACT: 185
 - HW_NO_EVIDENCE: 45
-- SOFT_ALGORITHM: 20
+- SOFT_ALGORITHM: 21
 - HW_ALGORITHM: 11
 - BRAIN_POLICY_REVIEW: 7
 - BRAIN_CONTROL: 4
@@ -28,19 +28,19 @@
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1153 条）
+### EXISTING_REVIEW（1163 条）
 - survive-in-night/SteadyBot | 当前：基础软件与系统 | 建议：待复核 | https://github.com/survive-in-night/SteadyBot
+- sammielawrenzo-lang/ARCANA | 当前：特种应用与产品 | 建议：待复核 | https://github.com/sammielawrenzo-lang/ARCANA
 - drtikov/microbrainsforagents | 当前：基础软件与系统 | 建议：待复核 | https://github.com/drtikov/microbrainsforagents
+- Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.20830
+- SeeBFM: Behavior Foundation Model That Sees | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.20633
+- TTRG-Planner: A Robust Multi-Story Global Path Planner | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.22667
+- PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.21807
+- Mid-level Embedded Systems & Robotics Engineer (C++/Linux) @ TracFtech, São Paulo, Brazil (on-site) | 当前：特种应用与产品 | 建议：待复核 | https://discourse.openrobotics.org/t/mid-level-embedded-systems-robotics-engineer-c-linux-tracftech-sao-paulo-brazil-on-site/60972
 - nacibulkeCZ/bricq | 当前：硬件与防爆 | 建议：待复核 | https://github.com/nacibulkeCZ/bricq
 - RoboFACTS: declare robot experiments once, and count only the trials that pass their checks (ROS 2 or plain Python) | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/robofacts-declare-robot-experiments-once-and-count-only-the-trials-that-pass-their-checks-ros-2-or-plain-python/60936
 - Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.18392
 - UruBots RoboCup@Home 2027 Team Description Paper | 当前：特种应用与产品 | 建议：待复核 | https://arxiv.org/abs/2612.17670
-- RobotDLSS: Sim-to-Real Rendering from Reference Images | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.14021
-- HArMo: Keypose-Guided Hand Articulated Motion Forecasting in Egocentric Views | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.17691
-- bagwatch — a lightweight, pure-Python O(1)-RAM CLI for auditing ROS 2 .mcap bags (sensor freezes, system hitches, stalls, crash-bag recovery) | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/bagwatch-a-lightweight-pure-python-o-1-ram-cli-for-auditing-ros-2-mcap-bags-sensor-freezes-system-hitches-stalls-crash-bag-recovery/60924
-- Interested in Open Robotics and GSoC 2027 | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/interested-in-open-robotics-and-gsoc-2027/60922
-- rokbenko/roboglot | 当前：大脑与具身智能 | 建议：待复核 | https://github.com/rokbenko/roboglot
-- thomasthelliez/robotics-engineering-examples | 当前：基础软件与系统 | 建议：待复核 | https://github.com/thomasthelliez/robotics-engineering-examples
 ### THIN_ABSTRACT（185 条）
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation | 当前：感知建图与导航 | 建议：待复核 | https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation
@@ -67,7 +67,7 @@
 - Huzaifa-Rahim-Malik/12-DOF-Quadrupled-Dog | 当前：硬件与防爆 | 建议：待复核 | https://github.com/Huzaifa-Rahim-Malik/12-DOF-Quadrupled-Dog
 - We made a new ROS robot: Mini Pupper 4 | 当前：硬件与防爆 | 建议：待复核 | https://discourse.openrobotics.org/t/we-made-a-new-ros-robot-mini-pupper-4/59197
 - Enhanced Acoustic Adhesion Enabling Agile and Small Wall‐Climbing Robot Design With Anisotropic Origami Structure | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.1002/advs.78084
-### SOFT_ALGORITHM（20 条）
+### SOFT_ALGORITHM（21 条）
 - AGROS: An Integrated Multimodal AI Framework for Autonomous Navigation, Robotic Manipulation, and Intelligent Task Automation | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://doi.org/10.26434/chemrxiv.15012903/v1
 - iit-DLSLab/basic-locomotion-isaaclab | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://github.com/iit-DLSLab/basic-locomotion-isaaclab
 - VLAN: Vision-Language Accessible Navigation | 当前：基础软件与系统 | 建议：感知导航/小脑 | https://arxiv.org/abs/2611.18346
