@@ -40673,5 +40673,181 @@
     "changed_at": "2026-12-15T21:14:25.900536+00:00",
     "needs_review": true,
     "status": "model_pending_review"
+  },
+  {
+    "id": "141762eb8e241623ec",
+    "title": "Jettgal09/smart-tunnel-explorer-bot",
+    "old_category": "特种应用与产品",
+    "new_category": "特种应用与产品",
+    "model_suggested_category": "特种应用与产品",
+    "reason": "该作品实现自主隧道检测机器人，具备超声波雷达与气体感知，并提供手机实时监控功能",
+    "changed_at": "2026-12-16T12:41:53.996731+00:00",
+    "needs_review": true,
+    "status": "model_pending_review"
+  },
+  {
+    "id": "8bc5a04f1108cffbf2",
+    "title": "lupinjia/LeggedGym-Ex",
+    "old_category": "小脑与运动控制",
+    "new_category": "基础软件与系统",
+    "model_suggested_category": "基础软件与系统",
+    "reason": "该作品提供多模拟器仿真环境，用于训练四肢机器人",
+    "changed_at": "2026-12-16T12:41:53.996731+00:00",
+    "needs_review": true,
+    "status": "model_pending_review"
+  },
+  {
+    "id": "836739c98751be57d5",
+    "title": "achraf25-ctrl/autonomous-server-room-inspection-robot",
+    "old_category": "特种应用与产品",
+    "new_category": "特种应用与产品",
+    "model_suggested_category": "特种应用与产品",
+    "reason": "该作品提供完整的导航与视觉报警原型，具备实际部署价值",
+    "changed_at": "2026-12-16T12:41:53.996731+00:00",
+    "needs_review": true,
+    "status": "model_pending_review"
+  },
+  {
+    "id": "a78539968fc0cf1c44",
+    "title": "Compositional Scene-Task Transfer for Multi-Task Multi-Scene Robot Learning",
+    "old_category": "大脑与具身智能",
+    "new_category": "大脑与具身智能",
+    "model_suggested_category": "大脑与具身智能",
+    "reason": "提出基于LoRA的场景-任务组合迁移方法，实现VLA跨场景泛化",
+    "changed_at": "2026-12-16T12:41:53.996731+00:00",
+    "needs_review": false,
+    "status": "model_applied"
+  },
+  {
+    "id": "491be42ec7628f34fa",
+    "title": "DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale",
+    "old_category": "基础软件与系统",
+    "new_category": "基础软件与系统",
+    "model_suggested_category": "基础软件与系统",
+    "reason": "提出将强化学习训练解耦为独立组件的持久化框架，实现规模化可编辑学习",
+    "changed_at": "2026-12-16T12:41:53.996731+00:00",
+    "needs_review": false,
+    "status": "model_applied"
+  },
+  {
+    "id": "24ddfa2770999578b4",
+    "title": "A*-Terrain-Arc: DEM-Based Geometric Path Planning with Feasibility-Checked Refinement for a Heavy-Duty Six-Legged Robot on Rugged Lunar Terrain",
+    "old_category": "感知建图与导航",
+    "new_category": "感知建图与导航",
+    "model_suggested_category": "感知建图与导航",
+    "reason": "提出基于数字高程模型的路径规划方法，融合可行性检查与全局栅格验证",
+    "changed_at": "2026-12-16T12:41:53.996731+00:00",
+    "needs_review": true,
+    "status": "model_pending_review"
+  },
+  {
+    "id": "84d4a6ec0021d59ba6",
+    "title": "Single-Controller Teleoperation and Multimodal Dataset Generation for a Mobile Manipulator",
+    "old_category": "基础软件与系统",
+    "new_category": "基础软件与系统",
+    "model_suggested_category": "基础软件与系统",
+    "reason": "提出遥操作框架与ROS数据管道，实现多模态同步、滤波及Zarr数据集导出。",
+    "changed_at": "2026-12-16T12:41:53.996731+00:00",
+    "needs_review": true,
+    "status": "model_pending_review"
+  },
+  {
+    "id": "c62e8b19c3917808c4",
+    "title": "Walking on Roofs: Exploring the Potential of Walking Robots for Construction Work on Roofs",
+    "old_category": "小脑与运动控制",
+    "new_category": "特种应用与产品",
+    "model_suggested_category": "特种应用与产品",
+    "reason": "商用四足机器人屋面坡道运动表现评估与测试台架设计，缺乏明确算法或产品交付。",
+    "changed_at": "2026-12-16T12:41:53.996731+00:00",
+    "needs_review": true,
+    "status": "model_pending_review"
+  },
+  {
+    "id": "2521516b0e09295481",
+    "title": "A Novel Miniaturized Implementation of the Minitaur Quadruped: Design, Gait Control, and Experimental Validation",
+    "old_category": "硬件与防爆",
+    "new_category": "硬件与防爆",
+    "model_suggested_category": "硬件与防爆",
+    "reason": "微型化四足机器人机械结构设计、打印制造及步态控制实验验证。",
+    "changed_at": "2026-12-16T12:41:53.996731+00:00",
+    "needs_review": true,
+    "status": "model_pending_review"
+  },
+  {
+    "id": "a50fe4597d3112bd91",
+    "title": "Approach for mobile robot navigation and tracking using vision sensor in dynamic environment",
+    "old_category": "感知建图与导航",
+    "new_category": "感知建图与导航",
+    "model_suggested_category": "感知建图与导航",
+    "reason": "视觉传感器进行动态环境下移动机器人导航与跟踪，属感知与导航贡献。",
+    "changed_at": "2026-12-16T12:41:53.996731+00:00",
+    "needs_review": false,
+    "status": "model_applied"
+  },
+  {
+    "id": "5c74b6e5a01e155325",
+    "title": "Autonomous Navigation of Mobile Robot in a Dynamic Environment Using Deep Reinforcement Learning",
+    "old_category": "感知建图与导航",
+    "new_category": "感知建图与导航",
+    "model_suggested_category": "感知建图与导航",
+    "reason": "基于深度强化学习的动态环境移动机器人自主导航，属导航策略学习。",
+    "changed_at": "2026-12-16T12:41:53.996731+00:00",
+    "needs_review": false,
+    "status": "model_applied"
+  },
+  {
+    "id": "ca8eb2bd8f59bcbfb3",
+    "title": "A Survey on Reinforcement Learning Applications in SLAM",
+    "old_category": "感知建图与导航",
+    "new_category": "感知建图与导航",
+    "model_suggested_category": "感知建图与导航",
+    "reason": "综述强化学习在同时定位与地图构建中的应用，属感知建图与导航类贡献。",
+    "changed_at": "2026-12-16T12:41:53.996731+00:00",
+    "needs_review": true,
+    "status": "model_pending_review"
+  },
+  {
+    "id": "7de187eddb8fc934ec",
+    "title": "Towards metachronal coordination of coupled flexible filaments for terrestrial robot locomotion",
+    "old_category": "小脑与运动控制",
+    "new_category": "小脑与运动控制",
+    "model_suggested_category": "小脑与运动控制",
+    "reason": "提出柔性丝节律协调算法，实现陆地机器人自主步态生成。",
+    "changed_at": "2026-12-16T12:41:53.996731+00:00",
+    "needs_review": true,
+    "status": "model_pending_review"
+  },
+  {
+    "id": "190782a52cb65d4355",
+    "title": "Research on real-time fire detection and locating for automotive firefighting robot in factories based on Convolutional Neural Network",
+    "old_category": "感知建图与导航",
+    "new_category": "感知建图与导航",
+    "model_suggested_category": "感知建图与导航",
+    "reason": "提出基于HSV颜色和CNN的火焰检测与定位算法，用于工厂火源识别。",
+    "changed_at": "2026-12-16T12:41:53.996731+00:00",
+    "needs_review": true,
+    "status": "model_pending_review"
+  },
+  {
+    "id": "d842c5bcfc96fdc67f",
+    "title": "The Application of SLAM in Life and Scientific Research",
+    "old_category": "感知建图与导航",
+    "new_category": "感知建图与导航",
+    "model_suggested_category": "感知建图与导航",
+    "reason": "仅为SLAM应用文献综述，未提出新算法或系统。",
+    "changed_at": "2026-12-16T12:41:53.996731+00:00",
+    "needs_review": true,
+    "status": "model_pending_review"
+  },
+  {
+    "id": "d9ea9c52ee72b6c132",
+    "title": "Motion Acquisition of Vertical Jumping by a Bio-inspired Legged Robot via Deep Reinforcement Learning",
+    "old_category": "小脑与运动控制",
+    "new_category": "小脑与运动控制",
+    "model_suggested_category": "小脑与运动控制",
+    "reason": "通过深度强化学习获取垂直跳跃运动策略，实现生物灵感跳跃控制",
+    "changed_at": "2026-12-16T12:41:53.996731+00:00",
+    "needs_review": false,
+    "status": "model_applied"
   }
 ]

@@ -2,21 +2,21 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2827；出现一项或以上疑点：1284。
+总资源：2845；出现一项或以上疑点：1291。
 
 ## 分类数量
 
-- 感知建图与导航: 987
-- 小脑与运动控制: 815
-- 基础软件与系统: 355
-- 大脑与具身智能: 230
-- 特种应用与产品: 227
-- 硬件与防爆: 213
+- 感知建图与导航: 993
+- 小脑与运动控制: 820
+- 基础软件与系统: 356
+- 大脑与具身智能: 233
+- 特种应用与产品: 231
+- 硬件与防爆: 212
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1163
-- THIN_ABSTRACT: 185
+- EXISTING_REVIEW: 1170
+- THIN_ABSTRACT: 184
 - HW_NO_EVIDENCE: 45
 - SOFT_ALGORITHM: 21
 - HW_ALGORITHM: 11
@@ -28,20 +28,20 @@
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1163 条）
+### EXISTING_REVIEW（1170 条）
+- drtikov/microbrainsforagents | 当前：基础软件与系统 | 建议：待复核 | https://github.com/drtikov/microbrainsforagents
+- Jettgal09/smart-tunnel-explorer-bot | 当前：特种应用与产品 | 建议：待复核 | https://github.com/Jettgal09/smart-tunnel-explorer-bot
+- lupinjia/LeggedGym-Ex | 当前：基础软件与系统 | 建议：待复核 | https://github.com/lupinjia/LeggedGym-Ex
+- achraf25-ctrl/autonomous-server-room-inspection-robot | 当前：特种应用与产品 | 建议：待复核 | https://github.com/achraf25-ctrl/autonomous-server-room-inspection-robot
+- What Should the Operator See? Evaluating Visualization Modalities for XR Robot Teleoperation | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2604.03730
+- Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.24290
+- NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.25045
+- Plann3r: Predicting Planning Costs Grounded in 3D | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.24826
+- Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.24835
+- Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2611.26341
 - survive-in-night/SteadyBot | 当前：基础软件与系统 | 建议：待复核 | https://github.com/survive-in-night/SteadyBot
 - sammielawrenzo-lang/ARCANA | 当前：特种应用与产品 | 建议：待复核 | https://github.com/sammielawrenzo-lang/ARCANA
-- drtikov/microbrainsforagents | 当前：基础软件与系统 | 建议：待复核 | https://github.com/drtikov/microbrainsforagents
-- Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.20830
-- SeeBFM: Behavior Foundation Model That Sees | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.20633
-- TTRG-Planner: A Robust Multi-Story Global Path Planner | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.22667
-- PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.21807
-- Mid-level Embedded Systems & Robotics Engineer (C++/Linux) @ TracFtech, São Paulo, Brazil (on-site) | 当前：特种应用与产品 | 建议：待复核 | https://discourse.openrobotics.org/t/mid-level-embedded-systems-robotics-engineer-c-linux-tracftech-sao-paulo-brazil-on-site/60972
-- nacibulkeCZ/bricq | 当前：硬件与防爆 | 建议：待复核 | https://github.com/nacibulkeCZ/bricq
-- RoboFACTS: declare robot experiments once, and count only the trials that pass their checks (ROS 2 or plain Python) | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/robofacts-declare-robot-experiments-once-and-count-only-the-trials-that-pass-their-checks-ros-2-or-plain-python/60936
-- Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.18392
-- UruBots RoboCup@Home 2027 Team Description Paper | 当前：特种应用与产品 | 建议：待复核 | https://arxiv.org/abs/2612.17670
-### THIN_ABSTRACT（185 条）
+### THIN_ABSTRACT（184 条）
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation | 当前：感知建图与导航 | 建议：待复核 | https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation
 - rajagopal95/bumpy_ws | 当前：基础软件与系统 | 建议：待复核 | https://github.com/rajagopal95/bumpy_ws

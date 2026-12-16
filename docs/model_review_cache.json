@@ -26023,5 +26023,152 @@
     "main_contribution": "WinDEX-Net米制三维手部运动重建系统",
     "model_confidence": "HIGH",
     "source": "OpenRouter free router (metadata only)"
+  },
+  "d3e356f3cd97d2aafb01ab9aa061b8e26c1a0d3585db9246fdb260f312f69453": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "提出遥操作框架与ROS数据管道，实现多模态同步、滤波及Zarr数据集导出。",
+    "needs_review": false,
+    "main_contribution": "单控制器多模态遥操作框架及ROS自动化数据管道与Zarr数据集导出",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "7d2f88d943d4dbb2eacfbaa4e81233b44fc1d7651378bc481c17cc4e82365e96": {
+    "primary_category": "特种应用与产品",
+    "secondary_categories": [],
+    "reason": "商用四足机器人屋面坡道运动表现评估与测试台架设计，缺乏明确算法或产品交付。",
+    "needs_review": true,
+    "main_contribution": "屋面环境商用四足机器人可行性评估与专用测试台架设计",
+    "model_confidence": "LOW",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "8ce5ff39dfbea49b63ee502597a8f6ad0b995aa91db07a9fd6873e01c7678178": {
+    "primary_category": "硬件与防爆",
+    "secondary_categories": [],
+    "reason": "微型化四足机器人机械结构设计、打印制造及步态控制实验验证。",
+    "needs_review": true,
+    "main_contribution": "微型化Minitaur四足机器人机械设计、制造与步态控制实验验证",
+    "model_confidence": "LOW",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "835f5e26d2395399137c2bb27ae45d01b83486abb52e6ffc7d33146229e81db2": {
+    "primary_category": "小脑与运动控制",
+    "secondary_categories": [],
+    "reason": "提出柔性丝节律协调算法，实现陆地机器人自主步态生成。",
+    "needs_review": false,
+    "main_contribution": "柔性丝节律协调算法",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "95116f50ea821be289933ea0c944abf00b8302ac930ad559ff0e0b4004590350": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "提出基于HSV颜色和CNN的火焰检测与定位算法，用于工厂火源识别。",
+    "needs_review": true,
+    "main_contribution": "基于HSV和CNN的火焰检测算法",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "66082416dad3932bf1c8f83452385ac46a9298f8b078420914d365e2e1b66251": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "仅为SLAM应用文献综述，未提出新算法或系统。",
+    "needs_review": true,
+    "main_contribution": "无",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "d969dbe2ee097edf8e711d29aabcc8155039db2af339f4056edfbbdb6ecd6584": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "提出基于LoRA的场景-任务组合迁移方法，实现VLA跨场景泛化",
+    "needs_review": false,
+    "main_contribution": "CoSTA基于LoRA银行的场景-任务组合迁移方法",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "ada238476fa486d714b63792a37d035f93405277351678e88cbe7b7f2f34169a": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "提出将强化学习训练解耦为独立组件的持久化框架，实现规模化可编辑学习",
+    "needs_review": false,
+    "main_contribution": "DexScale解耦的持久化RL训练框架",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "96a1e20aae775959acb58bcbf5367cd414dafebe79b2c977a2a060e46a7d801f": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "提出基于数字高程模型的路径规划方法，融合可行性检查与全局栅格验证",
+    "needs_review": true,
+    "main_contribution": "A*-Terrain-Arc基于数字高程模型的路径规划方法",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "a7bf2c470b3a0c6d078559c24d9ce16a5d0447257a4b536fbc86e02180c35d15": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "视觉传感器进行动态环境下移动机器人导航与跟踪，属感知与导航贡献。",
+    "needs_review": false,
+    "main_contribution": "基于视觉传感器的动态环境移动机器人导航与跟踪方法",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "6ead4d443840ccaa0737722675fd6638e55e8636170d1648effd877d7213cb7f": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "基于深度强化学习的动态环境移动机器人自主导航，属导航策略学习。",
+    "needs_review": false,
+    "main_contribution": "基于深度强化学习的动态环境移动机器人自主导航方法",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "4686d1fd6ccea8952779c2af644dee5a46d0f855337c96510dfff03821ae07fd": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "综述强化学习在同时定位与地图构建中的应用，属感知建图与导航类贡献。",
+    "needs_review": false,
+    "main_contribution": "强化学习在同时定位与地图构建中的综述研究",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "88cf5d3a169396826ff7e1eefb768de2a51605d09c9d591dc47f245b50ae14a3": {
+    "primary_category": "小脑与运动控制",
+    "secondary_categories": [],
+    "reason": "通过深度强化学习获取垂直跳跃运动策略，实现生物灵感跳跃控制",
+    "needs_review": false,
+    "main_contribution": "Motion Acquisition of Vertical Jumping via Deep Reinforcement Learning",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "986c66d70bdef658cbce244e4db094205593555013a5c6e41fae751b7c01f841": {
+    "primary_category": "特种应用与产品",
+    "secondary_categories": [],
+    "reason": "该作品提供完整的导航与视觉报警原型，具备实际部署价值",
+    "needs_review": true,
+    "main_contribution": "ROS 2原型机器人系统，集成导航、视觉警报及报告界面",
+    "model_confidence": "LOW",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "428b8f164d2131609067e665f3b1f5c82e4d803fb6435c5a330b3a97ffa85a41": {
+    "primary_category": "特种应用与产品",
+    "secondary_categories": [],
+    "reason": "该作品实现自主隧道检测机器人，具备超声波雷达与气体感知，并提供手机实时监控功能",
+    "needs_review": false,
+    "main_contribution": "自主隧道检测机器人，集成超声波雷达、气体检测及手机实时监控",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "b1142e20eaaa2c1599a4302ed6b04eebf513c689b7bdb2065d900caae2691cab": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "该作品提供多模拟器仿真环境，用于训练四肢机器人",
+    "needs_review": false,
+    "main_contribution": "多模拟器LeggedGym-Ex仿真环境",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
   }
 }
