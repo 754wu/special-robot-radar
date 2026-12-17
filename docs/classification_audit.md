@@ -2,22 +2,22 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2845；出现一项或以上疑点：1291。
+总资源：2859；出现一项或以上疑点：1314。
 
 ## 分类数量
 
-- 感知建图与导航: 993
-- 小脑与运动控制: 820
-- 基础软件与系统: 356
-- 大脑与具身智能: 233
-- 特种应用与产品: 231
-- 硬件与防爆: 212
+- 感知建图与导航: 995
+- 小脑与运动控制: 817
+- 基础软件与系统: 363
+- 大脑与具身智能: 235
+- 特种应用与产品: 234
+- 硬件与防爆: 215
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1170
+- EXISTING_REVIEW: 1193
 - THIN_ABSTRACT: 184
-- HW_NO_EVIDENCE: 45
+- HW_NO_EVIDENCE: 46
 - SOFT_ALGORITHM: 21
 - HW_ALGORITHM: 11
 - BRAIN_POLICY_REVIEW: 7
@@ -28,19 +28,19 @@
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1170 条）
+### EXISTING_REVIEW（1193 条）
+- rokbenko/roboglot | 当前：大脑与具身智能 | 建议：待复核 | https://github.com/rokbenko/roboglot
 - drtikov/microbrainsforagents | 当前：基础软件与系统 | 建议：待复核 | https://github.com/drtikov/microbrainsforagents
+- A Reconfigurable Tracked Robot for Enhanced Obstacle Traversal Through Movable Articulation Point and Internal Mass Relocation | 当前：硬件与防爆 | 建议：待复核 | https://arxiv.org/abs/2608.07624
+- Correct Me (Not): Effect of Robot Motion Predictability on Human Corrections | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.26165
+- Is ROS 2 / Nav2 commonly used for open-source quadrupeds, or what are the alternatives? | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/is-ros-2-nav2-commonly-used-for-open-source-quadrupeds-or-what-are-the-alternatives/61045
 - Jettgal09/smart-tunnel-explorer-bot | 当前：特种应用与产品 | 建议：待复核 | https://github.com/Jettgal09/smart-tunnel-explorer-bot
 - lupinjia/LeggedGym-Ex | 当前：基础软件与系统 | 建议：待复核 | https://github.com/lupinjia/LeggedGym-Ex
 - achraf25-ctrl/autonomous-server-room-inspection-robot | 当前：特种应用与产品 | 建议：待复核 | https://github.com/achraf25-ctrl/autonomous-server-room-inspection-robot
-- What Should the Operator See? Evaluating Visualization Modalities for XR Robot Teleoperation | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2604.03730
-- Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.24290
-- NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.25045
-- Plann3r: Predicting Planning Costs Grounded in 3D | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.24826
+- What Should the Operator See? Evaluating Visualization Modalities for XR Robot Teleoperation | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2604.03730
+- Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.24290
 - Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.24835
 - Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2611.26341
-- survive-in-night/SteadyBot | 当前：基础软件与系统 | 建议：待复核 | https://github.com/survive-in-night/SteadyBot
-- sammielawrenzo-lang/ARCANA | 当前：特种应用与产品 | 建议：待复核 | https://github.com/sammielawrenzo-lang/ARCANA
 ### THIN_ABSTRACT（184 条）
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation | 当前：感知建图与导航 | 建议：待复核 | https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation
@@ -54,7 +54,7 @@
 - jinyang-ops/go2-sim-test-bench | 当前：基础软件与系统 | 建议：待复核 | https://github.com/jinyang-ops/go2-sim-test-bench
 - sujaypaul27/Firefighting-Robot-AquaFlare | 当前：特种应用与产品 | 建议：待复核 | https://github.com/sujaypaul27/Firefighting-Robot-AquaFlare
 - coverMoon/quadruped_control | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/coverMoon/quadruped_control
-### HW_NO_EVIDENCE（45 条）
+### HW_NO_EVIDENCE（46 条）
 - nacibulkeCZ/bricq | 当前：硬件与防爆 | 建议：待复核 | https://github.com/nacibulkeCZ/bricq
 - aghasalim/electroclimb | 当前：硬件与防爆 | 建议：待复核 | https://github.com/aghasalim/electroclimb
 - Design and Development of a Modular Pipe-Inspection Robot with Interchangeable Locomotion Systems | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.54327/set2027/v7.i1.433

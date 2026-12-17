@@ -2,7 +2,7 @@
 
 模型最多审核两次，首次复核后第4至第7天安排二次复核；若API额度或故障未能及时执行则持续优先重试。两次后仍不明确的资源列于此处。
 
-- 资源数量：1085
+- 资源数量：1090
 
 - drtikov/microbrainsforagents | 基础软件与系统 | https://github.com/drtikov/microbrainsforagents
 - Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation | 大脑与具身智能 | https://arxiv.org/abs/2611.26341
@@ -11,6 +11,7 @@
 - RobotDLSS: Sim-to-Real Rendering from Reference Images | 基础软件与系统 | https://arxiv.org/abs/2612.14021
 - Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models | 大脑与具身智能 | https://arxiv.org/abs/2612.15069
 - Quantised GBP: Information Theoretic Compression For Multi-Robot Communication | 感知建图与导航 | https://arxiv.org/abs/2612.17096
+- What Happens to the Goal? Distinct Failures of Policy Alignment in Goal Misgeneralization | 大脑与具身智能 | https://arxiv.org/abs/2610.19731
 - Adaptive Arbitration in Command Space for Target Following Under Passability Mismatch | 小脑与运动控制 | https://arxiv.org/abs/2612.16210
 - Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding | 小脑与运动控制 | https://arxiv.org/abs/2612.16946
 - Humobot1812/CAVE_DIVER_6_Wheeled_Rover | 特种应用与产品 | https://github.com/Humobot1812/CAVE_DIVER_6_Wheeled_Rover
@@ -160,6 +161,7 @@
 - ROSMonitoring in Action: Runtime Monitoring and Enforcement for ROS 2 Actions | 基础软件与系统 | https://arxiv.org/abs/2611.22407
 - HubEgo-100K: In-the-Wild Egocentric Video of Skilled Work for Robot Learning | 基础软件与系统 | https://arxiv.org/abs/2611.21938
 - JointGV: Structure-Aware Correction of Visual World Models with Parallel Graph Dynamics for Long-Horizon Modeling | 大脑与具身智能 | https://arxiv.org/abs/2611.22543
+- Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D | 基础软件与系统 | https://arxiv.org/abs/2611.23118
 - xvcenh/wheel-leg | 特种应用与产品 | https://github.com/xvcenh/wheel-leg
 - Founding Machine Learning - World Models at One Robot.io SF,CA | 大脑与具身智能 | https://discourse.openrobotics.org/t/founding-machine-learning-world-models-at-one-robot-io-sf-ca/59929
 - Improving Zero-shot 3D Semantic Mapping in Offroad with Geometric Priors | 感知建图与导航 | https://doi.org/10.48550/arxiv.2611.24696
@@ -782,6 +784,7 @@
 - Design, motions, capabilities, and applications of quadruped robots: a comprehensive review | 小脑与运动控制 | https://doi.org/10.3389/fmech.2024.1448681
 - ASSESSMENT OF MOBILE ROBOT LOAD-CARRYING POTENTIAL VIA DC GEARBOX MOTOR TORQUE | 小脑与运动控制 | https://doi.org/10.59581/metal.v2i1.93
 - Research on Autonomous Navigation System of Agricultural Quadruped Robot | 感知建图与导航 | https://doi.org/10.1109/icma61710.2024.10633192
+- Jumping Locomotion of Quadruped Robot During Running Based on Multiple Model Fusion | 小脑与运动控制 | https://doi.org/10.1109/icma61710.2024.10633053
 - A review of advanced techniques in simultaneous localization and mapping | 感知建图与导航 | https://doi.org/10.1088/1742-6596/2824/1/012009
 - Transformer-based vision-language alignment for robot navigation and question answering | 感知建图与导航 | https://doi.org/10.1016/j.inffus.2024.102351
 - Design of ROS Robot Tracing Navigation Control System Based on Virtual Navigation Paths | 基础软件与系统 | https://doi.org/10.21203/rs.3.rs-4662734/v1
@@ -895,6 +898,7 @@
 - Application and performance of laser speckle odometry applied to a mobile industrial robot | 感知建图与导航 | https://doi.org/10.1117/12.2673177
 - Cable management design for Inspection Robot | 硬件与防爆 | https://doi.org/10.2172/1997106
 - SLAMICP Library: Accelerating Obstacle Detection in Mobile Robot Navigation via Outlier Monitoring following ICP Localization | 感知建图与导航 | https://doi.org/10.3390/s23156841
+- Caterpillar Heuristic for Gait-Free Planning With Multi-Legged Robot | 小脑与运动控制 | https://doi.org/10.1109/lra.2023.3293749
 - Human-in-the-Loop Embodied Intelligence With Interactive Simulation Environment for Surgical Robot Learning | 大脑与具身智能 | https://doi.org/10.1109/lra.2023.3284380
 - Influence of periodic pulse intake on the ventilation efficiency of positive pressure explosion-proof robot | 硬件与防爆 | https://doi.org/10.21203/rs.3.rs-3146415/v1
 - Research on the Key Technology of a Small Rock Hole Inspection Robot | 小脑与运动控制 | https://doi.org/10.1007/s10846-023-01898-z
@@ -993,6 +997,7 @@
 - Cooperative control strategy of wheel-legged robot based on attitude balance | 小脑与运动控制 | https://doi.org/10.1017/s0263574722001436
 - Navigation System of Coal Mine Rescue Robot Based on Virtual Reality Technology | 感知建图与导航 | https://doi.org/10.23919/wac55640.2022.9934676
 - A new control for the pneumatic muscle bionic legged robot based on neural network | 小脑与运动控制 | https://doi.org/10.1049/csy2.12065
+- Pipeline Inspection Robot Monitoring System | 基础软件与系统 | https://doi.org/10.5281/zenodo.7156128
 - Continuous mapping of large surfaces with a quality inspection robot | 感知建图与导航 | https://doi.org/10.1016/j.robot.2022.104195
 - Design of Substation Intelligent Inspection Scheme Based on Multi-Dimensional Inspection Robot System | 特种应用与产品 | https://doi.org/10.1109/aiam57466.2022.00012
 - Deformation-Driven Closed-Chain Soft Mobile Robot Aimed for Rolling and Climbing Locomotion | 硬件与防爆 | https://doi.org/10.1109/lra.2022.3191798
@@ -1075,6 +1080,7 @@
 - Robot Navigation with Interaction-based Deep Reinforcement Learning | 感知建图与导航 | https://doi.org/10.1109/robio54168.2021.9739455
 - Grounding Language to Natural Human-Robot Interaction in Robot Navigation Tasks | 感知建图与导航 | https://doi.org/10.1109/robio54168.2021.9739344
 - Bioinspiration to Robot Locomotion implementing 3D printed Foxtail Grass | 硬件与防爆 | https://doi.org/10.1109/robio54168.2021.9739623
+- Human-Aware Robot Navigation Based on Asymmetric Gaussian Model | 感知建图与导航 | https://doi.org/10.1109/robio54168.2021.9739433
 - Gait Transition from Pacing by a Quadrupedal Simulated Model and Robot with Phase Modulation by Vestibular Feedback | 小脑与运动控制 | https://doi.org/10.3390/robotics11010003
 - Unmanned Aerial Vehicles Motion Control with Fuzzy Tuning of Cascaded-PID Gains | 小脑与运动控制 | https://doi.org/10.3390/machines10010012
 - Fast and Robust Registration of Partially Overlapping Point Clouds | 感知建图与导航 | https://doi.org/10.1109/lra.2021.3137888
@@ -1088,4 +1094,3 @@
 - Design of supply schemes of firefighting mediums for fire-fighting robot in transformer substation | 硬件与防爆 | https://doi.org/10.1117/12.2626528
 - A survey of the development of quadruped robots: Joint configuration, dynamic locomotion control method and mobile manipulation approach | 小脑与运动控制 | https://doi.org/10.1016/j.birob.2021.100029
 - Mechanism analysis of cheetah’s high-speed locomotion based on digital reconstruction | 小脑与运动控制 | https://doi.org/10.1016/j.birob.2021.100033
-- Adaptive gait planning for quadruped robot based on center of inertia over rough terrain | 小脑与运动控制 | https://doi.org/10.1016/j.birob.2021.100031
