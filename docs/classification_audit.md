@@ -2,23 +2,23 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2859；出现一项或以上疑点：1314。
+总资源：2876；出现一项或以上疑点：1328。
 
 ## 分类数量
 
-- 感知建图与导航: 995
-- 小脑与运动控制: 817
-- 基础软件与系统: 363
-- 大脑与具身智能: 235
-- 特种应用与产品: 234
-- 硬件与防爆: 215
+- 感知建图与导航: 994
+- 小脑与运动控制: 819
+- 基础软件与系统: 374
+- 大脑与具身智能: 238
+- 特种应用与产品: 237
+- 硬件与防爆: 214
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1193
+- EXISTING_REVIEW: 1208
 - THIN_ABSTRACT: 184
-- HW_NO_EVIDENCE: 46
-- SOFT_ALGORITHM: 21
+- HW_NO_EVIDENCE: 44
+- SOFT_ALGORITHM: 22
 - HW_ALGORITHM: 11
 - BRAIN_POLICY_REVIEW: 7
 - BRAIN_CONTROL: 4
@@ -28,19 +28,19 @@
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1193 条）
-- rokbenko/roboglot | 当前：大脑与具身智能 | 建议：待复核 | https://github.com/rokbenko/roboglot
-- drtikov/microbrainsforagents | 当前：基础软件与系统 | 建议：待复核 | https://github.com/drtikov/microbrainsforagents
-- A Reconfigurable Tracked Robot for Enhanced Obstacle Traversal Through Movable Articulation Point and Internal Mass Relocation | 当前：硬件与防爆 | 建议：待复核 | https://arxiv.org/abs/2608.07624
-- Correct Me (Not): Effect of Robot Motion Predictability on Human Corrections | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.26165
-- Is ROS 2 / Nav2 commonly used for open-source quadrupeds, or what are the alternatives? | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/is-ros-2-nav2-commonly-used-for-open-source-quadrupeds-or-what-are-the-alternatives/61045
-- Jettgal09/smart-tunnel-explorer-bot | 当前：特种应用与产品 | 建议：待复核 | https://github.com/Jettgal09/smart-tunnel-explorer-bot
-- lupinjia/LeggedGym-Ex | 当前：基础软件与系统 | 建议：待复核 | https://github.com/lupinjia/LeggedGym-Ex
-- achraf25-ctrl/autonomous-server-room-inspection-robot | 当前：特种应用与产品 | 建议：待复核 | https://github.com/achraf25-ctrl/autonomous-server-room-inspection-robot
-- What Should the Operator See? Evaluating Visualization Modalities for XR Robot Teleoperation | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2604.03730
+### EXISTING_REVIEW（1208 条）
+- guma-robots/unitree-layered-semantic-map | 当前：基础软件与系统 | 建议：待复核 | https://github.com/guma-robots/unitree-layered-semantic-map
+- guma-robots/unitree-quadruped-inspection-mission | 当前：基础软件与系统 | 建议：待复核 | https://github.com/guma-robots/unitree-quadruped-inspection-mission
+- guma-robots/unitree-sim2real-preflight-bench | 当前：特种应用与产品 | 建议：待复核 | https://github.com/guma-robots/unitree-sim2real-preflight-bench
+- guma-robots/guma-unitree-devkit | 当前：特种应用与产品 | 建议：待复核 | https://github.com/guma-robots/guma-unitree-devkit
 - Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.24290
-- Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.24835
-- Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2611.26341
+- PhysPony: Physics-Aware Global Horse Motion Reconstruction from In-the-Wild Videos | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.29285
+- DriftOPD: Sequence-Level Reverse-KL Distillation for One-Step VLA Policies | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2610.00317
+- Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.19032
+- VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.13613
+- Native-RUA: Learning to Use Robots Beyond Action Policies | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.28879
+- COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.27404
+- CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.27786
 ### THIN_ABSTRACT（184 条）
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation | 当前：感知建图与导航 | 建议：待复核 | https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation
@@ -54,7 +54,7 @@
 - jinyang-ops/go2-sim-test-bench | 当前：基础软件与系统 | 建议：待复核 | https://github.com/jinyang-ops/go2-sim-test-bench
 - sujaypaul27/Firefighting-Robot-AquaFlare | 当前：特种应用与产品 | 建议：待复核 | https://github.com/sujaypaul27/Firefighting-Robot-AquaFlare
 - coverMoon/quadruped_control | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/coverMoon/quadruped_control
-### HW_NO_EVIDENCE（46 条）
+### HW_NO_EVIDENCE（44 条）
 - nacibulkeCZ/bricq | 当前：硬件与防爆 | 建议：待复核 | https://github.com/nacibulkeCZ/bricq
 - aghasalim/electroclimb | 当前：硬件与防爆 | 建议：待复核 | https://github.com/aghasalim/electroclimb
 - Design and Development of a Modular Pipe-Inspection Robot with Interchangeable Locomotion Systems | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.54327/set2027/v7.i1.433
@@ -67,7 +67,8 @@
 - Huzaifa-Rahim-Malik/12-DOF-Quadrupled-Dog | 当前：硬件与防爆 | 建议：待复核 | https://github.com/Huzaifa-Rahim-Malik/12-DOF-Quadrupled-Dog
 - We made a new ROS robot: Mini Pupper 4 | 当前：硬件与防爆 | 建议：待复核 | https://discourse.openrobotics.org/t/we-made-a-new-ros-robot-mini-pupper-4/59197
 - Enhanced Acoustic Adhesion Enabling Agile and Small Wall‐Climbing Robot Design With Anisotropic Origami Structure | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.1002/advs.78084
-### SOFT_ALGORITHM（21 条）
+### SOFT_ALGORITHM（22 条）
+- patelshubham099/quadruped-locomotion-lab | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://github.com/patelshubham099/quadruped-locomotion-lab
 - AGROS: An Integrated Multimodal AI Framework for Autonomous Navigation, Robotic Manipulation, and Intelligent Task Automation | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://doi.org/10.26434/chemrxiv.15012903/v1
 - iit-DLSLab/basic-locomotion-isaaclab | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://github.com/iit-DLSLab/basic-locomotion-isaaclab
 - VLAN: Vision-Language Accessible Navigation | 当前：基础软件与系统 | 建议：感知导航/小脑 | https://arxiv.org/abs/2611.18346
@@ -79,7 +80,6 @@
 - Spatial and Semantic Reasoning for LLM-Driven Robot Navigation via MCP | 当前：基础软件与系统 | 建议：感知导航/小脑 | https://doi.org/10.48550/arxiv.2609.27340
 - Open-DiffLoco: Open-Source Differentiable Learning for Deployable Blind Quadruped Locomotion | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | http://arxiv.org/abs/2608.02069v1
 - MRREP: Mixed Reality-Based Hand-Drawn Reference Path Editing Interface for Mobile Robot Navigation | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://doi.org/10.1109/ro-man72286.2026.11714993
-- Programming Quadruped Robots: A Survey of Locomotion, Control, and Perception | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://doi.org/10.47760/ijcsmc.2026.v15i05.018
 ### HW_ALGORITHM（11 条）
 - Design, analysis, and implementation of ZER0: A low-cost, modular autonomous mobile robot vacuum cleaner using additive manufacturing and SLAM | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.11591/ijra.v15i4.pp902-912
 - GLAMDRING: Gait Learning And Morphology co-Design via Reinforcement LearnING of CPGs | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.48550/arxiv.2609.19452
