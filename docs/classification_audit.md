@@ -2,22 +2,22 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2876；出现一项或以上疑点：1328。
+总资源：2883；出现一项或以上疑点：1344。
 
 ## 分类数量
 
-- 感知建图与导航: 994
-- 小脑与运动控制: 819
-- 基础软件与系统: 374
-- 大脑与具身智能: 238
-- 特种应用与产品: 237
+- 感知建图与导航: 995
+- 小脑与运动控制: 818
+- 基础软件与系统: 377
+- 大脑与具身智能: 243
+- 特种应用与产品: 236
 - 硬件与防爆: 214
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1208
-- THIN_ABSTRACT: 184
-- HW_NO_EVIDENCE: 44
+- EXISTING_REVIEW: 1224
+- THIN_ABSTRACT: 185
+- HW_NO_EVIDENCE: 45
 - SOFT_ALGORITHM: 22
 - HW_ALGORITHM: 11
 - BRAIN_POLICY_REVIEW: 7
@@ -28,20 +28,20 @@
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1208 条）
+### EXISTING_REVIEW（1224 条）
+- FOSDEM 2027: Robotics & Simulation Devroom, schedule | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/fosdem-2027-robotics-simulation-devroom-schedule/61175
 - guma-robots/unitree-layered-semantic-map | 当前：基础软件与系统 | 建议：待复核 | https://github.com/guma-robots/unitree-layered-semantic-map
 - guma-robots/unitree-quadruped-inspection-mission | 当前：基础软件与系统 | 建议：待复核 | https://github.com/guma-robots/unitree-quadruped-inspection-mission
-- guma-robots/unitree-sim2real-preflight-bench | 当前：特种应用与产品 | 建议：待复核 | https://github.com/guma-robots/unitree-sim2real-preflight-bench
-- guma-robots/guma-unitree-devkit | 当前：特种应用与产品 | 建议：待复核 | https://github.com/guma-robots/guma-unitree-devkit
+- guma-robots/unitree-sim2real-preflight-bench | 当前：基础软件与系统 | 建议：待复核 | https://github.com/guma-robots/unitree-sim2real-preflight-bench
 - Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.24290
-- PhysPony: Physics-Aware Global Horse Motion Reconstruction from In-the-Wild Videos | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.29285
+- PhysPony: Physics-Aware Global Horse Motion Reconstruction from In-the-Wild Videos | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.29285
 - DriftOPD: Sequence-Level Reverse-KL Distillation for One-Step VLA Policies | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2610.00317
 - Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.19032
 - VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.13613
 - Native-RUA: Learning to Use Robots Beyond Action Policies | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.28879
 - COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.27404
 - CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.27786
-### THIN_ABSTRACT（184 条）
+### THIN_ABSTRACT（185 条）
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation | 当前：感知建图与导航 | 建议：待复核 | https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation
 - rajagopal95/bumpy_ws | 当前：基础软件与系统 | 建议：待复核 | https://github.com/rajagopal95/bumpy_ws
@@ -54,7 +54,7 @@
 - jinyang-ops/go2-sim-test-bench | 当前：基础软件与系统 | 建议：待复核 | https://github.com/jinyang-ops/go2-sim-test-bench
 - sujaypaul27/Firefighting-Robot-AquaFlare | 当前：特种应用与产品 | 建议：待复核 | https://github.com/sujaypaul27/Firefighting-Robot-AquaFlare
 - coverMoon/quadruped_control | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/coverMoon/quadruped_control
-### HW_NO_EVIDENCE（44 条）
+### HW_NO_EVIDENCE（45 条）
 - nacibulkeCZ/bricq | 当前：硬件与防爆 | 建议：待复核 | https://github.com/nacibulkeCZ/bricq
 - aghasalim/electroclimb | 当前：硬件与防爆 | 建议：待复核 | https://github.com/aghasalim/electroclimb
 - Design and Development of a Modular Pipe-Inspection Robot with Interchangeable Locomotion Systems | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.54327/set2027/v7.i1.433

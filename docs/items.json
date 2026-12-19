@@ -1,5 +1,292 @@
 [
   {
+    "id": "00204ffe01e0db3d25",
+    "title": "isaac-sim/IsaacLab",
+    "url": "https://github.com/isaac-sim/IsaacLab",
+    "source": "GitHub",
+    "type": "代码仓库更新",
+    "description": "Unified framework for robot learning with multi-physics/renderer support",
+    "published": "2026-12-19T05:06:53Z",
+    "first_seen": "2026-11-07T07:05:41.668969+00:00",
+    "stars": 8901,
+    "license": true,
+    "repo_id": 567038244,
+    "relevance_status": "可迁移的机器人关键技术",
+    "rule_contribution_type": "undetermined",
+    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
+    "rule_category": "小脑与运动控制",
+    "rule_confidence": "low",
+    "category": "基础软件与系统",
+    "classification_confidence": "模型复核（待抽查）",
+    "classification_reason": "提供统一多物理渲染机器人学习仿真框架，属基础软件",
+    "needs_review": false,
+    "crosscheck_conflicts": [],
+    "crosscheck_pending": false,
+    "tags": [
+      "基础软件与系统",
+      "小脑与运动控制"
+    ],
+    "industry_tags": [],
+    "scope": "可迁移的机器人关键技术",
+    "score": 61,
+    "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。Unified framework for robot learning with multi-physics/renderer support（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "model_applied": true,
+    "model_suggested_category": "基础软件与系统",
+    "model_classification_reason": "提供统一多物理渲染机器人学习仿真框架，属基础软件",
+    "model_reviewed_at": "2026-11-11T08:33:22.712637+00:00",
+    "classification_history": [
+      {
+        "id": "00204ffe01e0db3d25",
+        "title": "isaac-sim/IsaacLab",
+        "old_category": "小脑与运动控制",
+        "new_category": "基础软件与系统",
+        "model_suggested_category": "基础软件与系统",
+        "reason": "该论文提出了支持多物理/渲染的统一机器人学习框架，提供了可重用的仿真基础设施平台支持",
+        "changed_at": "2026-11-07T07:36:41.906873+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      },
+      {
+        "id": "00204ffe01e0db3d25",
+        "title": "isaac-sim/IsaacLab",
+        "old_category": "基础软件与系统",
+        "new_category": "基础软件与系统",
+        "model_suggested_category": "基础软件与系统",
+        "reason": "提供统一多物理渲染机器人学习仿真框架，属基础软件",
+        "changed_at": "2026-11-11T08:33:22.712637+00:00",
+        "needs_review": false,
+        "status": "model_applied"
+      }
+    ],
+    "model_previous_confidence": "模型建议（待复核）",
+    "model_review_attempts": 2,
+    "model_main_contribution": "Isaac Sim/Isaac Lab统一多物理渲染机器人学习仿真框架",
+    "model_contribution_conflict": ""
+  },
+  {
+    "id": "15297a008855c953bb",
+    "title": "ArcKnight01/NMPC-WBC-legged-controller",
+    "url": "https://github.com/ArcKnight01/NMPC-WBC-legged-controller",
+    "source": "GitHub",
+    "type": "代码仓库更新",
+    "description": "NMPC Whole-Body Controller ROS2 Project for the Unitree Go2 robot, for the EECE5550 Mobile Robotics course final project at Northeastern University. Created by Aidan Carrier, Andrew Schwebel, and Matt Geisel",
+    "published": "2026-12-19T03:38:09Z",
+    "first_seen": "2026-12-02T22:42:40.668350+00:00",
+    "stars": 0,
+    "license": true,
+    "repo_id": 1452975673,
+    "relevance_status": "可迁移的机器人关键技术",
+    "rule_contribution_type": "undetermined",
+    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
+    "rule_category": "小脑与运动控制",
+    "rule_confidence": "high",
+    "category": "小脑与运动控制",
+    "classification_confidence": "高",
+    "classification_reason": "题名显示机器人控制或策略学习研究",
+    "needs_review": false,
+    "crosscheck_conflicts": [],
+    "crosscheck_pending": false,
+    "tags": [
+      "小脑与运动控制"
+    ],
+    "industry_tags": [],
+    "scope": "可迁移的机器人关键技术",
+    "score": 62,
+    "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。NMPC Whole-Body Controller ROS2 Project for the Unitree Go2 robot, for the EECE5550 Mobile Robotics course final project at Northeaster（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+  },
+  {
+    "id": "69e61c4529817d0edd",
+    "title": "rsasaki0109/RobotNativeEngine",
+    "url": "https://github.com/rsasaki0109/RobotNativeEngine",
+    "source": "GitHub",
+    "type": "代码仓库更新",
+    "description": "Robot Native Engine — robot-native Rust simulation core with physics, sensors, Python bindings, and optional ROS 2 adapters.",
+    "published": "2026-12-19T03:17:09Z",
+    "first_seen": "2026-10-12T08:43:22.319760+00:00",
+    "stars": 57,
+    "license": true,
+    "repo_id": 1267277820,
+    "relevance_status": "可迁移的机器人关键技术",
+    "rule_contribution_type": "undetermined",
+    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
+    "rule_category": "特种应用与产品",
+    "rule_confidence": "low",
+    "category": "基础软件与系统",
+    "classification_confidence": "模型复核（待抽查）",
+    "classification_reason": "机器人原生仿真核心含物理传感器与机器人中间件适配，属基础软件系统。",
+    "needs_review": false,
+    "crosscheck_conflicts": [],
+    "crosscheck_pending": false,
+    "tags": [
+      "基础软件与系统",
+      "特种应用与产品"
+    ],
+    "industry_tags": [],
+    "scope": "可迁移的机器人关键技术",
+    "score": 61,
+    "summary": "行业筛选：可迁移的机器人关键技术；方向：特种应用与产品；关联：特种机器人共性技术（需核验应用适配性）。Robot Native Engine — robot-native Rust simulation core with physics, sensors, Python bindings, and optional ROS 2 adapters.（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "model_applied": true,
+    "model_classification_reason": "机器人原生仿真核心含物理传感器与机器人中间件适配，属基础软件系统。",
+    "model_reviewed_at": "2026-10-20T02:18:21.790599+00:00",
+    "classification_history": [
+      {
+        "id": "69e61c4529817d0edd",
+        "title": "rsasaki0109/RobotNativeEngine",
+        "old_category": "特种应用与产品",
+        "new_category": "基础软件与系统",
+        "reason": "机器人原生仿真核心含物理传感器与机器人中间件适配，属基础软件系统。",
+        "changed_at": "2026-10-20T02:18:21.790599+00:00",
+        "needs_review": false,
+        "status": "model_applied"
+      }
+    ],
+    "model_previous_confidence": "待复核"
+  },
+  {
+    "id": "cbc5de065bac7eec66",
+    "title": "Yxusef/FireBot-DQN",
+    "url": "https://github.com/Yxusef/FireBot-DQN",
+    "source": "GitHub",
+    "type": "代码仓库更新",
+    "description": "A firefighting robot learns to navigate a warehouse with PyTorch DQN. Replay the Aisle loop, compare both policies, and inspect the training evidence.",
+    "published": "2026-12-18T17:59:36Z",
+    "first_seen": "2026-12-19T06:10:15.610496+00:00",
+    "stars": 0,
+    "license": false,
+    "repo_id": 1502381067,
+    "relevance_status": "直接相关",
+    "rule_contribution_type": "undetermined",
+    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
+    "rule_category": "特种应用与产品",
+    "rule_confidence": "low",
+    "category": "感知建图与导航",
+    "classification_confidence": "模型复核（待抽查）",
+    "classification_reason": "消防机器人以DQN学习仓库导航策略为主，消防仅为场景，属导航策略学习而非控制产品。",
+    "needs_review": false,
+    "crosscheck_conflicts": [],
+    "crosscheck_pending": false,
+    "tags": [
+      "感知建图与导航",
+      "特种应用与产品"
+    ],
+    "industry_tags": [
+      "消防与应急救援"
+    ],
+    "scope": "特种场景直接相关",
+    "score": 71,
+    "summary": "行业筛选：特种场景直接相关；方向：特种应用与产品；关联：消防与应急救援。A firefighting robot learns to navigate a warehouse with PyTorch DQN. Replay the Aisle loop, compare both policies, and inspect the tra（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P0",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": true,
+    "model_reviewed_uncertain": false,
+    "model_suggested_category": "感知建图与导航",
+    "model_main_contribution": "DQN仓库导航策略学习（消防机器人）",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "消防机器人以DQN学习仓库导航策略为主，消防仅为场景，属导航策略学习而非控制产品。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "待复核",
+    "classification_history": [
+      {
+        "id": "cbc5de065bac7eec66",
+        "title": "Yxusef/FireBot-DQN",
+        "old_category": "特种应用与产品",
+        "new_category": "感知建图与导航",
+        "model_suggested_category": "感知建图与导航",
+        "reason": "消防机器人以DQN学习仓库导航策略为主，消防仅为场景，属导航策略学习而非控制产品。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": false,
+        "status": "model_applied"
+      }
+    ]
+  },
+  {
+    "id": "4b287bbaa33d8bc55f",
+    "title": "gridbased_dmpc: grid-based distributed MPC for fleets of mobile robots (ROS 2 Jazzy, Gazebo Harmonic)",
+    "url": "https://discourse.openrobotics.org/t/gridbased-dmpc-grid-based-distributed-mpc-for-fleets-of-mobile-robots-ros-2-jazzy-gazebo-harmonic/61222",
+    "source": "ROS Discourse",
+    "type": "社区动态",
+    "description": "Hi everyone, I would like to share gridbased_dmpc , a ROS 2 package for the coordination of fleets of differential-drive robots in industrial environments, now ported from ROS 1 Noetic to ROS 2 Jazzy and Gazebo Harmonic. Repository: GitHub - antonelloventurino/gridbased_dmpc: A ROS and Gazebo simulation package for distributed control of TurtleBot3 robots in industrial environments. · GitHub (branch jazzy , BSD-3-Clause) Grid-based Distributed MPC for Fleets of Mobile Robots in ROS 2 Jazzy and Gazebo Harmonic What it does. A fleet of TurtleBot3 robots carries out logistics tasks in a factory whose aisles are shared with static obstacles, moving obstacles and workers. The architecture has four nodes: global_planner : discretizes the occupancy grid map into a graph, removes the vertices close to the obstacles detected by the LiDAR of each robot, and assigns every robot a conflict-free shor",
+    "published": "2026-12-18T16:43:28+00:00",
+    "first_seen": "2026-12-19T06:10:10.706281+00:00",
+    "relevance_status": "可迁移的机器人关键技术",
+    "rule_contribution_type": "undetermined",
+    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
+    "rule_category": "小脑与运动控制",
+    "rule_confidence": "high",
+    "category": "小脑与运动控制",
+    "classification_confidence": "高",
+    "classification_reason": "题名显示机器人控制或策略学习研究",
+    "needs_review": false,
+    "crosscheck_conflicts": [],
+    "crosscheck_pending": false,
+    "tags": [
+      "小脑与运动控制"
+    ],
+    "industry_tags": [],
+    "scope": "可迁移的机器人关键技术",
+    "score": 65,
+    "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。Hi everyone, I would like to share gridbased_dmpc , a ROS 2 package for the coordination of fleets of differential-drive robots in indu（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+  },
+  {
+    "id": "55340e67032085313d",
+    "title": "FOSDEM 2027: Robotics & Simulation Devroom, schedule",
+    "url": "https://discourse.openrobotics.org/t/fosdem-2027-robotics-simulation-devroom-schedule/61175",
+    "source": "ROS Discourse",
+    "type": "社区动态",
+    "description": "he FOSDEM 2027 schedule for the Robotics & Simulation devroom is out. FOSDEM is happening Sun, Jan 31, 2027 8:00 AM UTC → Sun, Jan 31, 2027 4:00 PM UTC Room UB5.132 , Building U, ULB Solbosch campus, Brussels Full schedule and calendar subscription: Robotics and Simulation - FOSDEM 2027 That’s a full day: 22 talks, from 09:00 to 17:00. FOSDEM is free and there’s no registration, so just show up. Come early, because the room fills up fast! Full schedule Full schedule (Sunday 31 January 2027, UB5.132) (click for more details) Highlights I’m personally surprised by the high level of the speakers and, since I’m writing in the open-robotics discourse, would like to highlight some of them that are part of our community. @clalancette former ROS Project Lead and current ROS PMC member, presents Logging that doesn’t block . It’s a redesign of the ROS 2 logging system that stops RCLCPP_INFO and fr",
+    "published": "2026-12-18T11:00:16+00:00",
+    "first_seen": "2026-12-19T06:10:10.707202+00:00",
+    "relevance_status": "可迁移的机器人关键技术",
+    "rule_contribution_type": "undetermined",
+    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
+    "rule_category": "基础软件与系统",
+    "rule_confidence": "low",
+    "category": "基础软件与系统",
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "仅为FOSDEM日程公告无研究产出，仅提及ROS2日志改造talk，证据不足需复核。",
+    "needs_review": true,
+    "crosscheck_conflicts": [],
+    "crosscheck_pending": false,
+    "tags": [
+      "基础软件与系统"
+    ],
+    "industry_tags": [],
+    "scope": "可迁移的机器人关键技术",
+    "score": 61,
+    "summary": "行业筛选：可迁移的机器人关键技术；方向：基础软件与系统；关联：特种机器人共性技术（需核验应用适配性）。he FOSDEM 2027 schedule for the Robotics & Simulation devroom is out. FOSDEM is happening Sun, Jan 31, 2027 8:00 AM UTC → Sun, Jan 31, （仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P0",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "基础软件与系统",
+    "model_main_contribution": "会议日程公告，无实质研究产出",
+    "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
+    "model_classification_reason": "仅为FOSDEM日程公告无研究产出，仅提及ROS2日志改造talk，证据不足需复核。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "待复核",
+    "classification_history": [
+      {
+        "id": "55340e67032085313d",
+        "title": "FOSDEM 2027: Robotics & Simulation Devroom, schedule",
+        "old_category": "基础软件与系统",
+        "new_category": "基础软件与系统",
+        "model_suggested_category": "基础软件与系统",
+        "reason": "仅为FOSDEM日程公告无研究产出，仅提及ROS2日志改造talk，证据不足需复核。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
+  },
+  {
     "id": "9563eb1efcaf05390b",
     "title": "guma-robots/unitree-layered-semantic-map",
     "url": "https://github.com/guma-robots/unitree-layered-semantic-map",
@@ -83,8 +370,8 @@
     "rule_category": "基础软件与系统",
     "rule_confidence": "low",
     "category": "基础软件与系统",
-    "classification_confidence": "待复核",
-    "classification_reason": "仅摘要含软件平台相关证据",
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "提供巡检任务模拟器及Nav2方式点导出YAML，属基础软件与系统",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -96,7 +383,30 @@
     "score": 72,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：基础软件与系统；关联：特种机器人共性技术（需核验应用适配性）。Unitree B2 / B2-Ex / Go2-W patrol mission simulator, Nav2 FollowWaypoints YAML exporter & thermal/gas geofence reporter (standard IP67 （仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P0"
+    "review_priority": "P2",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "基础软件与系统",
+    "model_main_contribution": "提供巡检任务模拟器及Nav2方式点导出YAML",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "提供巡检任务模拟器及Nav2方式点导出YAML，属基础软件与系统",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "待复核",
+    "classification_history": [
+      {
+        "id": "9b87634458f8c48118",
+        "title": "guma-robots/unitree-quadruped-inspection-mission",
+        "old_category": "基础软件与系统",
+        "new_category": "基础软件与系统",
+        "model_suggested_category": "基础软件与系统",
+        "reason": "提供巡检任务模拟器及Nav2方式点导出YAML，属基础软件与系统",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "4707ec2935c0271c39",
@@ -115,13 +425,14 @@
     "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
     "rule_category": "特种应用与产品",
     "rule_confidence": "low",
-    "category": "特种应用与产品",
-    "classification_confidence": "待复核",
-    "classification_reason": "元数据不足，临时标记待复核（不视为应用领域确认）",
+    "category": "基础软件与系统",
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "提供Sim2Real预检验证及零依赖bring-up基准，属基础软件与系统",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
+      "基础软件与系统",
       "特种应用与产品"
     ],
     "industry_tags": [],
@@ -129,7 +440,30 @@
     "score": 61,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：特种应用与产品；关联：特种机器人共性技术（需核验应用适配性）。Unitree ROS 2 CycloneDDS doctor, Sim2Real preflight validator & unitree_sdk2 bring-up bench for G1, R1, Go2 EDU & B2 (zero-dependency P（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P0"
+    "review_priority": "P2",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "基础软件与系统",
+    "model_main_contribution": "提供Sim2Real预检验证及零依赖bring-up基准",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "提供Sim2Real预检验证及零依赖bring-up基准，属基础软件与系统",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "待复核",
+    "classification_history": [
+      {
+        "id": "4707ec2935c0271c39",
+        "title": "guma-robots/unitree-sim2real-preflight-bench",
+        "old_category": "特种应用与产品",
+        "new_category": "基础软件与系统",
+        "model_suggested_category": "基础软件与系统",
+        "reason": "提供Sim2Real预检验证及零依赖bring-up基准，属基础软件与系统",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "4dd7966c223bca464f",
@@ -148,13 +482,14 @@
     "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
     "rule_category": "特种应用与产品",
     "rule_confidence": "low",
-    "category": "特种应用与产品",
-    "classification_confidence": "待复核",
-    "classification_reason": "元数据不足，临时标记待复核（不视为应用领域确认）",
-    "needs_review": true,
+    "category": "基础软件与系统",
+    "classification_confidence": "模型复核（待抽查）",
+    "classification_reason": "提供G1 ROS2与SDK2工程工具包，含多仓库、测试及检查功能，属基础软件与系统",
+    "needs_review": false,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
+      "基础软件与系统",
       "特种应用与产品"
     ],
     "industry_tags": [],
@@ -162,72 +497,30 @@
     "score": 62,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：特种应用与产品；关联：特种机器人共性技术（需核验应用适配性）。Unitree G1 ROS 2 & SDK2 engineering toolkit (10 runnable Python/ROS 2 repos, 433 tests): G1 teleop, CycloneDDS, Nav2 patrol, DAQ & 48-p（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P0"
-  },
-  {
-    "id": "00204ffe01e0db3d25",
-    "title": "isaac-sim/IsaacLab",
-    "url": "https://github.com/isaac-sim/IsaacLab",
-    "source": "GitHub",
-    "type": "代码仓库更新",
-    "description": "Unified framework for robot learning with multi-physics/renderer support",
-    "published": "2026-12-18T05:07:29Z",
-    "first_seen": "2026-11-07T07:05:41.668969+00:00",
-    "stars": 8890,
-    "license": true,
-    "repo_id": 567038244,
-    "relevance_status": "可迁移的机器人关键技术",
-    "rule_contribution_type": "undetermined",
-    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
-    "rule_category": "小脑与运动控制",
-    "rule_confidence": "low",
-    "category": "基础软件与系统",
-    "classification_confidence": "模型复核（待抽查）",
-    "classification_reason": "提供统一多物理渲染机器人学习仿真框架，属基础软件",
-    "needs_review": false,
-    "crosscheck_conflicts": [],
-    "crosscheck_pending": false,
-    "tags": [
-      "基础软件与系统",
-      "小脑与运动控制"
-    ],
-    "industry_tags": [],
-    "scope": "可迁移的机器人关键技术",
-    "score": 61,
-    "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。Unified framework for robot learning with multi-physics/renderer support（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P2",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
     "model_applied": true,
+    "model_reviewed_uncertain": false,
     "model_suggested_category": "基础软件与系统",
-    "model_classification_reason": "提供统一多物理渲染机器人学习仿真框架，属基础软件",
-    "model_reviewed_at": "2026-11-11T08:33:22.712637+00:00",
+    "model_main_contribution": "提供G1 ROS2与SDK2工程工具包，含多仓库、测试及检查功能",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "提供G1 ROS2与SDK2工程工具包，含多仓库、测试及检查功能，属基础软件与系统",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "待复核",
     "classification_history": [
       {
-        "id": "00204ffe01e0db3d25",
-        "title": "isaac-sim/IsaacLab",
-        "old_category": "小脑与运动控制",
+        "id": "4dd7966c223bca464f",
+        "title": "guma-robots/guma-unitree-devkit",
+        "old_category": "特种应用与产品",
         "new_category": "基础软件与系统",
         "model_suggested_category": "基础软件与系统",
-        "reason": "该论文提出了支持多物理/渲染的统一机器人学习框架，提供了可重用的仿真基础设施平台支持",
-        "changed_at": "2026-11-07T07:36:41.906873+00:00",
-        "needs_review": true,
-        "status": "model_pending_review"
-      },
-      {
-        "id": "00204ffe01e0db3d25",
-        "title": "isaac-sim/IsaacLab",
-        "old_category": "基础软件与系统",
-        "new_category": "基础软件与系统",
-        "model_suggested_category": "基础软件与系统",
-        "reason": "提供统一多物理渲染机器人学习仿真框架，属基础软件",
-        "changed_at": "2026-11-11T08:33:22.712637+00:00",
+        "reason": "提供G1 ROS2与SDK2工程工具包，含多仓库、测试及检查功能，属基础软件与系统",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
         "needs_review": false,
         "status": "model_applied"
       }
-    ],
-    "model_previous_confidence": "模型建议（待复核）",
-    "model_review_attempts": 2,
-    "model_main_contribution": "Isaac Sim/Isaac Lab统一多物理渲染机器人学习仿真框架",
-    "model_contribution_conflict": ""
+    ]
   },
   {
     "id": "fcaddf990a6db6307e",
@@ -297,13 +590,14 @@
     "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
     "rule_category": "小脑与运动控制",
     "rule_confidence": "low",
-    "category": "小脑与运动控制",
-    "classification_confidence": "待复核",
-    "classification_reason": "根据题名初步判断运动或策略研究",
+    "category": "感知建图与导航",
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "提出PhysPony框架，实现野外视频中马匹全局轨迹与关节运动的物理感知重建。",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
+      "感知建图与导航",
       "小脑与运动控制"
     ],
     "industry_tags": [],
@@ -311,7 +605,30 @@
     "score": 69,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2612.29285v1 Announce Type: new Abstract: Reconstructing quadruped motion from in-the-wild videos is vital for understanding anim（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P0"
+    "review_priority": "P2",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "感知建图与导航",
+    "model_main_contribution": "PhysPony基于视频的物理感知四足动作全局重建框架",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "提出PhysPony框架，实现野外视频中马匹全局轨迹与关节运动的物理感知重建。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "待复核",
+    "classification_history": [
+      {
+        "id": "a3e9c7423851dcd877",
+        "title": "PhysPony: Physics-Aware Global Horse Motion Reconstruction from In-the-Wild Videos",
+        "old_category": "小脑与运动控制",
+        "new_category": "感知建图与导航",
+        "model_suggested_category": "感知建图与导航",
+        "reason": "提出PhysPony框架，实现野外视频中马匹全局轨迹与关节运动的物理感知重建。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "29ccaf04ab2b561f17",
@@ -983,8 +1300,8 @@
     "rule_category": "基础软件与系统",
     "rule_confidence": "low",
     "category": "基础软件与系统",
-    "classification_confidence": "待复核",
-    "classification_reason": "研究机器人软件、仿真或平台系统",
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "提供ROS 2医院机器人测试平台与40个故障场景，输出任务执行评估报告。",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -996,7 +1313,30 @@
     "score": 61,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：基础软件与系统；关联：特种机器人共性技术（需核验应用适配性）。Hello everyone, I would like to share Saidao, a free test bench (GPL-3.0-or-later) for robots that work with the public Hospital Contro（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P0"
+    "review_priority": "P2",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "基础软件与系统",
+    "model_main_contribution": "Saidao基于ROS 2的医院机器人测试平台与故障场景基准",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "提供ROS 2医院机器人测试平台与40个故障场景，输出任务执行评估报告。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "待复核",
+    "classification_history": [
+      {
+        "id": "43267b59e98417c179",
+        "title": "Saidao: a free test bench for robots using the Hospital Controller (ROS 2 Jazzy)",
+        "old_category": "基础软件与系统",
+        "new_category": "基础软件与系统",
+        "model_suggested_category": "基础软件与系统",
+        "reason": "提供ROS 2医院机器人测试平台与40个故障场景，输出任务执行评估报告。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "daf15ee5d22eb8e54b",
@@ -1012,13 +1352,14 @@
     "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
     "rule_category": "基础软件与系统",
     "rule_confidence": "low",
-    "category": "基础软件与系统",
-    "classification_confidence": "待复核",
-    "classification_reason": "研究机器人软件、仿真或平台系统",
+    "category": "硬件与防爆",
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "设计紧凑型ToF激光雷达IMU传感器模块，配套硬件同步固件与ROS 2驱动。",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
+      "硬件与防爆",
       "基础软件与系统"
     ],
     "industry_tags": [],
@@ -1026,7 +1367,30 @@
     "score": 64,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：基础软件与系统；关联：特种机器人共性技术（需核验应用适配性）。Hi everyone, I’d like to share my pet project Micro LIO , an open-source, ultra-compact USB 3D ToF LiDAR + 6-axis IMU combo sensor modu（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P0"
+    "review_priority": "P2",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "硬件与防爆",
+    "model_main_contribution": "紧凑型3D ToF激光雷达IMU传感器模块硬件设计与ROS 2驱动",
+    "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
+    "model_classification_reason": "设计紧凑型ToF激光雷达IMU传感器模块，配套硬件同步固件与ROS 2驱动。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "待复核",
+    "classification_history": [
+      {
+        "id": "daf15ee5d22eb8e54b",
+        "title": "[Open Hardware] Micro LIO: A Compact, RPi-Cam-Sized 3D ToF LiDAR + IMU Module (VL53L9CX + LSM6DSV16X) with ROS 2 Driver",
+        "old_category": "基础软件与系统",
+        "new_category": "硬件与防爆",
+        "model_suggested_category": "硬件与防爆",
+        "reason": "设计紧凑型ToF激光雷达IMU传感器模块，配套硬件同步固件与ROS 2驱动。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "f785b60109b8efb2f8",
@@ -1214,14 +1578,13 @@
     "rule_category": "感知建图与导航",
     "rule_confidence": "high",
     "category": "感知建图与导航",
-    "classification_confidence": "高",
-    "classification_reason": "核心任务为环境感知、定位、建图或导航",
+    "classification_confidence": "模型复核（待抽查）",
+    "classification_reason": "TGS-Planner提出轨迹引导曲面建图与边界感知全局规划，核心输出为建图与跨层路径规划方法",
     "needs_review": false,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
-      "感知建图与导航",
-      "特种应用与产品"
+      "感知建图与导航"
     ],
     "industry_tags": [
       "野外与特种地形"
@@ -1229,7 +1592,31 @@
     "scope": "特种场景直接相关",
     "score": 91,
     "summary": "行业筛选：特种场景直接相关；方向：感知建图与导航；关联：野外与特种地形。arXiv:2612.26670v1 Announce Type: new Abstract: Ground robots often perform tasks in multi-level buildings and on rough terrain. Sparse（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": true,
+    "model_reviewed_uncertain": false,
+    "model_suggested_category": "感知建图与导航",
+    "model_main_contribution": "TGS-Planner轨迹引导曲面建图与跨层导航规划框架（边界感知全局规划器、先验-实时融合模块）",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "TGS-Planner提出轨迹引导曲面建图与边界感知全局规划，核心输出为建图与跨层路径规划方法",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "dab37a11e3f8b6631a",
+        "title": "TGS-Planner: Trajectory-Guided Surface Mapping and Planning for Ground Robot Navigation in Multi-Level Environments",
+        "old_category": "感知建图与导航",
+        "new_category": "感知建图与导航",
+        "model_suggested_category": "感知建图与导航",
+        "reason": "TGS-Planner提出轨迹引导曲面建图与边界感知全局规划，核心输出为建图与跨层路径规划方法",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": false,
+        "status": "model_applied"
+      }
+    ]
   },
   {
     "id": "cbb0f1f2a5ef60c43d",
@@ -2409,17 +2796,15 @@
     "score": 87,
     "summary": "行业筛选：特种场景直接相关；方向：硬件与防爆；关联：野外与特种地形。来源期刊/会议：Advanced Science。Legged locomotion on unstructured terrain requires dynamic adaptation of leg stiffness and damping. In biology（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P0",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
-    "model_applied": false,
     "model_reviewed_uncertain": true,
-    "model_suggested_category": "硬件与防爆",
+    "model_review_attempts": 1,
+    "model_reviewed_at": "2026-12-18T07:16:11.214089+00:00",
+    "manual_review_required": false,
     "model_main_contribution": "Bio-inspired robotic leg with electrically tunable mechanical impedance via soft electrostatic actuators",
     "model_contribution_conflict": "",
+    "model_applied": false,
     "model_classification_reason": "本文设计软静电驱动仿生腿实现亚毫秒机械阻抗调节",
-    "model_reviewed_at": "2026-12-18T07:16:11.214089+00:00",
-    "model_previous_confidence": "待复核",
+    "model_suggested_category": "硬件与防爆",
     "classification_history": [
       {
         "id": "329f83360e861bd8fb",
@@ -2429,6 +2814,61 @@
         "model_suggested_category": "硬件与防爆",
         "reason": "本文设计软静电驱动仿生腿实现亚毫秒机械阻抗调节",
         "changed_at": "2026-12-18T07:16:11.214089+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
+  },
+  {
+    "id": "e3039de1403b32d3a3",
+    "title": "Proposing Embodied Post-Training: A Framework for Robot Learning through Controller Adaptation",
+    "url": "https://doi.org/10.5281/zenodo.25274241",
+    "source": "OpenAlex",
+    "type": "论文（摘要）",
+    "description": "来源期刊/会议：Zenodo (CERN European Organization for Nuclear Research)。Existing robot controllers encode skills that can serve as a starting point for learning. We propose Embodied Post-Training (EPT), a framework in which a robot learns how to adapt these skills while the controller's execution logic remains fixed. Through a transparent interface, the learner selects trials within defined parameter ranges and uses permitted observations to assess each adjustment. It commits to a candidate before collecting fresh evidence for confirmation, stores confirmed adjustments with their conditions of use and checks them again before reuse. We evaluate EPT in simulation on a manipulator, a quadruped and a humanoid. Across 90 paired requests, EPT and fixed-budget search each completed 42. Under their respective stopping rules, EPT used 1,315 interactions and fixed-budget search used 2,136. All 39 stored",
+    "published": "2026-12-16",
+    "first_seen": "2026-12-19T06:08:47.559647+00:00",
+    "doi": "https://doi.org/10.5281/zenodo.25274241",
+    "relevance_status": "可迁移的机器人关键技术",
+    "rule_contribution_type": "undetermined",
+    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
+    "rule_category": "小脑与运动控制",
+    "rule_confidence": "high",
+    "category": "大脑与具身智能",
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "提出具身后训练框架，通过参数范围试验、观察验证并存储确认调整",
+    "needs_review": true,
+    "crosscheck_conflicts": [],
+    "crosscheck_pending": false,
+    "tags": [
+      "大脑与具身智能",
+      "小脑与运动控制"
+    ],
+    "industry_tags": [],
+    "scope": "可迁移的机器人关键技术",
+    "score": 69,
+    "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Zenodo (CERN European Organization for Nuclear Research)。Existing robot controllers encode skills that can serve as a starting （仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "大脑与具身智能",
+    "model_main_contribution": "具身后训练框架",
+    "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
+    "model_classification_reason": "提出具身后训练框架，通过参数范围试验、观察验证并存储确认调整",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "e3039de1403b32d3a3",
+        "title": "Proposing Embodied Post-Training: A Framework for Robot Learning through Controller Adaptation",
+        "old_category": "小脑与运动控制",
+        "new_category": "大脑与具身智能",
+        "model_suggested_category": "大脑与具身智能",
+        "reason": "提出具身后训练框架，通过参数范围试验、观察验证并存储确认调整",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
         "needs_review": true,
         "status": "model_pending_review"
       }
@@ -2463,6 +2903,61 @@
     "score": 62,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：arXiv。Cooperative simultaneous localization and mapping (C-SLAM) underpins emerging multi-agent applications such as collaborat（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+  },
+  {
+    "id": "a1ca2f420997a17898",
+    "title": "The crossroads of vision-guided autonomy in endoscopic surgical robotics: a review of achievements, clinical gaps, and embodied intelligence",
+    "url": "https://doi.org/10.55092/rl20260031",
+    "source": "OpenAlex",
+    "type": "论文（摘要）",
+    "description": "来源期刊/会议：Robot Learning。Endoscopic surgery depends largely on what the surgeon can observe, while current robotic assistance still relies on surgeons to dominate the operations. This critical review brings together vision-guided autonomy in endoscopic surgical robots, the clinical needs it is meant to serve, and embodied intelligence. We synthesized 592 reports from structured searches (2000 to September 2026) through report-level data extraction, appraisal by study design, and narrative comparison. A single reviewer selected the reports, and the selection is reported according to preferred reporting items for systematic reviews and meta-analyses (PRISMA). The methods fall into six families, from visual servoing and optimization to learning-based and large-model methods. In physical experiments, they have steered the camera within set limits and completed selected task steps and some surg",
+    "published": "2026-12-16",
+    "first_seen": "2026-12-19T06:08:49.512935+00:00",
+    "doi": "https://doi.org/10.55092/rl20260031",
+    "relevance_status": "可迁移的机器人关键技术",
+    "rule_contribution_type": "undetermined",
+    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
+    "rule_category": "大脑与具身智能",
+    "rule_confidence": "low",
+    "category": "感知建图与导航",
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "系统梳理了五九二篇报告中的视觉引导自主方法未提出新模型贡献。",
+    "needs_review": true,
+    "crosscheck_conflicts": [],
+    "crosscheck_pending": false,
+    "tags": [
+      "感知建图与导航",
+      "大脑与具身智能"
+    ],
+    "industry_tags": [],
+    "scope": "可迁移的机器人关键技术",
+    "score": 62,
+    "summary": "行业筛选：可迁移的机器人关键技术；方向：大脑与具身智能；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Robot Learning。Endoscopic surgery depends largely on what the surgeon can observe, while current robotic assistance still relie（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P0",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "感知建图与导航",
+    "model_main_contribution": "视觉引导自主手术机器人综述及方法分类",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "系统梳理了五九二篇报告中的视觉引导自主方法未提出新模型贡献。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "待复核",
+    "classification_history": [
+      {
+        "id": "a1ca2f420997a17898",
+        "title": "The crossroads of vision-guided autonomy in endoscopic surgical robotics: a review of achievements, clinical gaps, and embodied intelligence",
+        "old_category": "大脑与具身智能",
+        "new_category": "感知建图与导航",
+        "model_suggested_category": "感知建图与导航",
+        "reason": "系统梳理了五九二篇报告中的视觉引导自主方法未提出新模型贡献。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "88385599d5d3486a5d",
@@ -3663,55 +4158,6 @@
     ]
   },
   {
-    "id": "69e61c4529817d0edd",
-    "title": "rsasaki0109/RobotNativeEngine",
-    "url": "https://github.com/rsasaki0109/RobotNativeEngine",
-    "source": "GitHub",
-    "type": "代码仓库更新",
-    "description": "Robot Native Engine — robot-native Rust simulation core with physics, sensors, Python bindings, and optional ROS 2 adapters.",
-    "published": "2026-12-14T15:07:22Z",
-    "first_seen": "2026-10-12T08:43:22.319760+00:00",
-    "stars": 53,
-    "license": true,
-    "repo_id": 1267277820,
-    "relevance_status": "可迁移的机器人关键技术",
-    "rule_contribution_type": "undetermined",
-    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
-    "rule_category": "特种应用与产品",
-    "rule_confidence": "low",
-    "category": "基础软件与系统",
-    "classification_confidence": "模型复核（待抽查）",
-    "classification_reason": "机器人原生仿真核心含物理传感器与机器人中间件适配，属基础软件系统。",
-    "needs_review": false,
-    "crosscheck_conflicts": [],
-    "crosscheck_pending": false,
-    "tags": [
-      "基础软件与系统",
-      "特种应用与产品"
-    ],
-    "industry_tags": [],
-    "scope": "可迁移的机器人关键技术",
-    "score": 61,
-    "summary": "行业筛选：可迁移的机器人关键技术；方向：特种应用与产品；关联：特种机器人共性技术（需核验应用适配性）。Robot Native Engine — robot-native Rust simulation core with physics, sensors, Python bindings, and optional ROS 2 adapters.（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "model_applied": true,
-    "model_classification_reason": "机器人原生仿真核心含物理传感器与机器人中间件适配，属基础软件系统。",
-    "model_reviewed_at": "2026-10-20T02:18:21.790599+00:00",
-    "classification_history": [
-      {
-        "id": "69e61c4529817d0edd",
-        "title": "rsasaki0109/RobotNativeEngine",
-        "old_category": "特种应用与产品",
-        "new_category": "基础软件与系统",
-        "reason": "机器人原生仿真核心含物理传感器与机器人中间件适配，属基础软件系统。",
-        "changed_at": "2026-10-20T02:18:21.790599+00:00",
-        "needs_review": false,
-        "status": "model_applied"
-      }
-    ],
-    "model_previous_confidence": "待复核"
-  },
-  {
     "id": "42d4ad9ff5b90d13b4",
     "title": "nacibulkeCZ/bricq",
     "url": "https://github.com/nacibulkeCZ/bricq",
@@ -3824,9 +4270,9 @@
     "rule_category": "基础软件与系统",
     "rule_confidence": "low",
     "category": "基础软件与系统",
-    "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "提供基于配置文件的实验声明、前置检查和仅计数通过试验的软件系统",
-    "needs_review": true,
+    "classification_confidence": "模型复核（待抽查）",
+    "classification_reason": "提供实验声明与试验管理的开源软件框架RoboFACTS",
+    "needs_review": false,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
@@ -3837,14 +4283,14 @@
     "score": 61,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：基础软件与系统；关联：特种机器人共性技术（需核验应用适配性）。Hi everyone, I’m a PhD student at the IT University of Copenhagen. In our lab, a Spot robot and Crazyflie drones run experiments togeth（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "model_reviewed_uncertain": true,
-    "model_review_attempts": 1,
-    "model_reviewed_at": "2026-12-14T15:57:06.286339+00:00",
+    "model_reviewed_uncertain": false,
+    "model_review_attempts": 2,
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
     "manual_review_required": false,
-    "model_main_contribution": "基于配置文件的实验声明与试验计数系统",
-    "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
-    "model_applied": false,
-    "model_classification_reason": "提供基于配置文件的实验声明、前置检查和仅计数通过试验的软件系统",
+    "model_main_contribution": "RoboFACTS实验声明与试验管理框架",
+    "model_contribution_conflict": "",
+    "model_applied": true,
+    "model_classification_reason": "提供实验声明与试验管理的开源软件框架RoboFACTS",
     "model_suggested_category": "基础软件与系统",
     "classification_history": [
       {
@@ -3857,8 +4303,21 @@
         "changed_at": "2026-12-14T15:57:06.286339+00:00",
         "needs_review": true,
         "status": "model_pending_review"
+      },
+      {
+        "id": "6221ff3c1a95f92a72",
+        "title": "RoboFACTS: declare robot experiments once, and count only the trials that pass their checks (ROS 2 or plain Python)",
+        "old_category": "基础软件与系统",
+        "new_category": "基础软件与系统",
+        "model_suggested_category": "基础软件与系统",
+        "reason": "提供实验声明与试验管理的开源软件框架RoboFACTS",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": false,
+        "status": "model_applied"
       }
-    ]
+    ],
+    "review_priority": "P3",
+    "model_previous_confidence": "模型建议（待复核）"
   },
   {
     "id": "ecdcd0ecc323c92b5a",
@@ -3876,7 +4335,7 @@
     "rule_confidence": "low",
     "category": "感知建图与导航",
     "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "单目相机统一分割与深度估计框架，用于飞行器洪水深度评估",
+    "classification_reason": "单目视觉实现洪水深度分割与估计统一感知框架",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -3890,17 +4349,17 @@
     "score": 77,
     "summary": "行业筛选：特种场景直接相关；方向：感知建图与导航；关联：消防与应急救援。arXiv:2612.18392v1 Announce Type: new Abstract: Autonomous aerial vehicles, such as drones, show great promise for search-and-rescue mi（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P0",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
+    "review_priority": "P3",
+    "model_review_attempts": 2,
+    "manual_review_required": true,
     "model_applied": false,
     "model_reviewed_uncertain": true,
     "model_suggested_category": "感知建图与导航",
-    "model_main_contribution": "Unified monocular vision segmentation and depth estimation framework for flood depth assessment",
-    "model_contribution_conflict": "",
-    "model_classification_reason": "单目相机统一分割与深度估计框架，用于飞行器洪水深度评估",
-    "model_reviewed_at": "2026-12-14T15:57:06.286339+00:00",
-    "model_previous_confidence": "待复核",
+    "model_main_contribution": "单目视觉洪水深度评估统一分割深度估计框架",
+    "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
+    "model_classification_reason": "单目视觉实现洪水深度分割与估计统一感知框架",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "模型建议（待复核）",
     "classification_history": [
       {
         "id": "ecdcd0ecc323c92b5a",
@@ -3910,6 +4369,17 @@
         "model_suggested_category": "感知建图与导航",
         "reason": "单目相机统一分割与深度估计框架，用于飞行器洪水深度评估",
         "changed_at": "2026-12-14T15:57:06.286339+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      },
+      {
+        "id": "ecdcd0ecc323c92b5a",
+        "title": "Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework",
+        "old_category": "感知建图与导航",
+        "new_category": "感知建图与导航",
+        "model_suggested_category": "感知建图与导航",
+        "reason": "单目视觉实现洪水深度分割与估计统一感知框架",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
         "needs_review": true,
         "status": "model_pending_review"
       }
@@ -4039,7 +4509,7 @@
     "rule_confidence": "low",
     "category": "特种应用与产品",
     "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "描述了集成的服务机器人系统及其软硬件架构，明确产品化成果",
+    "classification_reason": "集成分布式架构与视觉语言模型的家庭服务机器人系统",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -4051,17 +4521,17 @@
     "score": 63,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：特种应用与产品；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2612.17670v1 Announce Type: new Abstract: This paper describes ROBBIE, the domestic service robot developed by team UruBots at th（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P0",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
+    "review_priority": "P3",
+    "model_review_attempts": 2,
+    "manual_review_required": true,
     "model_applied": false,
     "model_reviewed_uncertain": true,
     "model_suggested_category": "特种应用与产品",
-    "model_main_contribution": "集成分布式执行器实时反馈架构、本地小语言模型、语义图编辑及自然语言指令系统",
-    "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
-    "model_classification_reason": "描述了集成的服务机器人系统及其软硬件架构，明确产品化成果",
-    "model_reviewed_at": "2026-12-14T15:57:06.286339+00:00",
-    "model_previous_confidence": "待复核",
+    "model_main_contribution": "面向RoboCup@Home的家庭服务机器人系统集成",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "集成分布式架构与视觉语言模型的家庭服务机器人系统",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "模型建议（待复核）",
     "classification_history": [
       {
         "id": "6fbc90146c9b02cd84",
@@ -4071,6 +4541,17 @@
         "model_suggested_category": "特种应用与产品",
         "reason": "描述了集成的服务机器人系统及其软硬件架构，明确产品化成果",
         "changed_at": "2026-12-14T15:57:06.286339+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      },
+      {
+        "id": "6fbc90146c9b02cd84",
+        "title": "UruBots RoboCup@Home 2027 Team Description Paper",
+        "old_category": "特种应用与产品",
+        "new_category": "特种应用与产品",
+        "model_suggested_category": "特种应用与产品",
+        "reason": "集成分布式架构与视觉语言模型的家庭服务机器人系统",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
         "needs_review": true,
         "status": "model_pending_review"
       }
@@ -4257,7 +4738,7 @@
     "score": 62,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：大脑与具身智能；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2612.17748v1 Announce Type: new Abstract: Coordinated manipulation among independently controlled robots requires shared task und（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P0",
+    "review_priority": "P3",
     "model_review_attempts": 1,
     "manual_review_required": false,
     "model_applied": false,
@@ -4310,7 +4791,7 @@
     "score": 62,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2612.17691v1 Announce Type: new Abstract: Forecasting 5 s of bimanual MANO motion from one egocentric frame and a caption support（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P0",
+    "review_priority": "P3",
     "model_review_attempts": 1,
     "manual_review_required": false,
     "model_applied": false,
@@ -4396,17 +4877,10 @@
     "score": 84,
     "summary": "行业筛选：特种场景直接相关；方向：小脑与运动控制；关联：野外与特种地形。来源期刊/会议：Research Square。Predicting how a ground mobile robot moves over rough, vegetated terrain requires connecting sensor observation（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P2",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
     "model_applied": true,
-    "model_reviewed_uncertain": false,
     "model_suggested_category": "感知建图与导航",
-    "model_main_contribution": "FusionForce可微神经符号轨迹预测模型",
-    "model_contribution_conflict": "",
     "model_classification_reason": "提出FusionForce可微神经符号短时轨迹预测新模型用于越野机器人",
     "model_reviewed_at": "2026-12-18T07:16:11.214089+00:00",
-    "model_previous_confidence": "待复核",
     "classification_history": [
       {
         "id": "0b4608b7ab84cb316f",
@@ -4419,7 +4893,11 @@
         "needs_review": false,
         "status": "model_applied"
       }
-    ]
+    ],
+    "model_previous_confidence": "待复核",
+    "model_review_attempts": 1,
+    "model_main_contribution": "FusionForce可微神经符号轨迹预测模型",
+    "model_contribution_conflict": ""
   },
   {
     "id": "b562e4142b3ce08440",
@@ -4644,7 +5122,8 @@
         "needs_review": true,
         "status": "model_pending_review"
       }
-    ]
+    ],
+    "review_priority": "P3"
   },
   {
     "id": "1a94e95a50ffdfb15f",
@@ -4662,7 +5141,7 @@
     "rule_confidence": "low",
     "category": "基础软件与系统",
     "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "标题和摘要仅表达个人兴趣，未提出具体新方法或交付物",
+    "classification_reason": "未提出具体技术创新或可验证的成果在文中展示",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -4676,13 +5155,13 @@
     "summary": "行业筛选：可迁移的机器人关键技术；方向：大脑与具身智能；关联：特种机器人共性技术（需核验应用适配性）。Title: Introduction – Interested in Open Robotics and GSoC 2027 Hi everyone! I’m Suvethican, an undergraduate student at the University（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
     "model_reviewed_uncertain": true,
-    "model_review_attempts": 1,
-    "model_reviewed_at": "2026-12-14T15:57:06.286339+00:00",
-    "manual_review_required": false,
-    "model_main_contribution": "无明确贡献",
+    "model_review_attempts": 2,
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "manual_review_required": true,
+    "model_main_contribution": "未在标题或摘要中明确说明创新点或技术突破",
     "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
     "model_applied": false,
-    "model_classification_reason": "标题和摘要仅表达个人兴趣，未提出具体新方法或交付物",
+    "model_classification_reason": "未提出具体技术创新或可验证的成果在文中展示",
     "model_suggested_category": "基础软件与系统",
     "classification_history": [
       {
@@ -4695,8 +5174,21 @@
         "changed_at": "2026-12-14T15:57:06.286339+00:00",
         "needs_review": true,
         "status": "model_pending_review"
+      },
+      {
+        "id": "1a94e95a50ffdfb15f",
+        "title": "Interested in Open Robotics and GSoC 2027",
+        "old_category": "基础软件与系统",
+        "new_category": "基础软件与系统",
+        "model_suggested_category": "基础软件与系统",
+        "reason": "未提出具体技术创新或可验证的成果在文中展示",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
       }
-    ]
+    ],
+    "review_priority": "P3",
+    "model_previous_confidence": "模型建议（待复核）"
   },
   {
     "id": "ffd2f05a42311fbe7a",
@@ -4838,17 +5330,15 @@
     "score": 70,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：arXiv。Kalman noted estimation-control duality; learned policies have since reshaped control by mapping sensory evidence to acti（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P2",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
-    "model_applied": false,
     "model_reviewed_uncertain": true,
-    "model_suggested_category": "小脑与运动控制",
+    "model_review_attempts": 1,
+    "model_reviewed_at": "2026-12-18T07:16:11.214089+00:00",
+    "manual_review_required": false,
     "model_main_contribution": "PolicyKF学习控制卡尔曼滤波器策略",
     "model_contribution_conflict": "",
+    "model_applied": false,
     "model_classification_reason": "提出基于策略学习的卡尔曼滤波器控制新方法",
-    "model_reviewed_at": "2026-12-18T07:16:11.214089+00:00",
-    "model_previous_confidence": "待复核",
+    "model_suggested_category": "小脑与运动控制",
     "classification_history": [
       {
         "id": "5871f12b60ca722089",
@@ -6865,20 +7355,45 @@
     "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
     "rule_category": "小脑与运动控制",
     "rule_confidence": "high",
-    "category": "小脑与运动控制",
-    "classification_confidence": "高",
-    "classification_reason": "核心任务为运动、步态、控制或机器人操作",
-    "needs_review": false,
+    "category": "大脑与具身智能",
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "提出预测受限循环视觉记忆框架，用固定空间状态融合视觉特征并提供历史上下文",
+    "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
+      "大脑与具身智能",
       "小脑与运动控制"
     ],
     "industry_tags": [],
     "scope": "可迁移的机器人关键技术",
     "score": 61,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2611.00634v2 Announce Type: replace Abstract: A robot's next action can depend on recent motion or earlier visual evidence absent（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "大脑与具身智能",
+    "model_main_contribution": "预测受限循环视觉记忆框架",
+    "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
+    "model_classification_reason": "提出预测受限循环视觉记忆框架，用固定空间状态融合视觉特征并提供历史上下文",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "9512ad1b4fc914aac2",
+        "title": "PREM: Prediction-Regulated Recurrent Memory for Robot Manipulation",
+        "old_category": "小脑与运动控制",
+        "new_category": "大脑与具身智能",
+        "model_suggested_category": "大脑与具身智能",
+        "reason": "提出预测受限循环视觉记忆框架，用固定空间状态融合视觉特征并提供历史上下文",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "838f75f05785fc8679",
@@ -6926,9 +7441,9 @@
     "rule_category": "小脑与运动控制",
     "rule_confidence": "low",
     "category": "硬件与防爆",
-    "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "创新18度自由度六足步行机构及控制方法，实验验证其稳定性",
-    "needs_review": true,
+    "classification_confidence": "模型复核（待抽查）",
+    "classification_reason": "明确提出六足机器人结构设计与实验验证，满足硬件创新要求",
+    "needs_review": false,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
@@ -6942,14 +7457,14 @@
     "score": 71,
     "summary": "行业筛选：特种场景直接相关；方向：小脑与运动控制；关联：工业与能源巡检。来源期刊/会议：Journal of Industrial Automation and Electrical Engineering。Industrial maintenance and monitoring activities are frequently con（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "model_reviewed_uncertain": true,
-    "model_review_attempts": 1,
-    "model_reviewed_at": "2026-12-14T15:57:06.286339+00:00",
+    "model_reviewed_uncertain": false,
+    "model_review_attempts": 2,
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
     "manual_review_required": false,
-    "model_main_contribution": "18度自由度六足步行机构及逆向 kinematics 稳定多足协调控制",
+    "model_main_contribution": "18度自由度六足机器人结构设计及实验验证，提供稳定多腿运动控制",
     "model_contribution_conflict": "",
-    "model_applied": false,
-    "model_classification_reason": "创新18度自由度六足步行机构及控制方法，实验验证其稳定性",
+    "model_applied": true,
+    "model_classification_reason": "明确提出六足机器人结构设计与实验验证，满足硬件创新要求",
     "model_suggested_category": "硬件与防爆",
     "classification_history": [
       {
@@ -6962,8 +7477,21 @@
         "changed_at": "2026-12-14T15:57:06.286339+00:00",
         "needs_review": true,
         "status": "model_pending_review"
+      },
+      {
+        "id": "af46ae827399416dd9",
+        "title": "Design and development of a hexapod robot for maintenance and monitoring in industrial locations",
+        "old_category": "硬件与防爆",
+        "new_category": "硬件与防爆",
+        "model_suggested_category": "硬件与防爆",
+        "reason": "明确提出六足机器人结构设计与实验验证，满足硬件创新要求",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": false,
+        "status": "model_applied"
       }
-    ]
+    ],
+    "review_priority": "P3",
+    "model_previous_confidence": "模型建议（待复核）"
   },
   {
     "id": "f5ddc6e30d973cd224",
@@ -7010,14 +7538,13 @@
     "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
     "rule_category": "小脑与运动控制",
     "rule_confidence": "low",
-    "category": "硬件与防爆",
+    "category": "小脑与运动控制",
     "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "创新可折叠降落起落架机构及转子遮挡几何补偿方法，明确硬件创新",
+    "classification_reason": "创新折叠降落轮结构并给出推力预偿控制策略，实现空地耦合运动",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
-      "硬件与防爆",
       "小脑与运动控制"
     ],
     "industry_tags": [],
@@ -7025,17 +7552,17 @@
     "score": 64,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Actuators。A central challenge in aerial–terrestrial robotics remains integrating terrestrial locomotion, landing support, and r（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P0",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
+    "review_priority": "P3",
+    "model_review_attempts": 2,
+    "manual_review_required": true,
     "model_applied": false,
     "model_reviewed_uncertain": true,
-    "model_suggested_category": "硬件与防爆",
-    "model_main_contribution": "可折叠无桨式降落起落架机构与转子遮挡几何补偿机制",
+    "model_suggested_category": "小脑与运动控制",
+    "model_main_contribution": "折叠式无桨式降落轮机制及相应的推力预偿方法",
     "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
-    "model_classification_reason": "创新可折叠降落起落架机构及转子遮挡几何补偿方法，明确硬件创新",
-    "model_reviewed_at": "2026-12-14T15:57:06.286339+00:00",
-    "model_previous_confidence": "待复核",
+    "model_classification_reason": "创新折叠降落轮结构并给出推力预偿控制策略，实现空地耦合运动",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "模型建议（待复核）",
     "classification_history": [
       {
         "id": "c3a67bb137ca57e6dc",
@@ -7045,6 +7572,17 @@
         "model_suggested_category": "硬件与防爆",
         "reason": "创新可折叠降落起落架机构及转子遮挡几何补偿方法，明确硬件创新",
         "changed_at": "2026-12-14T15:57:06.286339+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      },
+      {
+        "id": "c3a67bb137ca57e6dc",
+        "title": "AMM: An Aerial–Terrestrial Morphing Mobile Robot with Foldable Landing Gear",
+        "old_category": "硬件与防爆",
+        "new_category": "小脑与运动控制",
+        "model_suggested_category": "小脑与运动控制",
+        "reason": "创新折叠降落轮结构并给出推力预偿控制策略，实现空地耦合运动",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
         "needs_review": true,
         "status": "model_pending_review"
       }
@@ -8175,9 +8713,9 @@
     "rule_category": "感知建图与导航",
     "rule_confidence": "high",
     "category": "特种应用与产品",
-    "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "集成物联网多传感器融合与灭火导航的完整机器人系统。",
-    "needs_review": true,
+    "classification_confidence": "模型复核（待抽查）",
+    "classification_reason": "提出集成分布式感知与决策融合的自主消防机器人系统",
+    "needs_review": false,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
@@ -8191,14 +8729,14 @@
     "score": 87,
     "summary": "行业筛选：特种场景直接相关；方向：感知建图与导航；关联：消防与应急救援。来源期刊/会议：International Journal of Online and Biomedical Engineering (iJOE)。Fire incidents in indoor environments require rapid detection（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "model_reviewed_uncertain": true,
-    "model_review_attempts": 1,
-    "model_reviewed_at": "2026-12-13T15:15:03.466665+00:00",
+    "model_reviewed_uncertain": false,
+    "model_review_attempts": 2,
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
     "manual_review_required": false,
-    "model_main_contribution": "物联网灭火机器人多传感器融合系统",
+    "model_main_contribution": "IoT-based autonomous firefighting robot with multi-sensor fusion",
     "model_contribution_conflict": "",
-    "model_applied": false,
-    "model_classification_reason": "集成物联网多传感器融合与灭火导航的完整机器人系统。",
+    "model_applied": true,
+    "model_classification_reason": "提出集成分布式感知与决策融合的自主消防机器人系统",
     "model_suggested_category": "特种应用与产品",
     "classification_history": [
       {
@@ -8211,9 +8749,21 @@
         "changed_at": "2026-12-13T15:15:03.466665+00:00",
         "needs_review": true,
         "status": "model_pending_review"
+      },
+      {
+        "id": "bac12751422bd477c9",
+        "title": "An IoT-Based Autonomous Firefighting Robot Using Multi-Sensor Fusion for Early Fire Detection",
+        "old_category": "特种应用与产品",
+        "new_category": "特种应用与产品",
+        "model_suggested_category": "特种应用与产品",
+        "reason": "提出集成分布式感知与决策融合的自主消防机器人系统",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": false,
+        "status": "model_applied"
       }
     ],
-    "review_priority": "P3"
+    "review_priority": "P3",
+    "model_previous_confidence": "模型建议（待复核）"
   },
   {
     "id": "897d176798582449b1",
@@ -9355,9 +9905,9 @@
     "rule_category": "感知建图与导航",
     "rule_confidence": "high",
     "category": "感知建图与导航",
-    "classification_confidence": "高",
-    "classification_reason": "主要任务是环境感知/地形估计而非 Agent 决策",
-    "needs_review": false,
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "以SLAM信息参与决策程度划分DRL+SLAM融合导航两类范式，核心输出为移动机器人导航方法综述与分析",
+    "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
@@ -9367,7 +9917,31 @@
     "scope": "可迁移的机器人关键技术",
     "score": 74,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Applied and Computational Engineering。To meet the need for coordinated localization, mapping, decision-making, and control when（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "感知建图与导航",
+    "model_main_contribution": "DRL与SLAM融合导航的两范式分类综述（模块分层融合与紧耦合融合）",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "以SLAM信息参与决策程度划分DRL+SLAM融合导航两类范式，核心输出为移动机器人导航方法综述与分析",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "efed22708974ba41b8",
+        "title": "A Review of Deep Reinforcement Learning and SLAM Fusion for Mobile Robot Navigation",
+        "old_category": "感知建图与导航",
+        "new_category": "感知建图与导航",
+        "model_suggested_category": "感知建图与导航",
+        "reason": "以SLAM信息参与决策程度划分DRL+SLAM融合导航两类范式，核心输出为移动机器人导航方法综述与分析",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "a15d423ddb0c960e7a",
@@ -11767,7 +12341,7 @@
     "rule_confidence": "high",
     "category": "大脑与具身智能",
     "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "提出冻结具身模型度量状态读出头与动力学预测模块，构建跨本体状态接口",
+    "classification_reason": "提出从冻结具身模型读取度量状态的多本体操作接口",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -11781,16 +12355,16 @@
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2612.03290v1 Announce Type: new Abstract: Robot manipulation depends on metric state: object and end-effector positions and orien（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
     "review_priority": "P3",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
+    "model_review_attempts": 2,
+    "manual_review_required": true,
     "model_applied": false,
     "model_reviewed_uncertain": true,
     "model_suggested_category": "大脑与具身智能",
-    "model_main_contribution": "MetricBridge冻结模型度量状态读出接口",
+    "model_main_contribution": "MetricBridge: metric state readout from frozen embodied model for multi-embodiment manipulation",
     "model_contribution_conflict": "",
-    "model_classification_reason": "提出冻结具身模型度量状态读出头与动力学预测模块，构建跨本体状态接口",
-    "model_reviewed_at": "2026-12-13T15:15:03.466665+00:00",
-    "model_previous_confidence": "高",
+    "model_classification_reason": "提出从冻结具身模型读取度量状态的多本体操作接口",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "模型建议（待复核）",
     "classification_history": [
       {
         "id": "c966b90919c8ee669c",
@@ -11800,6 +12374,17 @@
         "model_suggested_category": "大脑与具身智能",
         "reason": "提出冻结具身模型度量状态读出头与动力学预测模块，构建跨本体状态接口",
         "changed_at": "2026-12-13T15:15:03.466665+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      },
+      {
+        "id": "c966b90919c8ee669c",
+        "title": "MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation",
+        "old_category": "大脑与具身智能",
+        "new_category": "大脑与具身智能",
+        "model_suggested_category": "大脑与具身智能",
+        "reason": "提出从冻结具身模型读取度量状态的多本体操作接口",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
         "needs_review": true,
         "status": "model_pending_review"
       }
@@ -11990,9 +12575,9 @@
     "rule_category": "小脑与运动控制",
     "rule_confidence": "high",
     "category": "小脑与运动控制",
-    "classification_confidence": "高",
-    "classification_reason": "题名显示机器人控制或策略学习研究",
-    "needs_review": false,
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "提出基于强化学习的机器人使用智能体，直接从指令和观测生成末端执行器控制指令",
+    "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
@@ -12002,7 +12587,31 @@
     "scope": "可迁移的机器人关键技术",
     "score": 61,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2612.02557v1 Announce Type: new Abstract: We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B varian（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "小脑与运动控制",
+    "model_main_contribution": "基于强化学习的机器人使用智能体Neso及Neso-RL，直接从指令与观测生成末端执行器指令",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "提出基于强化学习的机器人使用智能体，直接从指令和观测生成末端执行器控制指令",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "77728b103c5f9bc3cc",
+        "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+        "old_category": "小脑与运动控制",
+        "new_category": "小脑与运动控制",
+        "model_suggested_category": "小脑与运动控制",
+        "reason": "提出基于强化学习的机器人使用智能体，直接从指令和观测生成末端执行器控制指令",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "6b7eb9242d4e5a0c04",
@@ -13041,38 +13650,6 @@
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
   },
   {
-    "id": "15297a008855c953bb",
-    "title": "ArcKnight01/NMPC-WBC-legged-controller",
-    "url": "https://github.com/ArcKnight01/NMPC-WBC-legged-controller",
-    "source": "GitHub",
-    "type": "代码仓库更新",
-    "description": "NMPC Whole-Body Controller ROS2 Project for the Unitree Go2 robot, for the EECE5550 Mobile Robotics course final project at Northeastern University. Created by Aidan Carrier, Andrew Schwebel, and Matt Geisel",
-    "published": "2026-12-02T18:21:09Z",
-    "first_seen": "2026-12-02T22:42:40.668350+00:00",
-    "stars": 0,
-    "license": true,
-    "repo_id": 1452975673,
-    "relevance_status": "可迁移的机器人关键技术",
-    "rule_contribution_type": "undetermined",
-    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
-    "rule_category": "小脑与运动控制",
-    "rule_confidence": "high",
-    "category": "小脑与运动控制",
-    "classification_confidence": "高",
-    "classification_reason": "题名显示机器人控制或策略学习研究",
-    "needs_review": false,
-    "crosscheck_conflicts": [],
-    "crosscheck_pending": false,
-    "tags": [
-      "小脑与运动控制"
-    ],
-    "industry_tags": [],
-    "scope": "可迁移的机器人关键技术",
-    "score": 62,
-    "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。NMPC Whole-Body Controller ROS2 Project for the Unitree Go2 robot, for the EECE5550 Mobile Robotics course final project at Northeaster（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
-  },
-  {
     "id": "6c1baad48a68ad7135",
     "title": "Anchorless Robot SLAM with UWB Radar: Per-Reflection AoA and Metric Loop Closure",
     "url": "https://arxiv.org/abs/2612.01307",
@@ -13117,7 +13694,7 @@
     "rule_confidence": "high",
     "category": "小脑与运动控制",
     "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "分析低成本四足机器人指令到足端的执行延迟与观测误差。",
+    "classification_reason": "分析低成本四足机器人执行器延迟与估计误差对运动影响",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -13130,16 +13707,16 @@
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2612.01882v1 Announce Type: new Abstract: Moving a simulation-trained quadruped policy onto a low-cost robot exposes timing and e（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
     "review_priority": "P3",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
+    "model_review_attempts": 2,
+    "manual_review_required": true,
     "model_applied": false,
     "model_reviewed_uncertain": true,
     "model_suggested_category": "小脑与运动控制",
-    "model_main_contribution": "低成本伺服四足执行器延迟与估计误差诊断",
-    "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
-    "model_classification_reason": "分析低成本四足机器人指令到足端的执行延迟与观测误差。",
-    "model_reviewed_at": "2026-12-13T15:15:03.466665+00:00",
-    "model_previous_confidence": "高",
+    "model_main_contribution": "Diagnosis and characterization of actuator latency and estimation mismatch in low-cost quadruped locomotion",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "分析低成本四足机器人执行器延迟与估计误差对运动影响",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "模型建议（待复核）",
     "classification_history": [
       {
         "id": "1a9af9ee932d6fd81f",
@@ -13149,6 +13726,17 @@
         "model_suggested_category": "小脑与运动控制",
         "reason": "分析低成本四足机器人指令到足端的执行延迟与观测误差。",
         "changed_at": "2026-12-13T15:15:03.466665+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      },
+      {
+        "id": "1a9af9ee932d6fd81f",
+        "title": "Diagnosing and Characterizing Actuator Latency and Estimation Mismatch in Low-Cost Servo-Actuated Quadruped Locomotion",
+        "old_category": "小脑与运动控制",
+        "new_category": "小脑与运动控制",
+        "model_suggested_category": "小脑与运动控制",
+        "reason": "分析低成本四足机器人执行器延迟与估计误差对运动影响",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
         "needs_review": true,
         "status": "model_pending_review"
       }
@@ -14691,8 +15279,8 @@
     "rule_category": "基础软件与系统",
     "rule_confidence": "high",
     "category": "基础软件与系统",
-    "classification_confidence": "高",
-    "classification_reason": "主要成果是数据集、仿真工具或基准，而非高层决策系统",
+    "classification_confidence": "模型复核（待抽查）",
+    "classification_reason": "主要贡献是发布EMG-机器人操作数据集及分析方法，属于可复用数据集交付物。",
     "needs_review": false,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -14703,7 +15291,31 @@
     "scope": "可迁移的机器人关键技术",
     "score": 62,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：基础软件与系统；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2611.39508v1 Announce Type: new Abstract: Vision-language-action (VLA) policies learn from robot observations and demonstrated ac（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": true,
+    "model_reviewed_uncertain": false,
+    "model_suggested_category": "基础软件与系统",
+    "model_main_contribution": "Robo-EMG数据集及EMG-动作依赖分析方法",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "主要贡献是发布EMG-机器人操作数据集及分析方法，属于可复用数据集交付物。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "487cbcbb19839b7868",
+        "title": "Robo-EMG: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies",
+        "old_category": "基础软件与系统",
+        "new_category": "基础软件与系统",
+        "model_suggested_category": "基础软件与系统",
+        "reason": "主要贡献是发布EMG-机器人操作数据集及分析方法，属于可复用数据集交付物。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": false,
+        "status": "model_applied"
+      }
+    ]
   },
   {
     "id": "93a13175fde31a0f0f",
@@ -14720,9 +15332,9 @@
     "rule_category": "感知建图与导航",
     "rule_confidence": "high",
     "category": "感知建图与导航",
-    "classification_confidence": "高",
-    "classification_reason": "核心任务为环境感知、定位、建图或导航",
-    "needs_review": false,
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "提出基于速度障碍理论的侧向互惠避碰策略，通过随机侧向位移解决多机器人死锁问题",
+    "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
@@ -14732,7 +15344,31 @@
     "scope": "可迁移的机器人关键技术",
     "score": 62,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2611.39744v1 Announce Type: new Abstract: Safe and efficient obstacle avoidance in multi-robot navigation is a challenging proble（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "感知建图与导航",
+    "model_main_contribution": "基于速度障碍理论的侧向互惠避碰策略（LRCA），通过随机侧向位移实现多机器人无死锁避障",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "提出基于速度障碍理论的侧向互惠避碰策略，通过随机侧向位移解决多机器人死锁问题",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "93a13175fde31a0f0f",
+        "title": "Lateral Reciprocal Collision Avoidance: A Probabilistic Social-Norm-Inspired Strategy for Deadlock-Free Multi-Robot Navigation",
+        "old_category": "感知建图与导航",
+        "new_category": "感知建图与导航",
+        "model_suggested_category": "感知建图与导航",
+        "reason": "提出基于速度障碍理论的侧向互惠避碰策略，通过随机侧向位移解决多机器人死锁问题",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "c3498fa183da287865",
@@ -15069,7 +15705,7 @@
     "rule_confidence": "high",
     "category": "硬件与防爆",
     "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "论文主要交付ZER0机器人平台的设计分析实现，包括混合车身和离心吸力系统",
+    "classification_reason": "提出低成本模块化混合车身和离心吸力系统的设计实现",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -15083,13 +15719,13 @@
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：IAES International Journal of Robotics and Automation (IJRA)。This paper presents the comprehensive design, analysis, and implem（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
     "model_reviewed_uncertain": true,
-    "model_review_attempts": 1,
-    "model_reviewed_at": "2026-12-14T15:57:06.286339+00:00",
-    "manual_review_required": false,
-    "model_main_contribution": "ZER0模块化机器人平台与离心吸力系统设计实现",
+    "model_review_attempts": 2,
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "manual_review_required": true,
+    "model_main_contribution": "低成本模块化混合车身和离心吸力系统设计实现",
     "model_contribution_conflict": "研究贡献冲突：环境感知、定位或空间导航任务；任务证据更支持感知建图与导航",
     "model_applied": false,
-    "model_classification_reason": "论文主要交付ZER0机器人平台的设计分析实现，包括混合车身和离心吸力系统",
+    "model_classification_reason": "提出低成本模块化混合车身和离心吸力系统的设计实现",
     "model_suggested_category": "硬件与防爆",
     "classification_history": [
       {
@@ -15102,8 +15738,21 @@
         "changed_at": "2026-12-14T15:57:06.286339+00:00",
         "needs_review": true,
         "status": "model_pending_review"
+      },
+      {
+        "id": "527b2f9c7e36be9e22",
+        "title": "Design, analysis, and implementation of ZER0: A low-cost, modular autonomous mobile robot vacuum cleaner using additive manufacturing and SLAM",
+        "old_category": "硬件与防爆",
+        "new_category": "硬件与防爆",
+        "model_suggested_category": "硬件与防爆",
+        "reason": "提出低成本模块化混合车身和离心吸力系统的设计实现",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
       }
-    ]
+    ],
+    "review_priority": "P3",
+    "model_previous_confidence": "模型建议（待复核）"
   },
   {
     "id": "79b6cca0c765fe80c5",
@@ -16799,9 +17448,9 @@
     "rule_category": "小脑与运动控制",
     "rule_confidence": "high",
     "category": "小脑与运动控制",
-    "classification_confidence": "高",
-    "classification_reason": "核心任务为运动、步态、控制或机器人操作",
-    "needs_review": false,
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "TGI世界模型仅学习机器人对预生成地形的响应，减少仿真查询训练腿式运动策略，核心为运动控制学习",
+    "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
@@ -16811,7 +17460,31 @@
     "scope": "可迁移的机器人关键技术",
     "score": 74,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：arXiv。Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calcu（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "小脑与运动控制",
+    "model_main_contribution": "Terrain-Grounded Imagination地形接地想象世界模型训练感知腿式运动策略的模型基RL方法",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "TGI世界模型仅学习机器人对预生成地形的响应，减少仿真查询训练腿式运动策略，核心为运动控制学习",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "29cbb3542bc5406577",
+        "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
+        "old_category": "小脑与运动控制",
+        "new_category": "小脑与运动控制",
+        "model_suggested_category": "小脑与运动控制",
+        "reason": "TGI世界模型仅学习机器人对预生成地形的响应，减少仿真查询训练腿式运动策略，核心为运动控制学习",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "9b2d9216de6d59885b",
@@ -19710,7 +20383,7 @@
     "rule_confidence": "low",
     "category": "小脑与运动控制",
     "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "提出冲击感知QP约束，限制冲动关节力矩并集成全身控制，属低层力矩控制。",
+    "classification_reason": "提出影响感知约束以限制冲击关节扭矩以保护驱动器",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -19723,13 +20396,13 @@
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：HAL。Impulsive force tasks, such as hammering a nail, pose a risk of hardware damage to humanoid robots with irreversible joint （仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
     "model_reviewed_uncertain": true,
-    "model_review_attempts": 1,
-    "model_reviewed_at": "2026-12-14T15:57:06.286339+00:00",
-    "manual_review_required": false,
-    "model_main_contribution": "冲击感知QP整体控制约束与冲动关节力矩限制",
+    "model_review_attempts": 2,
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "manual_review_required": true,
+    "model_main_contribution": "影响感知的QP约束用于限制冲击关节扭矩",
     "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
     "model_applied": false,
-    "model_classification_reason": "提出冲击感知QP约束，限制冲动关节力矩并集成全身控制，属低层力矩控制。",
+    "model_classification_reason": "提出影响感知约束以限制冲击关节扭矩以保护驱动器",
     "model_suggested_category": "小脑与运动控制",
     "classification_history": [
       {
@@ -19742,8 +20415,21 @@
         "changed_at": "2026-12-14T15:57:06.286339+00:00",
         "needs_review": true,
         "status": "model_pending_review"
+      },
+      {
+        "id": "394a9b771d803c7216",
+        "title": "Impact-Aware QP Constraint for Hardware Protection in Humanoid Robot Impulsive Force Tasks",
+        "old_category": "小脑与运动控制",
+        "new_category": "小脑与运动控制",
+        "model_suggested_category": "小脑与运动控制",
+        "reason": "提出影响感知约束以限制冲击关节扭矩以保护驱动器",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
       }
-    ]
+    ],
+    "review_priority": "P3",
+    "model_previous_confidence": "模型建议（待复核）"
   },
   {
     "id": "bbc7450f048a9c2e5f",
@@ -20356,9 +21042,9 @@
     "rule_category": "小脑与运动控制",
     "rule_confidence": "high",
     "category": "大脑与具身智能",
-    "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "面向VLM的工具调用多轮强化学习框架提升操作成功率",
-    "needs_review": true,
+    "classification_confidence": "模型复核（待抽查）",
+    "classification_reason": "提出代理强化学习框架及工具调用的分层记忆机制",
+    "needs_review": false,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
@@ -20370,17 +21056,17 @@
     "score": 64,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2611.32016v1 Announce Type: new Abstract: Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots th（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P4",
-    "model_review_attempts": 1,
+    "review_priority": "P3",
+    "model_review_attempts": 2,
     "manual_review_required": false,
-    "model_applied": false,
-    "model_reviewed_uncertain": true,
+    "model_applied": true,
+    "model_reviewed_uncertain": false,
     "model_suggested_category": "大脑与具身智能",
-    "model_main_contribution": "RoboHarness-RL: agentic RL framework for VLM-based robot manipulation with tool use",
+    "model_main_contribution": "代理强化学习框架及工具调用的分层记忆机制",
     "model_contribution_conflict": "",
-    "model_classification_reason": "面向VLM的工具调用多轮强化学习框架提升操作成功率",
-    "model_reviewed_at": "2026-12-14T15:57:06.286339+00:00",
-    "model_previous_confidence": "高",
+    "model_classification_reason": "提出代理强化学习框架及工具调用的分层记忆机制",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "模型建议（待复核）",
     "classification_history": [
       {
         "id": "86e49494e8c5250a48",
@@ -20392,6 +21078,17 @@
         "changed_at": "2026-12-14T15:57:06.286339+00:00",
         "needs_review": true,
         "status": "model_pending_review"
+      },
+      {
+        "id": "86e49494e8c5250a48",
+        "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+        "old_category": "大脑与具身智能",
+        "new_category": "大脑与具身智能",
+        "model_suggested_category": "大脑与具身智能",
+        "reason": "提出代理强化学习框架及工具调用的分层记忆机制",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": false,
+        "status": "model_applied"
       }
     ]
   },
@@ -20651,20 +21348,45 @@
     "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
     "rule_category": "小脑与运动控制",
     "rule_confidence": "high",
-    "category": "小脑与运动控制",
-    "classification_confidence": "高",
-    "classification_reason": "核心任务为运动、步态、控制或机器人操作",
-    "needs_review": false,
+    "category": "大脑与具身智能",
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "提出VLA模型记忆引导的上下文学习框架，含视觉动作因果编码器与意图预测检索机制",
+    "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
+      "大脑与具身智能",
       "小脑与运动控制"
     ],
     "industry_tags": [],
     "scope": "可迁移的机器人关键技术",
     "score": 62,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2611.32564v1 Announce Type: new Abstract: In-context learning (ICL) offers robots a way to acquire new skills from a single demon（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "大脑与具身智能",
+    "model_main_contribution": "VLA模型记忆引导上下文学习框架MXI-MemICL，含视觉动作因果编码器与意图预测检索机制",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "提出VLA模型记忆引导的上下文学习框架，含视觉动作因果编码器与意图预测检索机制",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "1a2dff3f2b76d573fe",
+        "title": "MXI-MemICL: Towards In-Context Robot Manipulation through Self-Retrieved Interaction Memory",
+        "old_category": "小脑与运动控制",
+        "new_category": "大脑与具身智能",
+        "model_suggested_category": "大脑与具身智能",
+        "reason": "提出VLA模型记忆引导的上下文学习框架，含视觉动作因果编码器与意图预测检索机制",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "42ac797b5f945eefb0",
@@ -21236,20 +21958,45 @@
     "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
     "rule_category": "感知建图与导航",
     "rule_confidence": "high",
-    "category": "感知建图与导航",
-    "classification_confidence": "高",
-    "classification_reason": "核心任务为环境感知、定位、建图或导航",
-    "needs_review": false,
+    "category": "大脑与具身智能",
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "规范卡框架用于社交机器人导航语言指令显式引导社会行为",
+    "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
+      "大脑与具身智能",
       "感知建图与导航"
     ],
     "industry_tags": [],
     "scope": "可迁移的机器人关键技术",
     "score": 61,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Frontiers in Robotics and AI。Recently, the social robotics community established a set of principles for social robot navigatio（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "大脑与具身智能",
+    "model_main_contribution": "a framework based on normative cards for prosocial robot navigation using language instructions and foundation models to explicitly guide social behavior as a constitution for lang",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "规范卡框架用于社交机器人导航语言指令显式引导社会行为",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "8c6397f58d81866976",
+        "title": "The prosocial robot navigation charter: a framework based on normative cards",
+        "old_category": "感知建图与导航",
+        "new_category": "大脑与具身智能",
+        "model_suggested_category": "大脑与具身智能",
+        "reason": "规范卡框架用于社交机器人导航语言指令显式引导社会行为",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "f39a67c5c56c158b6c",
@@ -26056,7 +26803,7 @@
     "rule_confidence": "high",
     "category": "小脑与运动控制",
     "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "提出惯性反馈RL策略，实现四足操纵器高精度末效器轨迹跟踪，属小脑与运动控制。",
+    "classification_reason": "该工作提出强化学习框架及端效应器惯性反馈，用于末端轨迹跟踪控制。",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -26068,17 +26815,17 @@
     "score": 64,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2611.22695v1 Announce Type: new Abstract: Accurate end-effector trajectory tracking on quadruped manipulators is challenging beca（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P4",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
+    "review_priority": "P3",
+    "model_review_attempts": 2,
+    "manual_review_required": true,
     "model_applied": false,
     "model_reviewed_uncertain": true,
     "model_suggested_category": "小脑与运动控制",
-    "model_main_contribution": "惯性反馈RL策略实现高精度末效器轨迹跟踪",
-    "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
-    "model_classification_reason": "提出惯性反馈RL策略，实现四足操纵器高精度末效器轨迹跟踪，属小脑与运动控制。",
-    "model_reviewed_at": "2026-12-14T15:57:06.286339+00:00",
-    "model_previous_confidence": "高",
+    "model_main_contribution": "提出基于端效应器惯性反馈的强化学习框架，用于四足机器人的末端执行器轨迹跟踪",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "该工作提出强化学习框架及端效应器惯性反馈，用于末端轨迹跟踪控制。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "模型建议（待复核）",
     "classification_history": [
       {
         "id": "1c8d2c7f99e1bff7da",
@@ -26088,6 +26835,17 @@
         "model_suggested_category": "小脑与运动控制",
         "reason": "提出惯性反馈RL策略，实现四足操纵器高精度末效器轨迹跟踪，属小脑与运动控制。",
         "changed_at": "2026-12-14T15:57:06.286339+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      },
+      {
+        "id": "1c8d2c7f99e1bff7da",
+        "title": "Learning Accurate End-Effector Trajectory Tracking with Inertial Feedback for a Quadruped Manipulator",
+        "old_category": "小脑与运动控制",
+        "new_category": "小脑与运动控制",
+        "model_suggested_category": "小脑与运动控制",
+        "reason": "该工作提出强化学习框架及端效应器惯性反馈，用于末端轨迹跟踪控制。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
         "needs_review": true,
         "status": "model_pending_review"
       }
@@ -33425,8 +34183,8 @@
     "rule_category": "感知建图与导航",
     "rule_confidence": "high",
     "category": "感知建图与导航",
-    "classification_confidence": "高",
-    "classification_reason": "主要任务是环境感知/地形估计而非 Agent 决策",
+    "classification_confidence": "模型复核（待抽查）",
+    "classification_reason": "创新多层SLAM算法，实现跨楼层子图分割与楼梯电梯IMU跟踪",
     "needs_review": false,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -33438,7 +34196,30 @@
     "score": 63,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。Hi all, We have released StrataSLAM, an open-source multi-floor 3D SLAM for ROS 2 from the Intelligent Robotics Lab (Universidad Rey Ju（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P4"
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": true,
+    "model_reviewed_uncertain": false,
+    "model_suggested_category": "感知建图与导航",
+    "model_main_contribution": "开源多层3D SLAM系统，实现跨楼层子图分割与楼梯电梯检测",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "创新多层SLAM算法，实现跨楼层子图分割与楼梯电梯IMU跟踪",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "995053a4a6c58419db",
+        "title": "StrataSLAM: open-source multi-floor SLAM for ROS 2 (stairs, elevators, ramps, identical floors)",
+        "old_category": "感知建图与导航",
+        "new_category": "感知建图与导航",
+        "model_suggested_category": "感知建图与导航",
+        "reason": "创新多层SLAM算法，实现跨楼层子图分割与楼梯电梯IMU跟踪",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": false,
+        "status": "model_applied"
+      }
+    ]
   },
   {
     "id": "4b8b06e6da60d7ac57",
@@ -39962,9 +40743,9 @@
     "rule_category": "基础软件与系统",
     "rule_confidence": "high",
     "category": "基础软件与系统",
-    "classification_confidence": "高",
-    "classification_reason": "主要成果是数据集、仿真工具或基准，而非高层决策系统",
-    "needs_review": false,
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "主要交付物为大规模VTLA数据集与TacClaw手持采集接口，属可复用数据资源，非动作策略或控制方法",
+    "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
@@ -39975,7 +40756,30 @@
     "score": 61,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：基础软件与系统；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2610.20320v2 Announce Type: replace Abstract: Large-scale robot learning increasingly relies on diverse human demonstrations, yet（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P4"
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "基础软件与系统",
+    "model_main_contribution": "TacClaw-Infinity大规模视觉-触觉-语言-动作数据集及TacClaw触觉手持采集接口",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "主要交付物为大规模VTLA数据集与TacClaw手持采集接口，属可复用数据资源，非动作策略或控制方法",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "8f00ff5a9d8dcdee9f",
+        "title": "TacClaw-Infinity: A Large-Scale Vision-Tactile-Language-Action Dataset for Dexterous Manipulation",
+        "old_category": "基础软件与系统",
+        "new_category": "基础软件与系统",
+        "model_suggested_category": "基础软件与系统",
+        "reason": "主要交付物为大规模VTLA数据集与TacClaw手持采集接口，属可复用数据资源，非动作策略或控制方法",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "7ec48f71b0bf6dc06d",
@@ -44875,13 +45679,14 @@
     "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
     "rule_category": "小脑与运动控制",
     "rule_confidence": "high",
-    "category": "小脑与运动控制",
-    "classification_confidence": "高",
-    "classification_reason": "题名显示机器人控制或策略学习研究",
-    "needs_review": false,
+    "category": "基础软件与系统",
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "论文仅分析评估指标失配，未提供可复用基准工具",
+    "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
+      "基础软件与系统",
       "小脑与运动控制"
     ],
     "industry_tags": [],
@@ -44889,7 +45694,30 @@
     "score": 62,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2610.34839v1 Announce Type: new Abstract: Human behaviour models are increasingly used to provide simulated human interactions fo（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P4"
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "基础软件与系统",
+    "model_main_contribution": "人类行为模型在机器人RL训练中的客观失配分析与评估框架",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "论文仅分析评估指标失配，未提供可复用基准工具",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "e0c909b03cac4654e2",
+        "title": "Behavioural Quality Is Not Learning Utility: Objective Mismatch in Human Behaviour Models for Robot Learning",
+        "old_category": "小脑与运动控制",
+        "new_category": "基础软件与系统",
+        "model_suggested_category": "基础软件与系统",
+        "reason": "论文仅分析评估指标失配，未提供可复用基准工具",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "9e8ac97fd00f077dcf",
@@ -46225,7 +47053,7 @@
     "rule_confidence": "high",
     "category": "感知建图与导航",
     "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "在人形机器人上部署自研SLAM算法，处理LiDAR与IMU并输出位姿估计。",
+    "classification_reason": "提出自定义SLAM算法，在人形机器人上处理LiDAR+IMU并发布姿态估计。",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -46237,17 +47065,17 @@
     "score": 62,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。run own SLAM algorithm on an AgiBot X2 Ultra, consuming the robot's LiDAR + IMU and publishing pose estimates back into the slot the ve（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P4",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
+    "review_priority": "P3",
+    "model_review_attempts": 2,
+    "manual_review_required": true,
     "model_applied": false,
     "model_reviewed_uncertain": true,
     "model_suggested_category": "感知建图与导航",
-    "model_main_contribution": "人形机器人自研SLAM算法及LiDAR-IMU位姿估计",
+    "model_main_contribution": "在AgiBot X2 Ultra上运行自定义SLAM算法，利用LiDAR+IMU并输出姿态估计",
     "model_contribution_conflict": "",
-    "model_classification_reason": "在人形机器人上部署自研SLAM算法，处理LiDAR与IMU并输出位姿估计。",
-    "model_reviewed_at": "2026-12-14T15:57:06.286339+00:00",
-    "model_previous_confidence": "高",
+    "model_classification_reason": "提出自定义SLAM算法，在人形机器人上处理LiDAR+IMU并发布姿态估计。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "模型建议（待复核）",
     "classification_history": [
       {
         "id": "4e6510aaeb28c6bc11",
@@ -46257,6 +47085,17 @@
         "model_suggested_category": "感知建图与导航",
         "reason": "在人形机器人上部署自研SLAM算法，处理LiDAR与IMU并输出位姿估计。",
         "changed_at": "2026-12-14T15:57:06.286339+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      },
+      {
+        "id": "4e6510aaeb28c6bc11",
+        "title": "FaseehFramework/custom-slam-on-a-humanoid-robot",
+        "old_category": "感知建图与导航",
+        "new_category": "感知建图与导航",
+        "model_suggested_category": "感知建图与导航",
+        "reason": "提出自定义SLAM算法，在人形机器人上处理LiDAR+IMU并发布姿态估计。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
         "needs_review": true,
         "status": "model_pending_review"
       }
@@ -49690,8 +50529,8 @@
     "rule_category": "小脑与运动控制",
     "rule_confidence": "high",
     "category": "小脑与运动控制",
-    "classification_confidence": "高",
-    "classification_reason": "题名显示机器人控制或策略学习研究",
+    "classification_confidence": "模型复核（待抽查）",
+    "classification_reason": "提出SAFTER安全RL算法，融合策略学习与安全过滤，属运动控制。",
     "needs_review": false,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -49703,7 +50542,30 @@
     "score": 61,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：arXiv (Cornell University)。Learning safe policies that generalize to unseen environments is difficult under bounded actuation, （仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P4"
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": true,
+    "model_reviewed_uncertain": false,
+    "model_suggested_category": "小脑与运动控制",
+    "model_main_contribution": "SAFTER安全感知RL训练算法",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "提出SAFTER安全RL算法，融合策略学习与安全过滤，属运动控制。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "673eec27c359a9436c",
+        "title": "SAFTER: Safety-Aware Filtering Through Explicit Recoverability for Robust Reinforcement Learning under Distribution Shift",
+        "old_category": "小脑与运动控制",
+        "new_category": "小脑与运动控制",
+        "model_suggested_category": "小脑与运动控制",
+        "reason": "提出SAFTER安全RL算法，融合策略学习与安全过滤，属运动控制。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": false,
+        "status": "model_applied"
+      }
+    ]
   },
   {
     "id": "75fa8c658a86886ccf",
@@ -62158,8 +63020,9 @@
     "description": "Video-based policy learning is particularly promising, as it illustrates target behaviors without requiring action annotations or embodiment-matched demonstrations. A central challenge is deciding what information should be transferred from the video to the robot. Existing approaches commonly convert visual observations into scalar similarity or value signals, or ask foundation models to directly generate reward code. These approaches can make the temporal structure of a task difficult to inspect, ground, and reuse. We present Video2STL, a framework that converts observation-only videos into parametric Signal Temporal Logic (STL) specifications and uses the resulting formal representation for robot learning. A vision-language model extracts an embodiment-independent semantic event trace and constructs a bank of symbolic temporal specifications. The model determines the task structure, wh",
     "published": "2026-09-29T13:10:14Z",
     "first_seen": "2026-10-12T09:34:01.410849+00:00",
-    "category": "小脑与运动控制",
+    "category": "大脑与具身智能",
     "tags": [
+      "大脑与具身智能",
       "小脑与运动控制"
     ],
     "industry_tags": [],
@@ -62167,9 +63030,9 @@
     "score": 63,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。Video-based policy learning is particularly promising, as it illustrates target behaviors without requiring action annotations or embod（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "classification_confidence": "高",
-    "classification_reason": "题名显示机器人控制或策略学习研究",
-    "needs_review": false,
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "将观察视频转换为参数化信号时逻辑规范视觉语言模型提取语义事件痕迹构建符号时序规范库用机器人学习",
+    "needs_review": true,
     "relevance_status": "可迁移的机器人关键技术",
     "rule_category": "小脑与运动控制",
     "rule_confidence": "high",
@@ -62177,7 +63040,30 @@
     "crosscheck_pending": false,
     "review_priority": "P4",
     "rule_contribution_type": "undetermined",
-    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据"
+    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "大脑与具身智能",
+    "model_main_contribution": "a framework converting observation-only videos into parametric Signal Temporal Logic (STL) specifications using a vision-language model, extracting embodiment-independent semantic ",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "将观察视频转换为参数化信号时逻辑规范视觉语言模型提取语义事件痕迹构建符号时序规范库用机器人学习",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "7b6209edbf985db476",
+        "title": "Video2STL: Grounding VLM-Generated Temporal Specifications for Robot Learning",
+        "old_category": "小脑与运动控制",
+        "new_category": "大脑与具身智能",
+        "model_suggested_category": "大脑与具身智能",
+        "reason": "将观察视频转换为参数化信号时逻辑规范视觉语言模型提取语义事件痕迹构建符号时序规范库用机器人学习",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "f73782ee28df1748f5",
@@ -65590,9 +66476,9 @@
     "rule_category": "硬件与防爆",
     "rule_confidence": "high",
     "category": "硬件与防爆",
-    "classification_confidence": "高",
-    "classification_reason": "论文核心为机械结构、电机、执行器或防爆硬件的设计",
-    "needs_review": false,
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "提出基于肯普链的轮腿变形机构，保证模式切换的精确线性运动稳定性",
+    "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
@@ -65602,7 +66488,31 @@
     "scope": "可迁移的机器人关键技术",
     "score": 72,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：硬件与防爆；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Jixie Chuandong。Objective To improve the adaptability of mobile robots under complex terrain conditions, a novel wheel-legged h（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "硬件与防爆",
+    "model_main_contribution": "基于肯普链机构的轮腿变形模块，实现轮腿模式切换的精确线性运动",
+    "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
+    "model_classification_reason": "提出基于肯普链的轮腿变形机构，保证模式切换的精确线性运动稳定性",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "f6901cdf84c0e70cd6",
+        "title": "Structural design and analysis of a new wheel-legged robot",
+        "old_category": "硬件与防爆",
+        "new_category": "硬件与防爆",
+        "model_suggested_category": "硬件与防爆",
+        "reason": "提出基于肯普链的轮腿变形机构，保证模式切换的精确线性运动稳定性",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "355dabe0361bad1453",
@@ -67384,9 +68294,9 @@
     "rule_category": "感知建图与导航",
     "rule_confidence": "high",
     "category": "感知建图与导航",
-    "classification_confidence": "高",
-    "classification_reason": "核心任务为环境感知、定位、建图或导航",
-    "needs_review": false,
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "提出基于光学雷达的实时场映射、智能路径规划与障碍规避系统",
+    "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
@@ -67396,7 +68306,31 @@
     "scope": "可迁移的机器人关键技术",
     "score": 66,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "感知建图与导航",
+    "model_main_contribution": "基于光学雷达的实时场映射系统",
+    "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
+    "model_classification_reason": "提出基于光学雷达的实时场映射、智能路径规划与障碍规避系统",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "5f3b4665eb9c985314",
+        "title": "Real-Time Mapping and Planning Intelligent Paths using Optical LiDAR and Quadruped Robot",
+        "old_category": "感知建图与导航",
+        "new_category": "感知建图与导航",
+        "model_suggested_category": "感知建图与导航",
+        "reason": "提出基于光学雷达的实时场映射、智能路径规划与障碍规避系统",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "d768c97420e593a2ce",
@@ -69297,14 +70231,13 @@
     "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
     "rule_category": "小脑与运动控制",
     "rule_confidence": "low",
-    "category": "硬件与防爆",
+    "category": "小脑与运动控制",
     "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "提出基于任务空间划分腿机构尺寸优化，建立五杆运动学与雅克比性能指标，属机构设计。",
+    "classification_reason": "该工作提出任务空间分块参数优化方法，涉及不同行程阶段的连杆机构优化。",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
-      "硬件与防爆",
       "小脑与运动控制"
     ],
     "industry_tags": [],
@@ -69312,17 +70245,17 @@
     "score": 64,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Fractal and Fractional。This study analyzed the spatial distribution characteristics of the foot-end trajectory of a robotic leg（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P0",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
+    "review_priority": "P3",
+    "model_review_attempts": 2,
+    "manual_review_required": true,
     "model_applied": false,
     "model_reviewed_uncertain": true,
-    "model_suggested_category": "硬件与防爆",
-    "model_main_contribution": "基于任务空间划分腿机构尺寸优化与雅克比性能评估",
+    "model_suggested_category": "小脑与运动控制",
+    "model_main_contribution": "提出基于任务空间分块的连杆机构参数优化方法，并建立分块运动学模型与奇异标准",
     "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
-    "model_classification_reason": "提出基于任务空间划分腿机构尺寸优化，建立五杆运动学与雅克比性能指标，属机构设计。",
-    "model_reviewed_at": "2026-12-14T15:57:06.286339+00:00",
-    "model_previous_confidence": "待复核",
+    "model_classification_reason": "该工作提出任务空间分块参数优化方法，涉及不同行程阶段的连杆机构优化。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "模型建议（待复核）",
     "classification_history": [
       {
         "id": "89ae92d00e1051e8e3",
@@ -69332,6 +70265,17 @@
         "model_suggested_category": "硬件与防爆",
         "reason": "提出基于任务空间划分腿机构尺寸优化，建立五杆运动学与雅克比性能指标，属机构设计。",
         "changed_at": "2026-12-14T15:57:06.286339+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      },
+      {
+        "id": "89ae92d00e1051e8e3",
+        "title": "Optimization and Experimental Evaluation of a Legged Robot Mechanism Based on Task Space Partitioning",
+        "old_category": "硬件与防爆",
+        "new_category": "小脑与运动控制",
+        "model_suggested_category": "小脑与运动控制",
+        "reason": "该工作提出任务空间分块参数优化方法，涉及不同行程阶段的连杆机构优化。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
         "needs_review": true,
         "status": "model_pending_review"
       }
@@ -69995,17 +70939,10 @@
     "score": 85,
     "summary": "行业筛选：特种场景直接相关；方向：感知建图与导航；关联：矿山与地下空间。来源期刊/会议：Mining。Autonomous navigation is a key requirement for underground mine automation, where the choice of a suitable global path p（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P4",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
     "model_applied": true,
-    "model_reviewed_uncertain": false,
     "model_suggested_category": "感知建图与导航",
-    "model_main_contribution": "评估Dijkstra、A*、RRT*、PSO四种全局路径规划算法",
-    "model_contribution_conflict": "",
     "model_classification_reason": "评估四种全局路径规划算法，在ROS矿山仿真环境中对比导航性能。",
     "model_reviewed_at": "2026-12-18T07:16:11.214089+00:00",
-    "model_previous_confidence": "高",
     "classification_history": [
       {
         "id": "03a276b64ec55d5169",
@@ -70018,7 +70955,11 @@
         "needs_review": false,
         "status": "model_applied"
       }
-    ]
+    ],
+    "model_previous_confidence": "高",
+    "model_review_attempts": 1,
+    "model_main_contribution": "评估Dijkstra、A*、RRT*、PSO四种全局路径规划算法",
+    "model_contribution_conflict": ""
   },
   {
     "id": "2f665b45408ffdd1db",
@@ -70934,6 +71875,36 @@
     ]
   },
   {
+    "id": "63adc8dcecdfe6fd37",
+    "title": "A study of constrained Bézier fitting curve with tangent continuity for quadruped walking robot gaits",
+    "url": "https://doi.org/10.12928/telkomnika.v24i3.27620",
+    "source": "OpenAlex",
+    "type": "论文（摘要）",
+    "description": "来源期刊/会议：TELKOMNIKA (Telecommunication Computing Electronics and Control)。Smooth and stable gait generation is critical for quadruped robots operating in unstructured environments. This paper introduces a constrained Bézier fitting framework. It enforces tangent continuity (𝐶1 continuity) at the gait cycle junction. This continuity addresses the tangential discontinuities that commonly arise in unconstrained Bézier trajectories. The method formulates foot-trajectory design as a constrained least-squares problem solved via Lagrange multipliers, enabling the control points to simultaneously satisfy interpolation targets and matched-tangent conditions. The resulting curves retain the geometric flexibility of classical Bézier parametrizations while producing well-behaved velocity profiles suitable for legged locomotion. These trajectories are integrated into an impedance-controlled leg model ",
+    "published": "2026-06-01",
+    "first_seen": "2026-12-19T06:08:57.705362+00:00",
+    "doi": "https://doi.org/10.12928/telkomnika.v24i3.27620",
+    "relevance_status": "可迁移的机器人关键技术",
+    "rule_contribution_type": "undetermined",
+    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
+    "rule_category": "小脑与运动控制",
+    "rule_confidence": "high",
+    "category": "小脑与运动控制",
+    "classification_confidence": "高",
+    "classification_reason": "核心任务为运动、步态、控制或机器人操作",
+    "needs_review": false,
+    "crosscheck_conflicts": [],
+    "crosscheck_pending": false,
+    "tags": [
+      "小脑与运动控制"
+    ],
+    "industry_tags": [],
+    "scope": "可迁移的机器人关键技术",
+    "score": 73,
+    "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：TELKOMNIKA (Telecommunication Computing Electronics and Control)。Smooth and stable gait generation is critical for quadruped ro（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+  },
+  {
     "id": "aa06bdbb8274e7ea24",
     "title": "A hierarchical optimization control method for whole-body control and arm manipulation of a single-arm wheel-legged robot",
     "url": "https://doi.org/10.1016/j.jer.2026.01.015",
@@ -71707,6 +72678,61 @@
     ]
   },
   {
+    "id": "ca9926c27eaf63f00d",
+    "title": "High-Load-Density Electro-Permanent Magnetic Foot with Controllable Adhesion for Quadruped Wall-Climbing Robots",
+    "url": "https://doi.org/10.48550/arxiv.2605.30849",
+    "source": "OpenAlex",
+    "type": "论文（摘要）",
+    "description": "来源期刊/会议：arXiv。To enable reliable climbing locomotion of quadruped robots on ferromagnetic surfaces, this paper presents a high-load-density electro-permanent magnetic foot with controllable adhesion, featuring force-feedback circular Halbach-net electro-permanent magnet (CHN-EPM) adhesion units and a magnetization control system. Due to its three-dimensional magnetic circuit structure and flux-concentration effect, the CHN-EPM enables a distributed parallel magnetic flux path with enhanced flux utilization, resulting in reduced sensitivity to air-gap variations and allowing effective adhesion to be maintained even under partial contact conditions. The proposed CHN-EPM generates a maximum adhesion force exceeding 1000 N with a load-to-weight ratio over 200:1. A magnetization driver and a two-stage pulse current control strategy are developed to regulate the excitation current amplitude an",
+    "published": "2026-05-29",
+    "first_seen": "2026-12-19T06:08:57.706131+00:00",
+    "doi": "https://doi.org/10.48550/arxiv.2605.30849",
+    "relevance_status": "可迁移的机器人关键技术",
+    "rule_contribution_type": "undetermined",
+    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
+    "rule_category": "小脑与运动控制",
+    "rule_confidence": "low",
+    "category": "硬件与防爆",
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "设计CHN-EPM电永磁吸附足硬件，优化磁路与驱动，负载比超200:1，属硬件机构创新。",
+    "needs_review": true,
+    "crosscheck_conflicts": [],
+    "crosscheck_pending": false,
+    "tags": [
+      "硬件与防爆",
+      "小脑与运动控制"
+    ],
+    "industry_tags": [],
+    "scope": "可迁移的机器人关键技术",
+    "score": 64,
+    "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：arXiv。To enable reliable climbing locomotion of quadruped robots on ferromagnetic surfaces, this paper presents a high-load-den（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P0",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "硬件与防爆",
+    "model_main_contribution": "高负载密度电永磁吸附足CHN-EPM硬件设计",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "设计CHN-EPM电永磁吸附足硬件，优化磁路与驱动，负载比超200:1，属硬件机构创新。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "待复核",
+    "classification_history": [
+      {
+        "id": "ca9926c27eaf63f00d",
+        "title": "High-Load-Density Electro-Permanent Magnetic Foot with Controllable Adhesion for Quadruped Wall-Climbing Robots",
+        "old_category": "小脑与运动控制",
+        "new_category": "硬件与防爆",
+        "model_suggested_category": "硬件与防爆",
+        "reason": "设计CHN-EPM电永磁吸附足硬件，优化磁路与驱动，负载比超200:1，属硬件机构创新。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
+  },
+  {
     "id": "bace45681c889ca141",
     "title": "Strengthening Multi-Robot Systems for Search and Rescue: Co-Designing Robotics and Communications Toward 6G",
     "url": "https://doi.org/10.1109/mcomstd.2026.3678471",
@@ -71855,17 +72881,15 @@
     "score": 61,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Applied and Computational Engineering。Piezoelectric-driven microrobots have become a frontier direction in micro-electromechani（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P3",
-    "model_review_attempts": 2,
-    "manual_review_required": true,
-    "model_applied": false,
     "model_reviewed_uncertain": true,
-    "model_suggested_category": "特种应用与产品",
+    "model_review_attempts": 2,
+    "model_reviewed_at": "2026-12-02T23:21:01.445856+00:00",
+    "manual_review_required": true,
     "model_main_contribution": "压电驱动微型机器人综述研究进展",
     "model_contribution_conflict": "",
+    "model_applied": false,
     "model_classification_reason": "系统综述压电驱动微型机器人研究现状与展望，未提出原创算法或数据集",
-    "model_reviewed_at": "2026-12-02T23:21:01.445856+00:00",
-    "model_previous_confidence": "模型建议（待复核）",
+    "model_suggested_category": "特种应用与产品",
     "classification_history": [
       {
         "id": "d961bc043c13c418ca",
@@ -72398,17 +73422,10 @@
     "score": 60,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：基础软件与系统；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：arXiv。Multimodal Large Language Models (MLLMs) have made substantial progress in egocentric video understanding, but their abil（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P2",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
     "model_applied": true,
-    "model_reviewed_uncertain": false,
     "model_suggested_category": "大脑与具身智能",
-    "model_main_contribution": "提出协同空间推理方法并构建CoopSR基准，具创新性",
-    "model_contribution_conflict": "",
     "model_classification_reason": "提出协同空间推理方法并构建CoopSR基准，具创新性",
     "model_reviewed_at": "2026-11-28T09:19:05.298060+00:00",
-    "model_previous_confidence": "待复核",
     "classification_history": [
       {
         "id": "ed1b05c42b7387536b",
@@ -72421,7 +73438,11 @@
         "needs_review": false,
         "status": "model_applied"
       }
-    ]
+    ],
+    "model_previous_confidence": "待复核",
+    "model_review_attempts": 1,
+    "model_main_contribution": "提出协同空间推理方法并构建CoopSR基准，具创新性",
+    "model_contribution_conflict": ""
   },
   {
     "id": "10c03d457ac251d249",
@@ -72768,17 +73789,10 @@
     "score": 64,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：arXiv。In this work, we address the problem of ensuring real-time safety in autonomous robot navigation, in spatially constraine（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P4",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
     "model_applied": true,
-    "model_reviewed_uncertain": false,
     "model_suggested_category": "感知建图与导航",
-    "model_main_contribution": "基于CBF的3D LIDAR感知实时导航安全滤波器",
-    "model_contribution_conflict": "",
     "model_classification_reason": "基于3D LIDAR的CBF实时动态碰撞避障安全滤波架构",
     "model_reviewed_at": "2026-12-07T10:25:45.845321+00:00",
-    "model_previous_confidence": "高",
     "classification_history": [
       {
         "id": "604d7291a27889303c",
@@ -72791,7 +73805,11 @@
         "needs_review": false,
         "status": "model_applied"
       }
-    ]
+    ],
+    "model_previous_confidence": "高",
+    "model_review_attempts": 1,
+    "model_main_contribution": "基于CBF的3D LIDAR感知实时导航安全滤波器",
+    "model_contribution_conflict": ""
   },
   {
     "id": "4d6c9835cd3548d151",
@@ -72822,17 +73840,15 @@
     "score": 63,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：arXiv。Recent years have witnessed significant progress in autonomous navigation using reinforcement learning. However, existing（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P3",
-    "model_review_attempts": 2,
-    "manual_review_required": true,
-    "model_applied": false,
     "model_reviewed_uncertain": true,
-    "model_suggested_category": "感知建图与导航",
+    "model_review_attempts": 2,
+    "model_reviewed_at": "2026-12-12T16:46:21.322737+00:00",
+    "manual_review_required": true,
     "model_main_contribution": "System-level framework for improving RL navigation sim-to-real transfer with perturbation-aware fine-tuning",
     "model_contribution_conflict": "",
+    "model_applied": false,
     "model_classification_reason": "系统性分析仿真实移关键因子并提出后训练微调方法，改进强化学习导航仿真实移性能",
-    "model_reviewed_at": "2026-12-12T16:46:21.322737+00:00",
-    "model_previous_confidence": "模型建议（待复核）",
+    "model_suggested_category": "感知建图与导航",
     "classification_history": [
       {
         "id": "4d6c9835cd3548d151",
@@ -74966,7 +75982,7 @@
     "rule_confidence": "low",
     "category": "硬件与防爆",
     "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "提出基于正多面体的点对称机器人结构，实现任意姿态下抓取与蹲伏，属机构硬件设计。",
+    "classification_reason": "核心是点对称多面体腿式机器人结构设计，跌倒后仍可操作，属机械结构设计。",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -74979,17 +75995,17 @@
     "score": 65,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：International Journal of Advanced Robotic Systems。This study presents a legged mobile robot based on a regular polyhedral struc（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P0",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
+    "review_priority": "P3",
+    "model_review_attempts": 2,
+    "manual_review_required": true,
     "model_applied": false,
     "model_reviewed_uncertain": true,
     "model_suggested_category": "硬件与防爆",
-    "model_main_contribution": "点对称模块化多足机器人正多面体结构与重力参考动态角色分配",
+    "model_main_contribution": "点对称模块化多面体腿式移动机器人结构设计（跌倒后多姿态抓取/蹲伏/ locomotion 能力）",
     "model_contribution_conflict": "",
-    "model_classification_reason": "提出基于正多面体的点对称机器人结构，实现任意姿态下抓取与蹲伏，属机构硬件设计。",
-    "model_reviewed_at": "2026-12-14T15:57:06.286339+00:00",
-    "model_previous_confidence": "待复核",
+    "model_classification_reason": "核心是点对称多面体腿式机器人结构设计，跌倒后仍可操作，属机械结构设计。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "模型建议（待复核）",
     "classification_history": [
       {
         "id": "4b70def5948fe49ab0",
@@ -74999,6 +76015,17 @@
         "model_suggested_category": "硬件与防爆",
         "reason": "提出基于正多面体的点对称机器人结构，实现任意姿态下抓取与蹲伏，属机构硬件设计。",
         "changed_at": "2026-12-14T15:57:06.286339+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      },
+      {
+        "id": "4b70def5948fe49ab0",
+        "title": "Development of point-symmetric modular legged mobile robot capable of operation after falling",
+        "old_category": "硬件与防爆",
+        "new_category": "硬件与防爆",
+        "model_suggested_category": "硬件与防爆",
+        "reason": "核心是点对称多面体腿式机器人结构设计，跌倒后仍可操作，属机械结构设计。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
         "needs_review": true,
         "status": "model_pending_review"
       }
@@ -76141,7 +77168,7 @@
     "rule_confidence": "high",
     "category": "小脑与运动控制",
     "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "提出变阻抗MPC中参数可行集与物理可行集的区分，并给单足跳跃推导解析阈值。",
+    "classification_reason": "指出变阻抗MPC刚度可行性错误，区分参数可行集与可实现集并给出闭式阈值，属运动控制。",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -76153,17 +77180,17 @@
     "score": 74,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：arXiv (Cornell University)。Variable impedance model predictive control (MPC) formulations often treat joint stiffness as an ins（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P4",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
+    "review_priority": "P3",
+    "model_review_attempts": 2,
+    "manual_review_required": true,
     "model_applied": false,
     "model_reviewed_uncertain": true,
     "model_suggested_category": "小脑与运动控制",
-    "model_main_contribution": "变阻抗MPC参数可行集与物理可行集区分及解析阈值",
-    "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
-    "model_classification_reason": "提出变阻抗MPC中参数可行集与物理可行集的区分，并给单足跳跃推导解析阈值。",
-    "model_reviewed_at": "2026-12-14T15:57:06.286339+00:00",
-    "model_previous_confidence": "高",
+    "model_main_contribution": "变阻抗MPC刚度可行性错误的形式化分析（参数可行集F_param与可实现集F_real区分及闭式阈值α_crit）",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "指出变阻抗MPC刚度可行性错误，区分参数可行集与可实现集并给出闭式阈值，属运动控制。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "模型建议（待复核）",
     "classification_history": [
       {
         "id": "25236fb4b04d89df4d",
@@ -76173,6 +77200,17 @@
         "model_suggested_category": "小脑与运动控制",
         "reason": "提出变阻抗MPC中参数可行集与物理可行集的区分，并给单足跳跃推导解析阈值。",
         "changed_at": "2026-12-14T15:57:06.286339+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      },
+      {
+        "id": "25236fb4b04d89df4d",
+        "title": "False Feasibility in Variable Impedance MPC for Legged Locomotion",
+        "old_category": "小脑与运动控制",
+        "new_category": "小脑与运动控制",
+        "model_suggested_category": "小脑与运动控制",
+        "reason": "指出变阻抗MPC刚度可行性错误，区分参数可行集与可实现集并给出闭式阈值，属运动控制。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
         "needs_review": true,
         "status": "model_pending_review"
       }
@@ -86037,9 +87075,7 @@
         "needs_review": true,
         "status": "model_pending_review"
       }
-    ],
-    "review_priority": "P3",
-    "model_previous_confidence": "模型建议（待复核）"
+    ]
   },
   {
     "id": "73906eee9cc6b672c4",
@@ -89642,20 +90678,43 @@
     "rule_category": "感知建图与导航",
     "rule_confidence": "high",
     "category": "感知建图与导航",
-    "classification_confidence": "高",
-    "classification_reason": "核心任务为环境感知、定位、建图或导航",
+    "classification_confidence": "模型复核（待抽查）",
+    "classification_reason": "提出空间增强循环记忆模块，实现长范围无地图导航的端到端规划",
     "needs_review": false,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
-      "感知建图与导航",
-      "小脑与运动控制"
+      "感知建图与导航"
     ],
     "industry_tags": [],
     "scope": "可迁移的机器人关键技术",
     "score": 63,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：The International Journal of Robotics Research。Recent advancements in robot navigation, particularly with end-to-end learning a（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": true,
+    "model_reviewed_uncertain": false,
+    "model_suggested_category": "感知建图与导航",
+    "model_main_contribution": "空间增强的循环记忆模块，用于长范围无地图导航的端到端规划",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "提出空间增强循环记忆模块，实现长范围无地图导航的端到端规划",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "cfac948f92c79a10fe",
+        "title": "Spatially-enhanced recurrent memory for long-range mapless navigation via end-to-end reinforcement learning",
+        "old_category": "感知建图与导航",
+        "new_category": "感知建图与导航",
+        "model_suggested_category": "感知建图与导航",
+        "reason": "提出空间增强循环记忆模块，实现长范围无地图导航的端到端规划",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": false,
+        "status": "model_applied"
+      }
+    ]
   },
   {
     "id": "182dc4927ffe98b511",
@@ -90258,6 +91317,61 @@
       }
     ],
     "model_previous_confidence": "待复核"
+  },
+  {
+    "id": "641658ad1e79bc3d80",
+    "title": "Teaching-Based Robotic Arm System with BiLSTM Pattern Recognition for Food Processing Automation",
+    "url": "https://doi.org/10.3390/app152412936",
+    "source": "OpenAlex",
+    "type": "论文（摘要）",
+    "description": "来源期刊/会议：Applied Sciences。Teaching-based robotic systems offer an accessible alternative to complex inverse kinematics programming for food processing automation. Traditional model-based approaches require precise system identification and analytical solutions that are challenging for custom-built robots with manufacturing tolerances and mechanical uncertainties. This study developed a custom six-degree-of-freedom robotic arm using modular brushless motors controlled via Controller Area Network communication and Robot Operating System 2, a teaching mode where users manually demonstrate trajectories that are recorded at 100 Hz. Forty-five demonstration trajectories were collected across three geometric patterns (rectangle, triangle, circle) and augmented to 270 samples. A bidirectional Long Short-Term Memory network with attention mechanism was trained to classify patterns, achieving 83.33",
+    "published": "2025-12-08",
+    "first_seen": "2026-12-19T06:08:56.131911+00:00",
+    "doi": "https://doi.org/10.3390/app152412936",
+    "relevance_status": "可迁移的机器人关键技术",
+    "rule_contribution_type": "undetermined",
+    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
+    "rule_category": "基础软件与系统",
+    "rule_confidence": "low",
+    "category": "小脑与运动控制",
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "基于双向长短期内存注意力机制的轨迹模式分类用于机械臂轨迹识别",
+    "needs_review": true,
+    "crosscheck_conflicts": [],
+    "crosscheck_pending": false,
+    "tags": [
+      "小脑与运动控制",
+      "基础软件与系统"
+    ],
+    "industry_tags": [],
+    "scope": "可迁移的机器人关键技术",
+    "score": 61,
+    "summary": "行业筛选：可迁移的机器人关键技术；方向：基础软件与系统；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Applied Sciences。Teaching-based robotic systems offer an accessible alternative to complex inverse kinematics programming for f（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P0",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "小脑与运动控制",
+    "model_main_contribution": "基于BiLSTM注意力机制的轨迹模式分类",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "基于双向长短期内存注意力机制的轨迹模式分类用于机械臂轨迹识别",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "待复核",
+    "classification_history": [
+      {
+        "id": "641658ad1e79bc3d80",
+        "title": "Teaching-Based Robotic Arm System with BiLSTM Pattern Recognition for Food Processing Automation",
+        "old_category": "基础软件与系统",
+        "new_category": "小脑与运动控制",
+        "model_suggested_category": "小脑与运动控制",
+        "reason": "基于双向长短期内存注意力机制的轨迹模式分类用于机械臂轨迹识别",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "da14ccf87b5fca79c5",
@@ -91844,7 +92958,7 @@
     "url": "https://doi.org/10.7753/ijcatr0512.1012",
     "source": "OpenAlex",
     "type": "论文（摘要）",
-    "description": "来源期刊/会议：International Journal of Computer Applications Technology and Research。Underground mining, tunneling, and subsurface inspection environments present uniquely demanding conditions for autonomous drone operations, where endurance, stability, and communication reliability are consistently challenged by confined geometries, GPS-denied spaces, dust-laden air, and electromagnetic interference.Enhancing drone performance in these environments requires a holistic optimization framework that addresses the three core constraints limiting operational duration: battery efficiency, communication robustness, and navigation autonomy.From a broad perspective, endurance is influenced by power consumption patterns shaped by propulsion load, sensor suite demands, and continuous obstacle-avoidance processing.Improved battery chemistry, intelligent power-distribution algorithms, and adaptive thrust m",
+    "description": "来源期刊/会议：International Journal of Computer Applications Technology and Research。Underground mining, tunneling, and subsurface inspection environments present uniquely demanding conditions for autonomous drone operations, where endurance, stability, and communication reliability are consistently challenged by confined geometries, GPS-denied spaces, dust-laden air, and electromagnetic interference. Enhancing drone performance in these environments requires a holistic optimization framework that addresses the three core constraints limiting operational duration: battery efficiency, communication robustness, and navigation autonomy. From a broad perspective, endurance is influenced by power consumption patterns shaped by propulsion load, sensor suite demands, and continuous obstacle-avoidance processing. Improved battery chemistry, intelligent power-distribution algorithms, and adaptive thrus",
     "published": "2025-11-25",
     "first_seen": "2026-11-05T07:53:29.610857+00:00",
     "doi": "https://doi.org/10.7753/ijcatr0512.1012",
@@ -92092,20 +93206,45 @@
     "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
     "rule_category": "小脑与运动控制",
     "rule_confidence": "high",
-    "category": "小脑与运动控制",
-    "classification_confidence": "高",
-    "classification_reason": "题名显示机器人控制或策略学习研究",
-    "needs_review": false,
+    "category": "感知建图与导航",
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "仅标题提及强化学习搜索，摘要为空，无法确定是导航策略还是运动控制，证据不足。",
+    "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
+      "感知建图与导航",
       "小脑与运动控制"
     ],
     "industry_tags": [],
     "scope": "可迁移的机器人关键技术",
     "score": 64,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：2025 7th International Conference on Electrical, Control and Instrumentation Engineering (ICECIE)。（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "感知建图与导航",
+    "model_main_contribution": "好奇心引导强化学习的多机器人协同搜索",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "仅标题提及强化学习搜索，摘要为空，无法确定是导航策略还是运动控制，证据不足。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "819f0841128a60f9bb",
+        "title": "Curiosity Guided Reinforcement Learning for Collaborative UAV and Quadruped Robot Search",
+        "old_category": "小脑与运动控制",
+        "new_category": "感知建图与导航",
+        "model_suggested_category": "感知建图与导航",
+        "reason": "仅标题提及强化学习搜索，摘要为空，无法确定是导航策略还是运动控制，证据不足。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "d61c148e1a936f6d15",
@@ -102688,7 +103827,8 @@
     "scope": "可迁移的机器人关键技术",
     "score": 64,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：2025 8th International Conference on Advanced Algorithms and Control Engineering (ICAACE)。（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4"
   },
   {
     "id": "4bd97e12603c4004e6",
@@ -108247,7 +109387,7 @@
     "rule_confidence": "high",
     "category": "小脑与运动控制",
     "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "提出样本高效无参考的多足步态RL控制方法，提升样本效率与鲁棒性",
+    "classification_reason": "RL训练多足 locomotion 策略，免参考直接输出足端位置与朝向，属运动控制。",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -108259,17 +109399,17 @@
     "score": 73,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Computers & Graphics。Locomotion is one of the fundamental skills that is challenging to simulate in a manner that generalizes a（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P4",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
+    "review_priority": "P3",
+    "model_review_attempts": 2,
+    "manual_review_required": true,
     "model_applied": false,
     "model_reviewed_uncertain": true,
     "model_suggested_category": "小脑与运动控制",
-    "model_main_contribution": "样本高效无参考步态控制策略",
-    "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
-    "model_classification_reason": "提出样本高效无参考的多足步态RL控制方法，提升样本效率与鲁棒性",
-    "model_reviewed_at": "2026-12-14T15:57:06.286339+00:00",
-    "model_previous_confidence": "高",
+    "model_main_contribution": "免参考样本的多足 locomotion 深度强化学习控制器（策略网络直接输出足端位置与朝向）",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "RL训练多足 locomotion 策略，免参考直接输出足端位置与朝向，属运动控制。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "模型建议（待复核）",
     "classification_history": [
       {
         "id": "3607108a77b7738ac4",
@@ -108279,6 +109419,17 @@
         "model_suggested_category": "小脑与运动控制",
         "reason": "提出样本高效无参考的多足步态RL控制方法，提升样本效率与鲁棒性",
         "changed_at": "2026-12-14T15:57:06.286339+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      },
+      {
+        "id": "3607108a77b7738ac4",
+        "title": "Sample-efficient reference-free control strategy for multi-legged locomotion",
+        "old_category": "小脑与运动控制",
+        "new_category": "小脑与运动控制",
+        "model_suggested_category": "小脑与运动控制",
+        "reason": "RL训练多足 locomotion 策略，免参考直接输出足端位置与朝向，属运动控制。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
         "needs_review": true,
         "status": "model_pending_review"
       }
@@ -109008,8 +110159,8 @@
     "first_seen": "2026-10-20T01:41:12.028908+00:00",
     "doi": "10.1109/icc64753.2024.10883743",
     "category": "小脑与运动控制",
-    "classification_confidence": "高",
-    "classification_reason": "核心任务为运动、步态、控制或机器人操作",
+    "classification_confidence": "模型复核（待抽查）",
+    "classification_reason": "标题明确提出扩散策略用于双足 locomotion，属动作策略学习",
     "needs_review": false,
     "tags": [
       "小脑与运动控制"
@@ -109026,7 +110177,30 @@
     "crosscheck_pending": false,
     "rule_contribution_type": "小脑与运动控制",
     "rule_contribution_evidence": "动作策略学习与运动执行",
-    "review_priority": "P4"
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": true,
+    "model_reviewed_uncertain": false,
+    "model_suggested_category": "小脑与运动控制",
+    "model_main_contribution": "BiRoDiff扩散策略实现双足机器人在未知地形上的 locomotion",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "标题明确提出扩散策略用于双足 locomotion，属动作策略学习",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "09e145316a5329639e",
+        "title": "BiRoDiff: Diffusion Policies for Bipedal Robot Locomotion on Unseen Terrains",
+        "old_category": "小脑与运动控制",
+        "new_category": "小脑与运动控制",
+        "model_suggested_category": "小脑与运动控制",
+        "reason": "标题明确提出扩散策略用于双足 locomotion，属动作策略学习",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": false,
+        "status": "model_applied"
+      }
+    ]
   },
   {
     "id": "b9e72e3a80948a9a31",
@@ -109259,9 +110433,9 @@
     "rule_category": "小脑与运动控制",
     "rule_confidence": "high",
     "category": "小脑与运动控制",
-    "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "利用野生动物视频训练分类器作为奖励学习四足步态",
-    "needs_review": true,
+    "classification_confidence": "模型复核（待抽查）",
+    "classification_reason": "提出RLWAV方法，用视频分类奖励训练四足运动策略",
+    "needs_review": false,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
@@ -109272,17 +110446,17 @@
     "score": 69,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：arXiv。We propose to learn legged robot locomotion skills by watching thousands of wild animal videos from the internet, such as（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P4",
-    "model_review_attempts": 1,
+    "review_priority": "P3",
+    "model_review_attempts": 2,
     "manual_review_required": false,
-    "model_applied": false,
-    "model_reviewed_uncertain": true,
+    "model_applied": true,
+    "model_reviewed_uncertain": false,
     "model_suggested_category": "小脑与运动控制",
-    "model_main_contribution": "RLWAV: reinforcement learning from wild animal videos for legged locomotion",
+    "model_main_contribution": "RLWAV：从野生动物视频学习多技能运动策略",
     "model_contribution_conflict": "",
-    "model_classification_reason": "利用野生动物视频训练分类器作为奖励学习四足步态",
-    "model_reviewed_at": "2026-12-14T15:57:06.286339+00:00",
-    "model_previous_confidence": "高",
+    "model_classification_reason": "提出RLWAV方法，用视频分类奖励训练四足运动策略",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "模型建议（待复核）",
     "classification_history": [
       {
         "id": "d50de1c1e4d79dbab0",
@@ -109294,6 +110468,17 @@
         "changed_at": "2026-12-14T15:57:06.286339+00:00",
         "needs_review": true,
         "status": "model_pending_review"
+      },
+      {
+        "id": "d50de1c1e4d79dbab0",
+        "title": "Reinforcement Learning from Wild Animal Videos",
+        "old_category": "小脑与运动控制",
+        "new_category": "小脑与运动控制",
+        "model_suggested_category": "小脑与运动控制",
+        "reason": "提出RLWAV方法，用视频分类奖励训练四足运动策略",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": false,
+        "status": "model_applied"
       }
     ]
   },
@@ -112982,17 +114167,10 @@
     "score": 64,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)。（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P4",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
     "model_applied": true,
-    "model_reviewed_uncertain": false,
     "model_suggested_category": "小脑与运动控制",
-    "model_main_contribution": "Real-time Perceptive Motion Control via Control Barrier Functions with Analytical Smoothing",
-    "model_contribution_conflict": "",
     "model_classification_reason": "基于控制屏障函数的实时感知运动控制方法为六轮伸缩腿机器人",
     "model_reviewed_at": "2026-12-08T12:40:38.254121+00:00",
-    "model_previous_confidence": "高",
     "classification_history": [
       {
         "id": "745447bb5eb1830b79",
@@ -113005,7 +114183,11 @@
         "needs_review": false,
         "status": "model_applied"
       }
-    ]
+    ],
+    "model_previous_confidence": "高",
+    "model_review_attempts": 1,
+    "model_main_contribution": "Real-time Perceptive Motion Control via Control Barrier Functions with Analytical Smoothing",
+    "model_contribution_conflict": ""
   },
   {
     "id": "198e13f7ad139c111f",
@@ -113202,7 +114384,7 @@
     "url": "https://doi.org/10.21203/rs.3.rs-4955671/v1",
     "source": "OpenAlex",
     "type": "论文（摘要）",
-    "description": "来源期刊/会议：Research Square。Abstract Response to the current situation of backward automation level, heavy labor intensity and high accident rate in underground coal mine auxiliary transportation system, the trackless auxiliary transportation robot system (MTATBOTS) is presented in the paper. The robot is specially designed for long-range, space-constrained and explosion-proof underground coal mine environment. With onboard perception and autopilot system, the robot can perform automated and unmanned subterranean material transportation. The paper proposes an integrated-odometry-based method to improve position estimation and mitigate location ambiguities for simultaneous localization and mapping (SLAM) in large-scale, GNSS-denied and perceptually-degraded subterranean transport roadway scenario. Additionally, the paper analyzes the robot dynamic model and presents the nonlinear control stra",
+    "description": "来源期刊/会议：Research Square。Response to the current situation of backward automation level, heavy labor intensity and high accident rate in underground coal mine auxiliary transportation system, the trackless auxiliary transportation robot system (MTATBOTS) is presented in the paper. The robot is specially designed for long-range, space-constrained and explosion-proof underground coal mine environment. With onboard perception and autopilot system, the robot can perform automated and unmanned subterranean material transportation. The paper proposes an integrated-odometry-based method to improve position estimation and mitigate location ambiguities for simultaneous localization and mapping (SLAM) in large-scale, GNSS-denied and perceptually-degraded subterranean transport roadway scenario. Additionally, the paper analyzes the robot dynamic model and presents the nonlinear control strategy for ",
     "published": "2024-10-03",
     "first_seen": "2026-11-19T08:44:25.701352+00:00",
     "doi": "https://doi.org/10.21203/rs.3.rs-4955671/v1",
@@ -113227,19 +114409,12 @@
     ],
     "scope": "特种场景直接相关",
     "score": 90,
-    "summary": "行业筛选：特种场景直接相关；方向：感知建图与导航；关联：防爆石化与危险环境、矿山与地下空间。来源期刊/会议：Research Square。Abstract Response to the current situation of backward automation level, heavy labor intensity and high acciden（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
+    "summary": "行业筛选：特种场景直接相关；方向：感知建图与导航；关联：防爆石化与危险环境、矿山与地下空间。来源期刊/会议：Research Square。Response to the current situation of backward automation level, heavy labor intensity and high accident rate in（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P0",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
     "model_applied": true,
-    "model_reviewed_uncertain": false,
     "model_suggested_category": "特种应用与产品",
-    "model_main_contribution": "面向井下无轨辅助运输的防爆机器人整机系统与融合里程计定位方法",
-    "model_contribution_conflict": "",
     "model_classification_reason": "主要交付为煤矿井下防爆无轨运输机器人整机系统与自动驾驶部署，定位与控制方法服务于整机落地",
     "model_reviewed_at": "2026-11-19T09:15:55.384288+00:00",
-    "model_previous_confidence": "待复核",
     "classification_history": [
       {
         "id": "4c3dbe2a4680661dd0",
@@ -113252,7 +114427,11 @@
         "needs_review": false,
         "status": "model_applied"
       }
-    ]
+    ],
+    "model_previous_confidence": "待复核",
+    "model_review_attempts": 1,
+    "model_main_contribution": "面向井下无轨辅助运输的防爆机器人整机系统与融合里程计定位方法",
+    "model_contribution_conflict": ""
   },
   {
     "id": "de95c847522c574499",
@@ -115035,6 +116214,69 @@
     ]
   },
   {
+    "id": "a0a8312c57f48f6971",
+    "title": "A Multimode Two-Wheel-Legged Land-Air Locomotion Robot and Its Cooperative Control",
+    "url": "https://doi.org/10.1109/tmech.2023.3332174",
+    "source": "Crossref",
+    "type": "论文（摘要）",
+    "description": "来源期刊/会议：IEEE/ASME Transactions on Mechatronics。",
+    "published": "2024-08-01",
+    "first_seen": "2026-10-16T01:28:30.725887+00:00",
+    "doi": "10.1109/tmech.2023.3332174",
+    "relevance_status": "可迁移的机器人关键技术",
+    "rule_contribution_type": "undetermined",
+    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
+    "rule_category": "小脑与运动控制",
+    "rule_confidence": "high",
+    "category": "小脑与运动控制",
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "标题指出多模式陆空行走及协同控制，体现运动控制新方法，证据明确",
+    "needs_review": true,
+    "crosscheck_conflicts": [],
+    "crosscheck_pending": false,
+    "tags": [
+      "小脑与运动控制"
+    ],
+    "industry_tags": [],
+    "scope": "可迁移的机器人关键技术",
+    "score": 64,
+    "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：IEEE/ASME Transactions on Mechatronics。（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "model_reviewed_uncertain": true,
+    "model_review_attempts": 2,
+    "model_reviewed_at": "2026-12-01T18:38:24.215034+00:00",
+    "manual_review_required": true,
+    "model_main_contribution": "多模式两轮足迹陆空行走的协同控制",
+    "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
+    "model_applied": false,
+    "model_classification_reason": "标题指出多模式陆空行走及协同控制，体现运动控制新方法，证据明确",
+    "model_suggested_category": "小脑与运动控制",
+    "classification_history": [
+      {
+        "id": "a0a8312c57f48f6971",
+        "title": "A Multimode Two-Wheel-Legged Land-Air Locomotion Robot and Its Cooperative Control",
+        "old_category": "小脑与运动控制",
+        "new_category": "硬件与防爆",
+        "model_suggested_category": "硬件与防爆",
+        "reason": "标题涉及新型陆空两栖机器人硬件及协同控制，主贡献难判定",
+        "changed_at": "2026-11-27T10:13:49.859093+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      },
+      {
+        "id": "a0a8312c57f48f6971",
+        "title": "A Multimode Two-Wheel-Legged Land-Air Locomotion Robot and Its Cooperative Control",
+        "old_category": "硬件与防爆",
+        "new_category": "小脑与运动控制",
+        "model_suggested_category": "小脑与运动控制",
+        "reason": "标题指出多模式陆空行走及协同控制，体现运动控制新方法，证据明确",
+        "changed_at": "2026-12-01T18:38:24.215034+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
+  },
+  {
     "id": "3f8580f1d73ad1ce2f",
     "title": "A review of advanced techniques in simultaneous localization and mapping",
     "url": "https://doi.org/10.1088/1742-6596/2824/1/012009",
@@ -116134,12 +117376,11 @@
     "first_seen": "2026-10-15T05:54:53.590667+00:00",
     "doi": "https://doi.org/10.1002/rob.22379",
     "category": "感知建图与导航",
-    "classification_confidence": "高",
-    "classification_reason": "核心任务为环境感知、定位、建图或导航",
+    "classification_confidence": "模型复核（待抽查）",
+    "classification_reason": "提出RGB-D相机结合PP-LiteSeg分割提取导航特征点，计算α与d偏差并设计模糊控制器实现田间自主导航",
     "needs_review": false,
     "tags": [
-      "感知建图与导航",
-      "特种应用与产品"
+      "感知建图与导航"
     ],
     "industry_tags": [
       "野外与特种地形"
@@ -116155,7 +117396,30 @@
     "crosscheck_pending": false,
     "rule_contribution_type": "undetermined",
     "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
-    "review_priority": "P4"
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": true,
+    "model_reviewed_uncertain": false,
+    "model_suggested_category": "感知建图与导航",
+    "model_main_contribution": "基于RGB-D相机与PP-LiteSeg分割的作物表型机器人自主导航方法（含模糊控制器）",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "提出RGB-D相机结合PP-LiteSeg分割提取导航特征点，计算α与d偏差并设计模糊控制器实现田间自主导航",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "4723b12e4a0021e45a",
+        "title": "Autonomous navigation method based on RGB‐D camera for a crop phenotyping robot",
+        "old_category": "感知建图与导航",
+        "new_category": "感知建图与导航",
+        "model_suggested_category": "感知建图与导航",
+        "reason": "提出RGB-D相机结合PP-LiteSeg分割提取导航特征点，计算α与d偏差并设计模糊控制器实现田间自主导航",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": false,
+        "status": "model_applied"
+      }
+    ]
   },
   {
     "id": "81e419e687ec522007",
@@ -117912,17 +119176,15 @@
     "score": 65,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：2024 5th International Conference on Artificial Intelligence and Electromechanical Automation (AIEA)。（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P3",
-    "model_review_attempts": 2,
-    "manual_review_required": true,
-    "model_applied": false,
     "model_reviewed_uncertain": true,
-    "model_suggested_category": "小脑与运动控制",
+    "model_review_attempts": 2,
+    "model_reviewed_at": "2026-12-11T17:43:29.606327+00:00",
+    "manual_review_required": true,
     "model_main_contribution": "双足轮腿机器人系统设计与多地形运动控制方法",
     "model_contribution_conflict": "",
+    "model_applied": false,
     "model_classification_reason": "标题仅提系统设计与运动控制，摘要缺失无法确认结构或控制算法主贡献",
-    "model_reviewed_at": "2026-12-11T17:43:29.606327+00:00",
-    "model_previous_confidence": "模型建议（待复核）",
+    "model_suggested_category": "小脑与运动控制",
     "classification_history": [
       {
         "id": "1908c309d8ca5e0818",
@@ -118281,8 +119543,8 @@
     "rule_category": "感知建图与导航",
     "rule_confidence": "high",
     "category": "感知建图与导航",
-    "classification_confidence": "高",
-    "classification_reason": "核心任务为环境感知、定位、建图或导航",
+    "classification_confidence": "模型复核（待抽查）",
+    "classification_reason": "标题明确导航函数与有界控制，属路径规划与导航算法",
     "needs_review": false,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
@@ -118293,7 +119555,31 @@
     "scope": "可迁移的机器人关键技术",
     "score": 72,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：2024 32nd Mediterranean Conference on Control and Automation (MED)。（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": true,
+    "model_reviewed_uncertain": false,
+    "model_suggested_category": "感知建图与导航",
+    "model_main_contribution": "提出有界控制移动机器人导航函数，解决路径规划与避障",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "标题明确导航函数与有界控制，属路径规划与导航算法",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "b37caae2d729075072",
+        "title": "Bounded Control Mobile Robot Navigation Functions",
+        "old_category": "感知建图与导航",
+        "new_category": "感知建图与导航",
+        "model_suggested_category": "感知建图与导航",
+        "reason": "标题明确导航函数与有界控制，属路径规划与导航算法",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": false,
+        "status": "model_applied"
+      }
+    ]
   },
   {
     "id": "6ddf522e44de3a6346",
@@ -120850,9 +122136,9 @@
     "rule_category": "感知建图与导航",
     "rule_confidence": "high",
     "category": "感知建图与导航",
-    "classification_confidence": "高",
-    "classification_reason": "主要任务是环境感知/地形估计而非 Agent 决策",
-    "needs_review": false,
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "用Hector SLAM搭建ROS/Gazebo导航仿真，核心是感知建图与导航。",
+    "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
@@ -120862,7 +122148,31 @@
     "scope": "可迁移的机器人关键技术",
     "score": 75,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：JURNAL INTEGRASI。 The ability to move from one point to the destination point autonomously is very necessary in AMR robots, to （仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "感知建图与导航",
+    "model_main_contribution": "基于Hector SLAM的移动机器人导航仿真系统",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "用Hector SLAM搭建ROS/Gazebo导航仿真，核心是感知建图与导航。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "9b4f1092b92609b403",
+        "title": "Simulation of Mobile Robot Navigation System using Hector SLAM on ROS",
+        "old_category": "感知建图与导航",
+        "new_category": "感知建图与导航",
+        "model_suggested_category": "感知建图与导航",
+        "reason": "用Hector SLAM搭建ROS/Gazebo导航仿真，核心是感知建图与导航。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "5756d26c7d4646e270",
@@ -123303,17 +124613,10 @@
     "score": 64,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Journal of Mechanical Engineering。（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P4",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
     "model_applied": true,
-    "model_reviewed_uncertain": false,
     "model_suggested_category": "小脑与运动控制",
-    "model_main_contribution": "提出基于视觉的闭链多足机器人自主运动控制方法，实现自动步态生成与稳定行走。",
-    "model_contribution_conflict": "",
     "model_classification_reason": "该方法通过视觉输入实现闭链多足机器人的自动步态生成，提升行走稳定性。",
     "model_reviewed_at": "2026-12-17T08:30:02.733040+00:00",
-    "model_previous_confidence": "高",
     "classification_history": [
       {
         "id": "64542ea746b8591b87",
@@ -123326,7 +124629,11 @@
         "needs_review": false,
         "status": "model_applied"
       }
-    ]
+    ],
+    "model_previous_confidence": "高",
+    "model_review_attempts": 1,
+    "model_main_contribution": "提出基于视觉的闭链多足机器人自主运动控制方法，实现自动步态生成与稳定行走。",
+    "model_contribution_conflict": ""
   },
   {
     "id": "3b67b323097b54fb31",
@@ -127302,69 +128609,6 @@
     ]
   },
   {
-    "id": "a0a8312c57f48f6971",
-    "title": "A Multimode Two-Wheel-Legged Land-Air Locomotion Robot and Its Cooperative Control",
-    "url": "https://doi.org/10.1109/tmech.2023.3332174",
-    "source": "OpenAlex",
-    "type": "论文（摘要）",
-    "description": "来源期刊/会议：IEEE/ASME Transactions on Mechatronics。In recent years, land-air locomotion robot has emerged in an endless stream. However, the increasingly complex working conditions pose higher challenges to the stability, flexibility, and other characteristics of robots. In this article, the two-wheel-legged self-balancing robot (TSR) is adopted as the crawling mechanism for the first time, and a new two-wheel-legged land-air locomotion robot (TLR for short) is designed. It has three independent modes of flight, two-wheel and four-wheel designed for various working environments. In flight mode, TLR has the fastest speed. In two-wheel mode, TSR as the crawling mechanism has the advantage of flexibly moving at high speed and being adaptive to complex terrains. The four-wheel mode provides TLR with maximum stability and load capacity. To achieve flexible mode switching and high energy utilizati",
-    "published": "2023-11-28",
-    "first_seen": "2026-10-16T01:28:30.725887+00:00",
-    "doi": "https://doi.org/10.1109/tmech.2023.3332174",
-    "relevance_status": "可迁移的机器人关键技术",
-    "rule_contribution_type": "undetermined",
-    "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
-    "rule_category": "小脑与运动控制",
-    "rule_confidence": "high",
-    "category": "小脑与运动控制",
-    "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "标题指出多模式陆空行走及协同控制，体现运动控制新方法，证据明确",
-    "needs_review": true,
-    "crosscheck_conflicts": [],
-    "crosscheck_pending": false,
-    "tags": [
-      "小脑与运动控制"
-    ],
-    "industry_tags": [],
-    "scope": "可迁移的机器人关键技术",
-    "score": 64,
-    "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：IEEE/ASME Transactions on Mechatronics。In recent years, land-air locomotion robot has emerged in an endless stream. However, th（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "model_reviewed_uncertain": true,
-    "model_review_attempts": 2,
-    "model_reviewed_at": "2026-12-01T18:38:24.215034+00:00",
-    "manual_review_required": true,
-    "model_main_contribution": "多模式两轮足迹陆空行走的协同控制",
-    "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
-    "model_applied": false,
-    "model_classification_reason": "标题指出多模式陆空行走及协同控制，体现运动控制新方法，证据明确",
-    "model_suggested_category": "小脑与运动控制",
-    "classification_history": [
-      {
-        "id": "a0a8312c57f48f6971",
-        "title": "A Multimode Two-Wheel-Legged Land-Air Locomotion Robot and Its Cooperative Control",
-        "old_category": "小脑与运动控制",
-        "new_category": "硬件与防爆",
-        "model_suggested_category": "硬件与防爆",
-        "reason": "标题涉及新型陆空两栖机器人硬件及协同控制，主贡献难判定",
-        "changed_at": "2026-11-27T10:13:49.859093+00:00",
-        "needs_review": true,
-        "status": "model_pending_review"
-      },
-      {
-        "id": "a0a8312c57f48f6971",
-        "title": "A Multimode Two-Wheel-Legged Land-Air Locomotion Robot and Its Cooperative Control",
-        "old_category": "硬件与防爆",
-        "new_category": "小脑与运动控制",
-        "model_suggested_category": "小脑与运动控制",
-        "reason": "标题指出多模式陆空行走及协同控制，体现运动控制新方法，证据明确",
-        "changed_at": "2026-12-01T18:38:24.215034+00:00",
-        "needs_review": true,
-        "status": "model_pending_review"
-      }
-    ]
-  },
-  {
     "id": "677e2430fc52326b90",
     "title": "Analysis and Experiment of a Bioinspired Multimode Octopod Robot",
     "url": "https://doi.org/10.1186/s10033-023-00963-w",
@@ -127410,12 +128654,12 @@
     "id": "938981e1aad93bc8e0",
     "title": "A micro quadruped crawling robot manufactured from PLA material",
     "url": "https://doi.org/10.21595/vp.2023.23694",
-    "source": "OpenAlex",
+    "source": "Crossref",
     "type": "论文（摘要）",
-    "description": "来源期刊/会议：Vibroengineering PROCEDIA。In order to meet the requirement of the movement flexibility of crawling robot, a kind of crawling robot imitating spider gait manufactured from polylactic acid (PLA)material was proposed. The motion mechanism of the robot is analyzed by gait decomposition method. Based on the Arduino platform, the control system of bionic spider gait crawling robot is developed. The mobile App software and Bluetooth module are used to realize the wireless control of the robot and the motion performance test. The experimental results show that when the steering angle is 30°, the average moving speed of the spider gait crawling robot is 4.5 mm/s. The movement speed of each leg of the crawling robot increases non-linearly with the increase of steering gear angle. And with the stride time changes, the crawling speed of the robot changes steadily. Besides, the turning angle ",
+    "description": "来源期刊/会议：Vibroengineering Procedia。 In order to meet the requirement of the movement flexibility of crawling robot, a kind of crawling robot imitating spider gait manufactured from polylactic acid (PLA)material was proposed. The motion mechanism of the robot is analyzed by gait decomposition method. Based on the Arduino platform, the control system of bionic spider gait crawling robot is developed. The mobile App software and Bluetooth module are used to realize the wireless control of the robot and the motion performance test. The experimental results show that when the steering angle is 30°, the average moving speed of the spider gait crawling robot is 4.5 mm/s. The movement speed of each leg of the crawling robot increases non-linearly with the increase of steering gear angle. And with the stride time changes, the crawling speed of the robot changes steadily. Besides, the turning angle",
     "published": "2023-11-27",
     "first_seen": "2026-10-15T05:35:45.316702+00:00",
-    "doi": "https://doi.org/10.21595/vp.2023.23694",
+    "doi": "10.21595/vp.2023.23694",
     "relevance_status": "可迁移的机器人关键技术",
     "rule_contribution_type": "undetermined",
     "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
@@ -127433,7 +128677,7 @@
     "industry_tags": [],
     "scope": "可迁移的机器人关键技术",
     "score": 64,
-    "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Vibroengineering PROCEDIA。In order to meet the requirement of the movement flexibility of crawling robot, a kind of crawling ro（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
+    "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Vibroengineering Procedia。 In order to meet the requirement of the movement flexibility of crawling robot, a kind of crawling r（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
     "manual_category_override": true,
     "manual_override_reason": "根据标题及当前资源描述，主要技术成果是机器人机构或专用硬件设计；可核对的内容：来源期刊/会议：Vibroengineering Procedia。 In order to meet the requirement of the movement flexib",
@@ -134327,9 +135571,7 @@
         "needs_review": true,
         "status": "model_pending_review"
       }
-    ],
-    "review_priority": "P3",
-    "model_previous_confidence": "模型建议（待复核）"
+    ]
   },
   {
     "id": "f424da36b3e1122d6b",
@@ -138011,9 +139253,7 @@
         "needs_review": true,
         "status": "model_pending_review"
       }
-    ],
-    "review_priority": "P3",
-    "model_previous_confidence": "模型建议（待复核）"
+    ]
   },
   {
     "id": "38dcfa7daec0cc266f",
@@ -146409,7 +147649,8 @@
     "scope": "可迁移的机器人关键技术",
     "score": 65,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：2022 IEEE International Conference on Mechatronics and Automation (ICMA)。（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4"
   },
   {
     "id": "2ccf883ed7b353a75b",
@@ -149581,9 +150822,9 @@
     "score": 69,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：基础软件与系统；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Robotics and Autonomous Systems。This article presents a dataset collected from the subterranean (SubT) environment with a curre（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "classification_confidence": "高",
-    "classification_reason": "主要成果是数据集、仿真工具或基准，而非高层决策系统",
-    "needs_review": false,
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "主要交付物为地下环境多传感器同步数据集，属可复用数据集，符合基础软件与系统。",
+    "needs_review": true,
     "relevance_status": "可迁移的机器人关键技术",
     "rule_category": "基础软件与系统",
     "rule_confidence": "high",
@@ -149591,7 +150832,30 @@
     "crosscheck_pending": false,
     "rule_contribution_type": "基础软件与系统",
     "rule_contribution_evidence": "可复用机器人软件或评测交付物",
-    "review_priority": "P4"
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "基础软件与系统",
+    "model_main_contribution": "SubT环境多传感器同步数据集与ROS格式采集平台",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "主要交付物为地下环境多传感器同步数据集，属可复用数据集，符合基础软件与系统。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "8a537f4069a286f9be",
+        "title": "Dataset collection from a SubT environment",
+        "old_category": "基础软件与系统",
+        "new_category": "基础软件与系统",
+        "model_suggested_category": "基础软件与系统",
+        "reason": "主要交付物为地下环境多传感器同步数据集，属可复用数据集，符合基础软件与系统。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "7c03e2bb58b8fc5e68",
@@ -150759,13 +152023,14 @@
     "rule_contribution_evidence": "研究贡献缺少足够明确的独立校验证据",
     "rule_category": "感知建图与导航",
     "rule_confidence": "high",
-    "category": "感知建图与导航",
+    "category": "特种应用与产品",
     "classification_confidence": "模型建议（待复核）",
-    "classification_reason": "标题仅描述异构机器人团队与通信感知导航，缺乏具体方法或交付物",
+    "classification_reason": "标题显示异构团队搜救应用，缺摘要难判断核心贡献",
     "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
+      "特种应用与产品",
       "感知建图与导航"
     ],
     "industry_tags": [
@@ -150776,17 +152041,17 @@
     "score": 90,
     "summary": "行业筛选：特种场景直接相关；方向：感知建图与导航；关联：消防与应急救援、野外与特种地形。来源期刊/会议：Field Robotics。（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P4",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
+    "review_priority": "P3",
+    "model_review_attempts": 2,
+    "manual_review_required": true,
     "model_applied": false,
     "model_reviewed_uncertain": true,
-    "model_suggested_category": "感知建图与导航",
-    "model_main_contribution": "异构UGV与Blimp机器人团队",
+    "model_suggested_category": "特种应用与产品",
+    "model_main_contribution": "异构地面飞艇机器人团队用于搜救的系统集成",
     "model_contribution_conflict": "",
-    "model_classification_reason": "标题仅描述异构机器人团队与通信感知导航，缺乏具体方法或交付物",
-    "model_reviewed_at": "2026-12-14T15:57:06.286339+00:00",
-    "model_previous_confidence": "高",
+    "model_classification_reason": "标题显示异构团队搜救应用，缺摘要难判断核心贡献",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "模型建议（待复核）",
     "classification_history": [
       {
         "id": "3458ae66ce2c4ca466",
@@ -150796,6 +152061,17 @@
         "model_suggested_category": "感知建图与导航",
         "reason": "标题仅描述异构机器人团队与通信感知导航，缺乏具体方法或交付物",
         "changed_at": "2026-12-14T15:57:06.286339+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      },
+      {
+        "id": "3458ae66ce2c4ca466",
+        "title": "A Heterogeneous Unmanned Ground Vehicle and Blimp Robot Team for Search and Rescue using Data-Driven Autonomy and Communication-Aware Navigation",
+        "old_category": "感知建图与导航",
+        "new_category": "特种应用与产品",
+        "model_suggested_category": "特种应用与产品",
+        "reason": "标题显示异构团队搜救应用，缺摘要难判断核心贡献",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
         "needs_review": true,
         "status": "model_pending_review"
       }
@@ -155377,9 +156653,9 @@
     "rule_category": "小脑与运动控制",
     "rule_confidence": "high",
     "category": "小脑与运动控制",
-    "classification_confidence": "高",
-    "classification_reason": "核心任务为运动、步态、控制或机器人操作",
-    "needs_review": false,
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "主要贡献是四足机器人过障碍的波步态控制方法，属低层运动执行与步态生成。",
+    "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
@@ -155389,7 +156665,31 @@
     "scope": "可迁移的机器人关键技术",
     "score": 64,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：JEECS (Journal of Electrical Engineering and Computer Sciences)。A common problem faced by four-legged robots is when they encou（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "小脑与运动控制",
+    "model_main_contribution": "四足机器人波步态控制方法",
+    "model_contribution_conflict": "",
+    "model_classification_reason": "主要贡献是四足机器人过障碍的波步态控制方法，属低层运动执行与步态生成。",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "a02c4811d12ee5789b",
+        "title": "Gait Control Applications on Four Legged Robot",
+        "old_category": "小脑与运动控制",
+        "new_category": "小脑与运动控制",
+        "model_suggested_category": "小脑与运动控制",
+        "reason": "主要贡献是四足机器人过障碍的波步态控制方法，属低层运动执行与步态生成。",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "1db7d5c994cbb16a1d",
@@ -157237,9 +158537,9 @@
     "rule_category": "感知建图与导航",
     "rule_confidence": "high",
     "category": "感知建图与导航",
-    "classification_confidence": "高",
-    "classification_reason": "主要研究机器人导航路径规划、巡检或跟踪算法",
-    "needs_review": false,
+    "classification_confidence": "模型建议（待复核）",
+    "classification_reason": "提出路径长度/平滑度/安全性的约束多目标函数，用化学反应优化元启发式算法求解移动机器人局部路径规划",
+    "needs_review": true,
     "crosscheck_conflicts": [],
     "crosscheck_pending": false,
     "tags": [
@@ -157249,7 +158549,31 @@
     "scope": "可迁移的机器人关键技术",
     "score": 64,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Concurrency and Computation: Practice and Experience。 Abstract The traditional methods of mobile robot (MR) path planning very （仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
+    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
+    "review_priority": "P4",
+    "model_review_attempts": 1,
+    "manual_review_required": false,
+    "model_applied": false,
+    "model_reviewed_uncertain": true,
+    "model_suggested_category": "感知建图与导航",
+    "model_main_contribution": "基于化学反应优化算法的约束多目标局部路径规划方法",
+    "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
+    "model_classification_reason": "提出路径长度/平滑度/安全性的约束多目标函数，用化学反应优化元启发式算法求解移动机器人局部路径规划",
+    "model_reviewed_at": "2026-12-19T06:53:00.020018+00:00",
+    "model_previous_confidence": "高",
+    "classification_history": [
+      {
+        "id": "41468487fe6e5beb96",
+        "title": "A multi‐objective approach for local path planning of autonomous mobile robot based on metaheuristics",
+        "old_category": "感知建图与导航",
+        "new_category": "感知建图与导航",
+        "model_suggested_category": "感知建图与导航",
+        "reason": "提出路径长度/平滑度/安全性的约束多目标函数，用化学反应优化元启发式算法求解移动机器人局部路径规划",
+        "changed_at": "2026-12-19T06:53:00.020018+00:00",
+        "needs_review": true,
+        "status": "model_pending_review"
+      }
+    ]
   },
   {
     "id": "c4492c895ddf831607",
@@ -158340,17 +159664,15 @@
     "score": 64,
     "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Journal of Robotics and Mechatronics。 This paper presents a new path planning algorithm for an autonomous mobile robot. It is d（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
     "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）",
-    "review_priority": "P4",
-    "model_review_attempts": 1,
-    "manual_review_required": false,
-    "model_applied": false,
     "model_reviewed_uncertain": true,
-    "model_suggested_category": "感知建图与导航",
+    "model_review_attempts": 1,
+    "model_reviewed_at": "2026-12-18T07:16:11.214089+00:00",
+    "manual_review_required": false,
     "model_main_contribution": "新颖高效的路径规划算法",
     "model_contribution_conflict": "模型所述主要研究贡献无法由题名摘要核验",
+    "model_applied": false,
     "model_classification_reason": "提出新颖高效的路径规划算法，明确实现路径优化与实时导航",
-    "model_reviewed_at": "2026-12-18T07:16:11.214089+00:00",
-    "model_previous_confidence": "高",
+    "model_suggested_category": "感知建图与导航",
     "classification_history": [
       {
         "id": "817a4309728c35d868",
@@ -158462,35 +159784,5 @@
         "status": "model_pending_review"
       }
     ]
-  },
-  {
-    "id": "efec2ff93e7f1535a1",
-    "title": "Optimal path planning of a disinfection mobile robot against COVID-19 in a ROS-based research platform",
-    "url": "https://doi.org/10.14743/apem2021.4.409",
-    "source": "Crossref",
-    "type": "论文（摘要）",
-    "description": "来源期刊/会议：Advances in Production Engineering & Management。 Due to COVID-19 pandemic, there is an increasing demand for mobile robots to substitute human in disinfection tasks. New generations of disinfection robots could be developed to navigate in high-risk, high-touch areas. Public spaces, such as airports, schools, malls, hospitals, workplaces and factories could benefit from robotic disinfection in terms of task accuracy, cost, and execution time. The aim of this work is to integrate and analyse the performance of Particle Swarm Optimization (PSO) algorithm, as global path planner, coupled with Dynamic Window Approach (DWA) for reactive collision avoidance using a ROS-based software prototyping tool. This paper introduces our solution – a SLAM (Simultaneous Localization and Mapping) and optimal path planning-based approach for performing autonomous indoor disinfection work. This ROS-ba",
-    "published": "2021-12-18",
-    "first_seen": "2026-12-17T07:16:52.155671+00:00",
-    "doi": "10.14743/apem2021.4.409",
-    "relevance_status": "可迁移的机器人关键技术",
-    "rule_contribution_type": "感知建图与导航",
-    "rule_contribution_evidence": "环境感知、定位或空间导航任务",
-    "rule_category": "感知建图与导航",
-    "rule_confidence": "high",
-    "category": "感知建图与导航",
-    "classification_confidence": "高",
-    "classification_reason": "主要研究机器人导航路径规划、巡检或跟踪算法",
-    "needs_review": false,
-    "crosscheck_conflicts": [],
-    "crosscheck_pending": false,
-    "tags": [
-      "感知建图与导航"
-    ],
-    "industry_tags": [],
-    "scope": "可迁移的机器人关键技术",
-    "score": 73,
-    "summary": "行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Advances in Production Engineering & Management。 Due to COVID-19 pandemic, there is an increasing demand for mobile robots to s（仅按标题/摘要/仓库简介筛选，未验证实际部署。）",
-    "analysis_level": "主要研究贡献分类（元数据规则；待复核需人工检查）"
   }
 ]
