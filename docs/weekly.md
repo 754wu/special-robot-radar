@@ -1,8 +1,8 @@
 # 特种机器人七日技术简报
 
-生成时间：2026-12-19T06:53:00.442315+00:00
+生成时间：2026-12-20T06:49:13.405841+00:00
 
-最近 7 天首次记录 **149** 条；本轮新增 **0** 条；总库存 **2883** 条。
+最近 7 天首次记录 **138** 条；本轮新增 **0** 条；总库存 **2883** 条。
 
 **注意：**‘七日’按首次入库时间统计，不代表论文发表于最近七天；相关度评分只是初筛优先级，不是成熟度或质量评级。
 
@@ -27,20 +27,20 @@
 
 - [Is ROS 2 / Nav2 commonly used for open-source quadrupeds, or what are the alternatives?](https://discourse.openrobotics.org/t/is-ros-2-nav2-commonly-used-for-open-source-quadrupeds-or-what-are-the-alternatives/61045) | 社区动态 | 特种场景直接相关 | 匹配度 90/100
   - 行业筛选：特种场景直接相关；方向：基础软件与系统；关联：野外与特种地形。My team plans to buy an open-source research quadruped (under $10k, Jetson-class compute, full sensor suite) to study locomotion, balan（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
-- [Pipeline Inspection Robot Monitoring System](https://doi.org/10.5281/zenodo.7156128) | 论文（摘要） | 特种场景直接相关 | 匹配度 77/100
-  - 行业筛选：特种场景直接相关；方向：特种应用与产品；关联：工业与能源巡检。来源期刊/会议：Asian Journal of Computer Science Engineering。Nowadays, pipelines are the most commonly and widely used method of transporting （仅按标题/摘要/仓库简介筛选，未验证实际部署。）
-- [Thermoelasticity and ArUco marker-based model validation of polymer structure: application to the San Giorgio’s bridge inspection robot](https://doi.org/10.21014/acta_imeko.v10i4.1148) | 论文（摘要） | 特种场景直接相关 | 匹配度 76/100
-  - 行业筛选：特种场景直接相关；方向：特种应用与产品；关联：工业与能源巡检。来源期刊/会议：ACTA IMEKO。 Experimental procedures are often involved in the numerical models validation. To define the behaviour of a structu（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [guma-robots/unitree-quadruped-inspection-mission](https://github.com/guma-robots/unitree-quadruped-inspection-mission) | 代码仓库更新 | 可迁移的机器人关键技术 | 匹配度 72/100
   - 行业筛选：可迁移的机器人关键技术；方向：基础软件与系统；关联：特种机器人共性技术（需核验应用适配性）。Unitree B2 / B2-Ex / Go2-W patrol mission simulator, Nav2 FollowWaypoints YAML exporter & thermal/gas geofence reporter (standard IP67 （仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [COMPUTER VISION-BASED QUALITY INSPECTION WITH COLLABORATIVE ROBOTS: AN AI-DRIVEN FRAMEWORK FOR SMART MANUFACTURING AND ZERO-DEFECT PRODUCTION](https://houghtonstreetreview.com/index.php/hsr/article/view/815) | 论文（摘要） | 特种场景直接相关 | 匹配度 71/100
+  - 行业筛选：特种场景直接相关；方向：感知建图与导航；关联：工业与能源巡检。来源期刊/会议：HSR (London)。Computer vision-based quality inspection systems integrated with collaborative robots (cobots) represent a transfo（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Research and Practical Exploration on the Reform of Robotics Engineering Curriculum System Empowered by Petroleum Industry Features](https://doi.org/10.62381/h261615) | 论文（摘要） | 特种场景直接相关 | 匹配度 71/100
   - 行业筛选：特种场景直接相关；方向：特种应用与产品；关联：防爆石化与危险环境。来源期刊/会议：Higher Education and Practice。With the deepening advancement of the "Double World-class Project" and Emerging Engineering Educa（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments](https://arxiv.org/abs/2612.28726) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 64/100
+  - 行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2612.28726v1 Announce Type: new Abstract: Navigating among people requires reaching goals, avoiding pedestrians, and obeying spat（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [Mid-level Embedded Systems & Robotics Engineer (C++/Linux) @ TracFtech, São Paulo, Brazil (on-site)](https://discourse.openrobotics.org/t/mid-level-embedded-systems-robotics-engineer-c-linux-tracftech-sao-paulo-brazil-on-site/60972) | 社区动态 | 可迁移的机器人关键技术 | 匹配度 64/100
+  - 行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。TracFtech is a Brazilian company and the maker of SkyFood , an autonomous delivery robot that rides elevators on its own and delivers t（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.25045) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 63/100
   - 行业筛选：可迁移的机器人关键技术；方向：大脑与具身智能；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2612.25045v1 Announce Type: cross Abstract: Vision-language models (VLMs) are increasingly used for robot navigation, yet evaluat（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](https://arxiv.org/abs/2612.10559) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 63/100
   - 行业筛选：可迁移的机器人关键技术；方向：基础软件与系统；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2612.10559v2 Announce Type: replace Abstract: Robot policy learning requires extensive interaction, yet exploration on physical h（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
-- [Interested in Open Robotics and GSoC 2027](https://discourse.openrobotics.org/t/interested-in-open-robotics-and-gsoc-2027/60922) | 社区动态 | 可迁移的机器人关键技术 | 匹配度 63/100
-  - 行业筛选：可迁移的机器人关键技术；方向：大脑与具身智能；关联：特种机器人共性技术（需核验应用适配性）。Title: Introduction – Interested in Open Robotics and GSoC 2027 Hi everyone! I’m Suvethican, an undergraduate student at the University（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 
 ## 小脑与运动控制
 
@@ -63,8 +63,6 @@
 
 ## 大脑与具身智能
 
-- [Ground-Truth Benchmarking of Local Small Language Models for Mobile Robot Task Planning in a Dynamic Digital Twin](https://doi.org/10.3390/sci8120416) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 74/100
-  - 行业筛选：可迁移的机器人关键技术；方向：大脑与具身智能；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Sci。Most robot planning benchmarks consider any error-free run of the plan a success, so a misinterpreted command by a language（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Proposing Embodied Post-Training: A Framework for Robot Learning through Controller Adaptation](https://doi.org/10.5281/zenodo.25274241) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 69/100
   - 行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Zenodo (CERN European Organization for Nuclear Research)。Existing robot controllers encode skills that can serve as a starting （仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Nav2Manip: Bridging Long-Horizon Navigation and Physical Manipulation with a Unified Model](https://arxiv.org/abs/2612.20732) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 64/100
@@ -79,6 +77,8 @@
   - 行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2612.28879v1 Announce Type: new Abstract: Robot manipulation requires precise motion and the ability to revise a plan when the sc（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation](https://arxiv.org/abs/2612.26742) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 62/100
   - 行业筛选：可迁移的机器人关键技术；方向：大脑与具身智能；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2612.26742v1 Announce Type: new Abstract: Robot manipulation often requires information from past observations to guide current a（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction](https://arxiv.org/abs/2612.27022) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 62/100
+  - 行业筛选：可迁移的机器人关键技术；方向：大脑与具身智能；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2612.27022v1 Announce Type: new Abstract: Reconstructing 3D hand motion from RGB videos is fundamental to turning human demonstra（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 
 ## 感知建图与导航
 
@@ -111,12 +111,12 @@
   - 行业筛选：特种场景直接相关；方向：特种应用与产品；关联：消防与应急救援。Autonomous Firefighting robots. The future of firefigting robotics（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [A Morphological Framework for Autonomous Agricultural Platforms: Review and Analysis](https://doi.org/10.1002/rob.70398) | 论文（摘要） | 特种场景直接相关 | 匹配度 71/100
   - 行业筛选：特种场景直接相关；方向：感知建图与导航；关联：野外与特种地形。来源期刊/会议：Journal of Field Robotics。The increasing global demand for food, combined with labor shortages and the environmental limitation（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
-- [COMPUTER VISION-BASED QUALITY INSPECTION WITH COLLABORATIVE ROBOTS: AN AI-DRIVEN FRAMEWORK FOR SMART MANUFACTURING AND ZERO-DEFECT PRODUCTION](https://houghtonstreetreview.com/index.php/hsr/article/view/815) | 论文（摘要） | 特种场景直接相关 | 匹配度 71/100
-  - 行业筛选：特种场景直接相关；方向：感知建图与导航；关联：工业与能源巡检。来源期刊/会议：HSR (London)。Computer vision-based quality inspection systems integrated with collaborative robots (cobots) represent a transfo（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Design and Development of Autonomous Underwater Vehicle (AUV) and Remotely Operated Vehicle (ROV)](https://doi.org/10.5281/zenodo.18066641) | 论文（摘要） | 特种场景直接相关 | 匹配度 71/100
   - 行业筛选：特种场景直接相关；方向：感知建图与导航；关联：野外与特种地形。来源期刊/会议：Zenodo (CERN European Organization for Nuclear Research)。Abstract—Underwater inspection and monitoring play a vital role in mar（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
-- [Mid-level Embedded Systems & Robotics Engineer (C++/Linux) @ TracFtech, São Paulo, Brazil (on-site)](https://discourse.openrobotics.org/t/mid-level-embedded-systems-robotics-engineer-c-linux-tracftech-sao-paulo-brazil-on-site/60972) | 社区动态 | 可迁移的机器人关键技术 | 匹配度 64/100
-  - 行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。TracFtech is a Brazilian company and the maker of SkyFood , an autonomous delivery robot that rides elevators on its own and delivers t（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [UruBots RoboCup@Home 2027 Team Description Paper](https://arxiv.org/abs/2612.17670) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 63/100
+  - 行业筛选：可迁移的机器人关键技术；方向：特种应用与产品；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2612.17670v1 Announce Type: new Abstract: This paper describes ROBBIE, the domestic service robot developed by team UruBots at th（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [achraf25-ctrl/autonomous-server-room-inspection-robot](https://github.com/achraf25-ctrl/autonomous-server-room-inspection-robot) | 代码仓库更新 | 可迁移的机器人关键技术 | 匹配度 62/100
+  - 行业筛选：可迁移的机器人关键技术；方向：特种应用与产品；关联：特种机器人共性技术（需核验应用适配性）。ROS 2 inspection prototype with waypoint ordering, Nav2 goals, OpenCV alerts and a Flask reporting dashboard.（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 
 ## 采集状态
 
