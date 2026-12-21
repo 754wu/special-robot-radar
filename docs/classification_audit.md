@@ -2,20 +2,20 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2883；出现一项或以上疑点：1347。
+总资源：2901；出现一项或以上疑点：1355。
 
 ## 分类数量
 
-- 感知建图与导航: 991
-- 小脑与运动控制: 820
-- 基础软件与系统: 382
+- 感知建图与导航: 997
+- 小脑与运动控制: 826
+- 基础软件与系统: 386
 - 大脑与具身智能: 243
-- 特种应用与产品: 233
+- 特种应用与产品: 235
 - 硬件与防爆: 214
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1227
+- EXISTING_REVIEW: 1235
 - THIN_ABSTRACT: 185
 - HW_NO_EVIDENCE: 45
 - SOFT_ALGORITHM: 21
@@ -28,8 +28,11 @@
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1227 条）
-- darshmenon/isaac-sim-robots | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/darshmenon/isaac-sim-robots
+### EXISTING_REVIEW（1235 条）
+- CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.27786
+- HORIZON: Recoverable Physical-Domain Expansion for Policy Generalization | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2606.05143
+- drtikov/microbrainsforagents | 当前：基础软件与系统 | 建议：待复核 | https://github.com/drtikov/microbrainsforagents
+- darshmenon/isaac-sim-robots | 当前：基础软件与系统 | 建议：待复核 | https://github.com/darshmenon/isaac-sim-robots
 - FOSDEM 2027: Robotics & Simulation Devroom, schedule | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/fosdem-2027-robotics-simulation-devroom-schedule/61175
 - guma-robots/unitree-layered-semantic-map | 当前：基础软件与系统 | 建议：待复核 | https://github.com/guma-robots/unitree-layered-semantic-map
 - guma-robots/unitree-quadruped-inspection-mission | 当前：基础软件与系统 | 建议：待复核 | https://github.com/guma-robots/unitree-quadruped-inspection-mission
@@ -38,9 +41,6 @@
 - PhysPony: Physics-Aware Global Horse Motion Reconstruction from In-the-Wild Videos | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.29285
 - RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.28726
 - DriftOPD: Sequence-Level Reverse-KL Distillation for One-Step VLA Policies | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2610.00317
-- Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.19032
-- VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.13613
-- Native-RUA: Learning to Use Robots Beyond Action Policies | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.28879
 ### THIN_ABSTRACT（185 条）
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation | 当前：感知建图与导航 | 建议：待复核 | https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation

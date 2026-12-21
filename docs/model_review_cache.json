@@ -25818,25 +25818,6 @@
     "model_confidence": "HIGH",
     "source": "OpenRouter free router (metadata only)"
   },
-  "986c66d70bdef658cbce244e4db094205593555013a5c6e41fae751b7c01f841": {
-    "primary_category": "特种应用与产品",
-    "secondary_categories": [],
-    "reason": "该作品提供完整的导航与视觉报警原型，具备实际部署价值",
-    "needs_review": true,
-    "main_contribution": "ROS 2原型机器人系统，集成导航、视觉警报及报告界面",
-    "model_confidence": "LOW",
-    "source": "OpenRouter free router (metadata only)",
-    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
-  },
-  "428b8f164d2131609067e665f3b1f5c82e4d803fb6435c5a330b3a97ffa85a41": {
-    "primary_category": "特种应用与产品",
-    "secondary_categories": [],
-    "reason": "该作品实现自主隧道检测机器人，具备超声波雷达与气体感知，并提供手机实时监控功能",
-    "needs_review": false,
-    "main_contribution": "自主隧道检测机器人，集成超声波雷达、气体检测及手机实时监控",
-    "model_confidence": "MEDIUM",
-    "source": "OpenRouter free router (metadata only)"
-  },
   "b1142e20eaaa2c1599a4302ed6b04eebf513c689b7bdb2065d900caae2691cab": {
     "primary_category": "基础软件与系统",
     "secondary_categories": [],
@@ -27517,6 +27498,259 @@
     "needs_review": false,
     "main_contribution": "ToaSt触觉解释器将触觉图像编码为VLM可读紧凑物理状态，供代理代码直接调用",
     "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "f08b5a87ff402199c9d6ba3294b8a059c5ba315bd9f27a267502c8ff7498a9fa": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "提出网络化VLA模型实现多机器人协同操作，核心是共享3D场景与边缘推理",
+    "needs_review": false,
+    "main_contribution": "NetVLA: 网络化VLA模型实现多机器人协同操作",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "c701a0b0e2f1ea76cee59d70592a990dc82b97f90b5e65ffec8c58736908b14a": {
+    "primary_category": "小脑与运动控制",
+    "secondary_categories": [],
+    "reason": "提出基于关键姿态的手势预测框架，实现从单帧视觉到3D交互运动",
+    "needs_review": true,
+    "main_contribution": "HArMo: 基于关键姿态的手势预测框架实现从单帧视觉到3D交互运动",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "c0e8d47758103fd79710f80f3b8e95f8822a4841009d2c232a00b61499239f6d": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "开发纯Python O(1) RAM的ROS 2 .mcap袋审计CLI工具",
+    "needs_review": true,
+    "main_contribution": "bagwatch: 开发纯Python O(1) RAM的ROS 2 .mcap袋审计CLI工具",
+    "model_confidence": "LOW",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "f98137c61e925fba697c40ce8cc839759e327bb8665c2b8a3d1003f5ea5da8cd": {
+    "primary_category": "特种应用与产品",
+    "secondary_categories": [],
+    "reason": "开发自主灭火机器人系统实现灭火任务自动化",
+    "needs_review": false,
+    "main_contribution": "自主灭火机器人系统",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "427d4a48d48bf075a0d072043fddb95ea4b75166b9b4564602790ea6e2da8bd3": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "提出体素感知映射方法并实现全局探索规划系统",
+    "needs_review": true,
+    "main_contribution": "体素感知映射方法并实现全局探索规划系统",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "9f457ba7f89116388bec5e12953ea352069b6b25f726c5d939fbccc6580e7a63": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "提出基于点云切层的全局路径规划方法实现多层环境直接规划",
+    "needs_review": true,
+    "main_contribution": "基于点云切层的全局路径规划方法实现多层环境直接规划",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "54c7c02fdd5cbd9a6d715f337988f206391be964e16c9b430db4e0a45700d3eb": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "摘要缺失，无法确定ROS2平台是软件中间件还是完整机器人系统，类别模糊。",
+    "needs_review": true,
+    "main_contribution": "基于ROS2的模块化室内导航检测机器人平台",
+    "model_confidence": "LOW",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "3ba605d9d7e73ead52a40637e87444202873784d2e4ee3df7dd662dddd1e35a3": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "主要贡献是室内机器人IoT导航异常检测基准数据集，符合基础软件与系统。",
+    "needs_review": false,
+    "main_contribution": "室内机器人IoT导航异常检测基准数据集",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "004ec4949c7bbb4d8b4dbe33217a09712d1f2b561770cb86b6418dcfd295f2be": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "NavWAM为目标导向视觉导航扩散变换器策略，属于导航策略学习而非具身大脑。",
+    "needs_review": false,
+    "main_contribution": "NavWAM导航世界动作模型扩散变换器策略",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "b83ef127e37d6bfbd562a83749db95c288b5d3269809c44a454395d4b4489d43": {
+    "primary_category": "小脑与运动控制",
+    "secondary_categories": [],
+    "reason": "该课程将物理域扩展与训练分布学习状态耦合含可行性门控与失败边界保留",
+    "needs_review": true,
+    "main_contribution": "HORIZON可恢复物理域扩展课程",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "2975ca468c428d8065261ee69c2233291900a24c904293eea311bdd5ec1913e0": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "反射式自训练从失败根源恢复探索并配套工具集训练开放源码机器人代理",
+    "needs_review": false,
+    "main_contribution": "AuroRUA反射式自训练与工具集",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "395c00c5d216a4366b4eada018702fdaa37d32203493759e7e32548da868b7d5": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "论文提供火场人员检测与导航能力基于传感器融合与视觉系统",
+    "needs_review": true,
+    "main_contribution": "传感器融合的人员定位视觉系统",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "2d0efa3b5969328f6f88be0d9f1dcd89b4e5177e317bd4e34b29baea7e6d6c53": {
+    "primary_category": "特种应用与产品",
+    "secondary_categories": [],
+    "reason": "利用树莓派零和OpenCV实现火灾检测与视觉对齐的移动机器人原型系统实验",
+    "needs_review": false,
+    "main_contribution": "基于树莓派零和OpenCV实现火灾检测与视觉对齐移动机器人原型系统实现",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "69dd50131d4c718f69d17199ee64deed363d1a16d70ba11e3d29c12fe3e7a826": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "该论文为跟踪无人地车综述，未提出明确的新方法或成果，仅总结现状。",
+    "needs_review": true,
+    "main_contribution": "无",
+    "model_confidence": "LOW",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "c224b1025529e65f8cbeb6f9213a8fac9f32074ffde5d41d36b25d61e720df64": {
+    "primary_category": "特种应用与产品",
+    "secondary_categories": [],
+    "reason": "基于ROS和云数据库的协作移动机器人抓取搬运系统，实现零件颜色分类与搬运实验",
+    "needs_review": false,
+    "main_contribution": "基于ROS和云数据库的协作移动机器人抓取搬运系统，实现零件颜色分类与搬运实验",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "7ef30261b4de81ce1e8395699c13e98fe3883c01a52977b8b8867c4d786722e5": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "提供仿真环境和任务,满足基础软件与系统要求",
+    "needs_review": true,
+    "main_contribution": "UR10机器人在Isaac Sim及Isaac Lab的仿真平台",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "627258b2a746be8c28b8fb4af7ac9d98c7e2fdc6f0baab4624027de4ff65fbe6": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "仅有会议来源，缺乏具体算法或系统贡献描述，无法确定是仿真平台还是导航算法。",
+    "needs_review": true,
+    "main_contribution": "人群仿真与自主移动机器人导航分析",
+    "model_confidence": "LOW",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "752ca90f91f9606a44a0b2c980e48218db09d06054b9ca00c659ef9898f0146d": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "提出视觉神经符号摩擦估计导航框架，融合感知与地形动力学推理用于越野导航。",
+    "needs_review": false,
+    "main_contribution": "基于视觉神经符号摩擦估计的越野导航框架",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "fda78f1a3797e53d08d98976c655af6139631736df95018a13fbfbd8eb402eff": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "主要贡献是家庭机器人导航安全基准与评估指数，属于可复用测试工具而非算法。",
+    "needs_review": false,
+    "main_contribution": "OSMA-Bench障碍物条件安全导航基准与SSI指数",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "1052d9b59ed4de936e4acffb49c71d2971ebb9a40a3eecdba8852fbe2cc869e3": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "论文主要交付一个评测基准包含场景难度行人流光照天气等要素",
+    "needs_review": true,
+    "main_contribution": "Follow-Bench 2.0 提供端到端3D社会感知机器人跟随评测基准",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "54c8bd7a30bcdc071f60475b24914057302169f1e42f0c2d2550bc2d2aa9a228": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "论文主要交付数据集包含手指动作并支持多格式发布",
+    "needs_review": true,
+    "main_contribution": "MOTIF 提供语言标注运动捕捉数据集并集成手指动作",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "445fd3abc481d50189e39d2dbcf294a1c81aab23afdcf4394aa0ebf59a2be4bf": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "论文主要交付轻量协调方案用于确定性执行和并行仿真",
+    "needs_review": true,
+    "main_contribution": "提出ROS 2应用确定性执行与并行仿真的轻量协调方案",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "7c1c692150b2c9ea2144686d9b00563a08a4c3ba2a71958707e6240065808b79": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "提出3D U-Net单步世界模型，单次预测未来帧用于多模态目标导航规划",
+    "needs_review": false,
+    "main_contribution": "单步非自回归世界模型与多模态目标导航统一规划框架",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "88464a34f60cc82dbee1154ffbccdfb8cec42c0e11897c07e09ad8216da6cee1": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "提出分段贝塞尔曲线与A*算法结合的移动机器人路径规划方法",
+    "needs_review": false,
+    "main_contribution": "基于分段贝塞尔曲线与A*算法的移动机器人路径规划方法",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "2d012a9ea2ef9f339636477651d45cc64d653fd270fff6498b263288bcf776fd": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "提出LP-SLAM分层框架，设备端分离导航几何与隐私敏感外观语义",
+    "needs_review": false,
+    "main_contribution": "LP-SLAM分层隐私保护SLAM框架",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "f71392249a4c6eabb1e89b16b235a0a93e30efc183f26831d98c0af1210f2803": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "提出多机器人部分观测聚合的共享潜在世界模型与SEER检索框架，用于去中心化导航。",
+    "needs_review": false,
+    "main_contribution": "多机器人部分观测聚合的共享潜在世界模型与SEER框架",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "63246a4a01a18df653256623948c00133bd1349895c84e47e8ea17c669660a0e": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "提出从代理零射击经验中挖掘动作效果并整合可复用操作技能的SkillGEM框架。",
+    "needs_review": false,
+    "main_contribution": "基于动作效果挖掘的代理技能发现与整合框架SkillGEM",
+    "model_confidence": "MEDIUM",
     "source": "OpenRouter free router (metadata only)"
   }
 }

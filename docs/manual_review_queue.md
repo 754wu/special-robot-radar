@@ -2,13 +2,15 @@
 
 模型最多审核两次，首次复核后第4至第7天安排二次复核；若API额度或故障未能及时执行则持续优先重试。两次后仍不明确的资源列于此处。
 
-- 资源数量：1124
+- 资源数量：1128
 
+- drtikov/microbrainsforagents | 基础软件与系统 | https://github.com/drtikov/microbrainsforagents
 - guma-robots/unitree-layered-semantic-map | 基础软件与系统 | https://github.com/guma-robots/unitree-layered-semantic-map
 - VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms | 基础软件与系统 | https://arxiv.org/abs/2612.13613
-- drtikov/microbrainsforagents | 基础软件与系统 | https://github.com/drtikov/microbrainsforagents
 - Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation | 大脑与具身智能 | https://arxiv.org/abs/2611.26341
 - survive-in-night/SteadyBot | 基础软件与系统 | https://github.com/survive-in-night/SteadyBot
+- Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments | 感知建图与导航 | https://arxiv.org/abs/2612.20830
+- TTRG-Planner: A Robust Multi-Story Global Path Planner | 感知建图与导航 | https://arxiv.org/abs/2612.22667
 - SeeBFM: Behavior Foundation Model That Sees | 大脑与具身智能 | https://arxiv.org/abs/2612.20633
 - PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs | 大脑与具身智能 | https://arxiv.org/abs/2612.21807
 - Mid-level Embedded Systems & Robotics Engineer (C++/Linux) @ TracFtech, São Paulo, Brazil (on-site) | 基础软件与系统 | https://discourse.openrobotics.org/t/mid-level-embedded-systems-robotics-engineer-c-linux-tracftech-sao-paulo-brazil-on-site/60972
@@ -16,6 +18,8 @@
 - Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework | 感知建图与导航 | https://arxiv.org/abs/2612.18392
 - UruBots RoboCup@Home 2027 Team Description Paper | 特种应用与产品 | https://arxiv.org/abs/2612.17670
 - RobotDLSS: Sim-to-Real Rendering from Reference Images | 基础软件与系统 | https://arxiv.org/abs/2612.14021
+- HArMo: Keypose-Guided Hand Articulated Motion Forecasting in Egocentric Views | 小脑与运动控制 | https://arxiv.org/abs/2612.17691
+- bagwatch — a lightweight, pure-Python O(1)-RAM CLI for auditing ROS 2 .mcap bags (sensor freezes, system hitches, stalls, crash-bag recovery) | 基础软件与系统 | https://discourse.openrobotics.org/t/bagwatch-a-lightweight-pure-python-o-1-ram-cli-for-auditing-ros-2-mcap-bags-sensor-freezes-system-hitches-stalls-crash-bag-recovery/60924
 - Interested in Open Robotics and GSoC 2027 | 基础软件与系统 | https://discourse.openrobotics.org/t/interested-in-open-robotics-and-gsoc-2027/60922
 - thomasthelliez/robotics-engineering-examples | 基础软件与系统 | https://github.com/thomasthelliez/robotics-engineering-examples
 - Aerial Robotics Meeting - December 17th 2026 | 基础软件与系统 | https://discourse.openrobotics.org/t/aerial-robotics-meeting-december-17th-2026/60853
@@ -455,6 +459,7 @@
 - Motion-Predictive Foothold Control for Quadruped Locomotion on Oscillating and Non-Inertial Platforms | 小脑与运动控制 | https://eccsubmit.com/index.php/congress/article/view/251
 - Consensus-based path planning for UAV swarms under multiple constraints: A review | 感知建图与导航 | https://doi.org/10.11591/ijra.v15i3.pp621-638
 - AUTONOMOUS ROBOTIC EXPLORATION AND ARTIFACT LOCALIZATION IN SUBTERRANEAN ENVIRONMENTS | 感知建图与导航 | https://doi.org/10.36306/konjes.1766861
+- A Modular ROS2-Based Robotic Platform for Autonomous Indoor Navigation and Inspection | 基础软件与系统 | https://doi.org/10.1109/miprorobotics70521.2026.11761636
 - Foresight Residual RL for Long-Horizon Robot Manipulation with Vision-Language-Action Models | 小脑与运动控制 | https://doi.org/10.1109/iros61738.2026.11777179
 - Vision‐Language‐Action Models for Embodied Artificial Intelligence: A Comprehensive Survey | 大脑与具身智能 | https://doi.org/10.1002/rob.70340
 - CARO: Contact-Agnostic Residual Observation for Zero-Shot Robust Quadruped Locomotion | 小脑与运动控制 | http://arxiv.org/abs/2608.24217v1
@@ -483,6 +488,7 @@
 - A Unified Local Risk Map for Uncertainty-Aware Mobile Robot Navigation in Cluttered and Dynamic Environments | 感知建图与导航 | https://doi.org/10.3390/s26123900
 - LoComposition: Terrain-Adaptive Energy-Efficient Quadruped Locomotion without Gait Priors | 小脑与运动控制 | http://arxiv.org/abs/2606.15896v1
 - Optimization and Experimental Evaluation of a Legged Robot Mechanism Based on Task Space Partitioning | 小脑与运动控制 | https://doi.org/10.3390/fractalfract10060401
+- NavWAM: A Navigation World Action Model for Goal-Conditioned Visual Navigation | 感知建图与导航 | https://doi.org/10.48550/arxiv.2606.13494
 - Design and Greenhouse Sensing-Layer Validation of a Low-Cost Modular Agricultural Robot for Environmental Sensing, Telemetry and Remote Supervision in Precision Agriculture | 特种应用与产品 | https://doi.org/10.3390/agronomy16121139
 - EgoExo++: Integrating on-demand exocentric visuals with 2.5D ground surface estimation for interactive teleoperation of underwater ROVs | 感知建图与导航 | https://doi.org/10.1177/02783649261455065
 - QuadVerse: An Integrated Framework Aligning Visual-Physical Reality for Quadruped Simulation | 基础软件与系统 | https://doi.org/10.48550/arxiv.2606.07118
@@ -1126,5 +1132,3 @@
 - Accurate and Robust Object SLAM With 3D Quadric Landmark Reconstruction in Outdoors | 感知建图与导航 | https://doi.org/10.1109/lra.2021.3137896
 - Robert McNeill Alexander. 7 July 1934—21 March 2016 | 小脑与运动控制 | https://doi.org/10.1098/rsbm.2021.0030
 - Crab-inspired compliant leg design method for adaptive locomotion of a multi-legged robot | 硬件与防爆 | https://doi.org/10.1088/1748-3190/ac45e6
-- Hand-Eye Calibration of EOD Robot by Solving the AXB = YCZD Problem | 感知建图与导航 | https://doi.org/10.1109/access.2021.3136850
-- Special Issue on Field Robotics with Vision Systems | 感知建图与导航 | https://doi.org/10.20965/jrm.2021.p1215
