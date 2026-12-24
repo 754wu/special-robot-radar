@@ -2,16 +2,21 @@
 
 模型最多审核两次，首次复核后第4至第7天安排二次复核；若API额度或故障未能及时执行则持续优先重试。两次后仍不明确的资源列于此处。
 
-- 资源数量：1176
+- 资源数量：1179
 
+- darshmenon/quadruped-robotics-stack | 基础软件与系统 | https://github.com/darshmenon/quadruped-robotics-stack
+- Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies | 大脑与具身智能 | https://arxiv.org/abs/2611.26855
 - drtikov/microbrainsforagents | 基础软件与系统 | https://github.com/drtikov/microbrainsforagents
 - FOSDEM 2027: Robotics & Simulation Devroom, schedule | 基础软件与系统 | https://discourse.openrobotics.org/t/fosdem-2027-robotics-simulation-devroom-schedule/61175
 - guma-robots/unitree-layered-semantic-map | 基础软件与系统 | https://github.com/guma-robots/unitree-layered-semantic-map
 - Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition | 大脑与具身智能 | https://arxiv.org/abs/2612.24290
+- PhysPony: Physics-Aware Global Horse Motion Reconstruction from In-the-Wild Videos | 感知建图与导航 | https://arxiv.org/abs/2612.29285
 - DriftOPD: Sequence-Level Reverse-KL Distillation for One-Step VLA Policies | 小脑与运动控制 | https://arxiv.org/abs/2610.00317
 - Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation | 大脑与具身智能 | https://arxiv.org/abs/2612.19032
 - VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms | 基础软件与系统 | https://arxiv.org/abs/2612.13613
 - COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks | 基础软件与系统 | https://arxiv.org/abs/2612.27404
+- Saidao: a free test bench for robots using the Hospital Controller (ROS 2 Jazzy) | 基础软件与系统 | https://discourse.openrobotics.org/t/saidao-a-free-test-bench-for-robots-using-the-hospital-controller-ros-2-jazzy/61111
+- [Open Hardware] Micro LIO: A Compact, RPi-Cam-Sized 3D ToF LiDAR + IMU Module (VL53L9CX + LSM6DSV16X) with ROS 2 Driver | 硬件与防爆 | https://discourse.openrobotics.org/t/open-hardware-micro-lio-a-compact-rpi-cam-sized-3d-tof-lidar-imu-module-vl53l9cx-lsm6dsv16x-with-ros-2-driver/61107
 - A Reconfigurable Tracked Robot for Enhanced Obstacle Traversal Through Movable Articulation Point and Internal Mass Relocation | 硬件与防爆 | https://arxiv.org/abs/2608.07624
 - Correct Me (Not): Effect of Robot Motion Predictability on Human Corrections | 大脑与具身智能 | https://arxiv.org/abs/2612.26165
 - Is ROS 2 / Nav2 commonly used for open-source quadrupeds, or what are the alternatives? | 基础软件与系统 | https://discourse.openrobotics.org/t/is-ros-2-nav2-commonly-used-for-open-source-quadrupeds-or-what-are-the-alternatives/61045
@@ -20,6 +25,7 @@
 - Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video | 基础软件与系统 | https://arxiv.org/abs/2612.24835
 - Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation | 大脑与具身智能 | https://arxiv.org/abs/2611.26341
 - Bio‐Inspired Robotic Leg with Electrically Tunable Mechanical Impedance for Sub‐Millisecond Perturbation Response | 小脑与运动控制 | https://doi.org/10.1002/advs.79292
+- The crossroads of vision-guided autonomy in endoscopic surgical robotics: a review of achievements, clinical gaps, and embodied intelligence | 感知建图与导航 | https://doi.org/10.55092/rl20260031
 - survive-in-night/SteadyBot | 基础软件与系统 | https://github.com/survive-in-night/SteadyBot
 - Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments | 感知建图与导航 | https://arxiv.org/abs/2612.20830
 - TTRG-Planner: A Robust Multi-Story Global Path Planner | 感知建图与导航 | https://arxiv.org/abs/2612.22667
@@ -43,10 +49,10 @@
 - Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding | 小脑与运动控制 | https://arxiv.org/abs/2612.16946
 - A Morphological Framework for Autonomous Agricultural Platforms: Review and Analysis | 基础软件与系统 | https://doi.org/10.1002/rob.70398
 - Humobot1812/CAVE_DIVER_6_Wheeled_Rover | 特种应用与产品 | https://github.com/Humobot1812/CAVE_DIVER_6_Wheeled_Rover
-- darshmenon/quadruped-robotics-stack | 基础软件与系统 | https://github.com/darshmenon/quadruped-robotics-stack
 - melanicandra/ASRC-Project-1 | 感知建图与导航 | https://github.com/melanicandra/ASRC-Project-1
 - NablaEngine: Efficient Differentiable Simulation with Exact Gradients of Convex Soft-Contact Dynamics for Robotics | 基础软件与系统 | https://arxiv.org/abs/2612.14423
 - AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots | 基础软件与系统 | https://arxiv.org/abs/2612.15111
+- PREM: Prediction-Regulated Recurrent Memory for Robot Manipulation | 小脑与运动控制 | https://arxiv.org/abs/2611.00634
 - AMM: An Aerial–Terrestrial Morphing Mobile Robot with Foldable Landing Gear | 小脑与运动控制 | https://doi.org/10.3390/act15120658
 - Running the Universal Robots ROS 2 driver on the camera: OAK 4 Lite ToF on a UR7e wrist | 特种应用与产品 | https://discourse.openrobotics.org/t/running-the-universal-robots-ros-2-driver-on-the-camera-oak-4-lite-tof-on-a-ur7e-wrist/60761
 - som-anshu/house_cleaner_ws | 特种应用与产品 | https://github.com/som-anshu/house_cleaner_ws
@@ -176,7 +182,6 @@
 - EgoSurgHands: An Egocentric 3D Hand Pose Dataset & Benchmark for Open Surgery Training | 基础软件与系统 | https://arxiv.org/abs/2611.27101
 - TrajRealm: A Large-Scale Point Tracking Dataset with Diverse Dynamics | 基础软件与系统 | https://arxiv.org/abs/2611.27136
 - Grana: Compositional Reward Modeling for Long-Horizon Robot Manipulation | 大脑与具身智能 | https://arxiv.org/abs/2611.24926
-- Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies | 大脑与具身智能 | https://arxiv.org/abs/2611.26855
 - rokbenko/quackd | 基础软件与系统 | https://github.com/rokbenko/quackd
 - Recent advances in multi-agent human trajectory prediction: A comprehensive review | 大脑与具身智能 | https://doi.org/10.1177/02783649261505482
 - Mobile ROS: an open-source ROS 2 app for your phone | 基础软件与系统 | https://discourse.openrobotics.org/t/mobile-ros-an-open-source-ros-2-app-for-your-phone/60045
@@ -829,6 +834,7 @@
 - Quadruped Robot’s Gait Planning and Kinematic Analysis | 小脑与运动控制 | https://doi.org/10.54254/2755-2721/111/2024ch0116
 - A Comprehensive Review of UAV-UGV Collaboration: Advancements and Challenges | 基础软件与系统 | https://doi.org/10.3390/jsan13060081
 - Point clouds to as-built two-node wireframe digital twin: a novel method to support autonomous robotic inspection | 感知建图与导航 | https://doi.org/10.1007/s43684-024-00082-w
+- A Review of Simultaneous Localization and Mapping Algorithms Based on Lidar | 感知建图与导航 | https://doi.org/10.20944/preprints202411.2260.v1
 - Garment Recognition and Reconstruction Using Object Simultaneous Localization and Mapping | 感知建图与导航 | https://doi.org/10.3390/s24237622
 - Review of Self-Learning Systems Based on End-to-End Deep Learning in Bionic Robots | 小脑与运动控制 | https://doi.org/10.54254/2755-2721/97/20241337
 - Motion Control of Wheel-Legged Robots: Theoretical and Experimental Validation | 小脑与运动控制 | https://doi.org/10.1109/ifeea64237.2024.10878627
@@ -1177,6 +1183,3 @@
 - Human-Aware Robot Navigation Based on Asymmetric Gaussian Model | 感知建图与导航 | https://doi.org/10.1109/robio54168.2021.9739433
 - A multi‐objective approach for local path planning of autonomous mobile robot based on metaheuristics | 感知建图与导航 | https://doi.org/10.1002/cpe.6801
 - Gait Transition from Pacing by a Quadrupedal Simulated Model and Robot with Phase Modulation by Vestibular Feedback | 小脑与运动控制 | https://doi.org/10.3390/robotics11010003
-- Unmanned Aerial Vehicles Motion Control with Fuzzy Tuning of Cascaded-PID Gains | 小脑与运动控制 | https://doi.org/10.3390/machines10010012
-- Fast and Robust Registration of Partially Overlapping Point Clouds | 感知建图与导航 | https://doi.org/10.1109/lra.2021.3137888
-- Accurate and Robust Object SLAM With 3D Quadric Landmark Reconstruction in Outdoors | 感知建图与导航 | https://doi.org/10.1109/lra.2021.3137896
