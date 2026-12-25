@@ -28941,5 +28941,296 @@
     "main_contribution": "变刚度运动控制管线通过QP协调柔性与接触力实现稳健行走",
     "model_confidence": "HIGH",
     "source": "OpenRouter free router (metadata only)"
+  },
+  "53c7053a3df6f994ff1a2f33203991ccab9a11ce0db33d8ce9de775e32f6f30b": {
+    "primary_category": "小脑与运动控制",
+    "secondary_categories": [],
+    "reason": "完成轮足机器人控制的雅可比纠偏变量重采样修复和低摩擦域随机化验证",
+    "needs_review": true,
+    "main_contribution": "轮足机器人控制的VMC雅可比纠偏DreamWaQ变量重采样修复低摩擦DR与Sim2Sim闭环验证",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "bc02327e55dd3950868bdce5cd8237139b0368eb447d314b4b5734b78317551b": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "招聘启事仅列出ROS2包和数据集的计划开发",
+    "needs_review": true,
+    "main_contribution": "不确定性表型估计与视图自适应规划的ROS2包和数据集",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "a4a3ea82175845337e1a4f35884e2d939df6c9de8878498a3b9e6ac6f46e22e8": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "用Rust重写ROS2命令行并新增诊断和MCP接口",
+    "needs_review": false,
+    "main_contribution": "Rust重写ROS2 CLI并新增诊断命令和MCP接口",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "5a0e2aac175151f34ed7241762c86ccbb0cd2a04ee7d0eda9368b3e475ffd87a": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "标题抽象仅描述招聘职位，未包含具体研究贡献或技术输出，无法依据规则分类，需审查",
+    "needs_review": true,
+    "main_contribution": "无",
+    "model_confidence": "LOW",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "7f6a716de32baae8391ceae7c2a9dbe4bdf6d2f40e388600b73fabf4ea7a3b6c": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "提出离散流匹配视觉语言动作迭代生成方法，利用概率速度场动态更新完整动作序列",
+    "needs_review": false,
+    "main_contribution": "离散流匹配VLA迭代动作生成方法",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "ccb67321c06898ee961f4b330ab71dfe8dd0be0acc5fe99bf97b31aa34eef0cc": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "提出结合视频生成与三维引导的混合神经网络模拟器，实现跨具身预训练",
+    "needs_review": true,
+    "main_contribution": "结合视频生成与三维引导的混合神经网络模拟器",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "6c0b780d9f6eb77d1006ef51dc663a8c305d7e95539483c62ae9018b31ec1443": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "提出新型干扰感知任务效率评估基准套件，用于机器人执行成本系统化分析",
+    "needs_review": false,
+    "main_contribution": "EmbodiedPerf benchmark suite and interference-aware task efficiency evaluation methodology",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "3d5670dccb2d12a337ee7777b0bcb698fca03198958976534ea247e837628aef": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "提出半监督逆动力学模型，利用人视频生成机器人动作伪标签以支持跨具身学习",
+    "needs_review": false,
+    "main_contribution": "Semi-supervised inverse dynamics model for cross-embodiment robot action label generation from human videos",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "e44d2b2095806cc8a036604371397c0c1d6b37a906a9e0f54255df9040ac2158": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "提出高效egocentric视频标签方法，利用运动矢量替代同时定位建图实现头手姿态快速标注",
+    "needs_review": false,
+    "main_contribution": "Blink egocentric video labeling pipeline using motion vectors for efficient head/hand pose annotation",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "0dfbea23a12031b38b2b674d23f8b2facdd2dee4738640aecae43783d8c0d5b7": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "提出基于有限时间不变集的自适应抽样运动规划算法，实现动态环境下的长程反馈规划",
+    "needs_review": true,
+    "main_contribution": "提出基于有限时间不变集的自适应抽样运动规划算法，实现动态环境下的长程反馈规划",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "dd50ef4bec4d216d397adc803b598b4685bcad6b87c3675ac49103b5ec89193c": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "内容为ROS 2入门手册，未呈现新算法或软件工具的主要交付物",
+    "needs_review": true,
+    "main_contribution": "内容为ROS 2入门手册，未呈现新算法或软件工具的主要交付物",
+    "model_confidence": "LOW",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "5a8608a61f34b00791d266e0029600761c124731a713e18df2e179d375ce1c34": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "ROS导航架构综述，涵盖建图、定位、路径规划与恢复行为，主攻导航。",
+    "needs_review": false,
+    "main_contribution": "ROS导航系统架构、建图定位与路径规划方法的综述框架",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "8ea5f6fd889ee01699036a3e567ba963d291a4ad60818fb7b1e8975f51b51029": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "室内导航SLAM文献范围综述，整合路径规划、传感器融合与深度学习技术框架。",
+    "needs_review": false,
+    "main_contribution": "室内自主导航SLAM与路径规划传感器融合文献的范围综述分析框架",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "f532d9cdf5daabb464819d267d972dc3c5d652b1c9713cc83b7b34066ea16121": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "长程移动操作失效诊断，提出失败引导智能体干预与演示规划指导，侧重任务推理。",
+    "needs_review": true,
+    "main_contribution": "长程移动操作失效诊断与失败引导的VLA智能体干预规划方法",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "13477b3df831b3c43bd390e4af0ceb1bfdefd55e660e210c09767bab43ed296e": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "安全导向RL导航框架，利用CBF约束实现动态障碍避障",
+    "needs_review": false,
+    "main_contribution": "安全导向RL导航框架，利用CBF约束实现动态障碍避障",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "6c575e53d7034c037c235b19496bba05466aa5a075cad2a592d9197067121b1a": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "标题仅说明导航系统设计，未提供具体创新方法或可验证的技术输出",
+    "needs_review": true,
+    "main_contribution": "标题仅说明导航系统设计，未提供具体创新方法或可验证的技术输出",
+    "model_confidence": "LOW",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "8b1512465eb95795617887cd0b50ae64977eb9e2267ccf809996aef7b8b86507": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "学习混合行为规划框架，结合RL与全身优化生成38关节运动库",
+    "needs_review": true,
+    "main_contribution": "学习混合行为规划框架，结合RL与全身优化生成38关节运动库",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "937ba199bba21e62c30c4a55ad7d118ed1575df5b8a9d5c2088350854b74d771": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "层级开放词汇三维场景图语言锚定机器人导航",
+    "needs_review": false,
+    "main_contribution": "Hierarchical open-vocabulary 3D scene graphs for language-grounded navigation",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "7574ea368a6c63276a95de8f3245ebe0006c1ae8299faa3f3b41a207ae06c55c": {
+    "primary_category": "小脑与运动控制",
+    "secondary_categories": [],
+    "reason": "基于高阶形态先验的退化肢行走整体身体补偿方法",
+    "needs_review": true,
+    "main_contribution": "Higher-order morphology prior for quadruped RL under actuator degradation",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "4744c2094180202a9a5be4df3438c9ecc1af3e16d12ffe30a1a64f6e1d403f4e": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "发布大规模异构多机器人建图数据集并实测通信测量",
+    "needs_review": false,
+    "main_contribution": "NeuROAM large-scale heterogeneous multi-robot SLAM dataset with real communication measurements",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "1983ee854ca56096e94131d23694eab10f7b927b85417d8c989c798298754de9": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "提出全景VLN框架，侧重圆形空间推理与主动感知，属普通导航而非具身大脑。",
+    "needs_review": false,
+    "main_contribution": "环形空间推理的全景视觉语言导航框架OrbitVLN",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "c9a479da9093ae22c58dbae91cd6faf20e42b596f8db09b20c6298dc1a3806c5": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "综述论文，未提出新导航算法或系统，仅讨论现有路径规划与避障方法。",
+    "needs_review": true,
+    "main_contribution": "非结构化地形避障与轨迹优化方法综述",
+    "model_confidence": "LOW",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "f40aa26d265f88edf0d5f9f981228ae0ae6ced355944ea021a50a11b56eff97e": {
+    "primary_category": "基础软件与系统",
+    "secondary_categories": [],
+    "reason": "主要交付物是包含203场景与247人类化身的社交导航基准数据集。",
+    "needs_review": false,
+    "main_contribution": "基于3DGS的视觉社交导航场景基准SONG",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "bc342a86f7150e7de28f51b36df4f921a9539bc4d0d008293d6d83e51f2c4741": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "基于实验表征噪声协方差矩阵的四状态EKF定位算法，旨在低成本AMR的LiDAR导航与位置估计，属于导航范畴而非具身大脑贡献。",
+    "needs_review": false,
+    "main_contribution": "四状态实验表征噪声协方差矩阵的EKF定位导航算法",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "cd57c0ba0225b25611144ec33525e42bf82ef9260e14100bb02b47fa43a89ef4": {
+    "primary_category": "大脑与具身智能",
+    "secondary_categories": [],
+    "reason": "方案基智能体通过多物理场经验抽象物理模式，非单纯使用VLM/VLA，符合具身大脑范畴。",
+    "needs_review": true,
+    "main_contribution": "多物理场经验抽象的模式思维智能体",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "5387e90ced5d6cea21e156f4ca193c35fe4d6c2bdd97263dc1f2bb4a61c82458": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "VLN任务中的拓扑图内存结构改进导航规划，非具身大脑核心贡献。",
+    "needs_review": false,
+    "main_contribution": "基于自组织共振理论的SMART拓扑记忆模型",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "471f99030f385a9ec9b6f4fad2aa032e836d6326fabc06c8b55cb3b64e82f269": {
+    "primary_category": "小脑与运动控制",
+    "secondary_categories": [],
+    "reason": "该研究提出串抛一腿机器人仿真并实现自适应笛卡尔阻抗控制",
+    "needs_review": false,
+    "main_contribution": "进化强化学习串抛一腿机器人仿真与自适应笛卡尔阻抗控制",
+    "model_confidence": "MEDIUM",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "b99364972285f061e6315d3fea3627a7d870582546d8191555136d6e56f461c7": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "该研究提出时空语义几何一致观测方法并构建导航安全护盾",
+    "needs_review": false,
+    "main_contribution": "时空语义几何一致观测方法推动仿真到真实导航",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
+  },
+  "8b456bdfb7af1a44b10cd3bc54c75206d1ac2f031111fbe2166e35feed47cf86": {
+    "primary_category": "感知建图与导航",
+    "secondary_categories": [],
+    "reason": "该研究提出混合采样与粒子群的最短平滑路径规划算法",
+    "needs_review": true,
+    "main_contribution": "混合采样与粒子群生成的最短平滑路径规划算法",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "b5f9970f2300f9e4b44130c72dfd3826746f6679b27d5643bd577e36c7210d3d": {
+    "primary_category": "小脑与运动控制",
+    "secondary_categories": [],
+    "reason": "基于可微世界模型的安全约束策略双层优化学习",
+    "needs_review": true,
+    "main_contribution": "基于双层约束RL的安全整体身控制框架与前向不变集合合成",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)",
+    "evidence_warning": "理由无法通过标题摘要关键词交叉验证"
+  },
+  "69ae60618c56e67b36987aababf7802349c4435437f405d68bdd4ae59cdc1cf9": {
+    "primary_category": "硬件与防爆",
+    "secondary_categories": [],
+    "reason": "设计集成多段柔性尾部机构验证爬行四足机器人行走稳定性机动性增效",
+    "needs_review": false,
+    "main_contribution": "多段柔性尾部机构的变刚度设计及其在爬行四足机器人行走中的稳定性与机动性增效",
+    "model_confidence": "HIGH",
+    "source": "OpenRouter free router (metadata only)"
   }
 }

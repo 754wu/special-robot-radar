@@ -2,22 +2,22 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2948；出现一项或以上疑点：1388。
+总资源：2972；出现一项或以上疑点：1410。
 
 ## 分类数量
 
-- 感知建图与导航: 1000
-- 小脑与运动控制: 836
-- 基础软件与系统: 404
-- 大脑与具身智能: 257
+- 感知建图与导航: 1003
+- 小脑与运动控制: 841
+- 基础软件与系统: 414
+- 大脑与具身智能: 261
 - 特种应用与产品: 235
-- 硬件与防爆: 216
+- 硬件与防爆: 218
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1268
+- EXISTING_REVIEW: 1291
 - THIN_ABSTRACT: 185
-- HW_NO_EVIDENCE: 45
+- HW_NO_EVIDENCE: 46
 - SOFT_ALGORITHM: 21
 - HW_ALGORITHM: 12
 - BRAIN_POLICY_REVIEW: 9
@@ -28,19 +28,19 @@
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1268 条）
+### EXISTING_REVIEW（1291 条）
+- CountryRat/wl-vmc-rl | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/CountryRat/wl-vmc-rl
+- Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.13137
+- NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.40204
+- DFM-VLA: Iterative Action Refinement for Robot Manipulation via Discrete Flow Matching | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2603.26320
+- PiP-X revisited: Online global feedback motion planning in dynamic workspaces using forward reachable funnels | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.40079
+- MoRA-World: A World Robots Can Practice In | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.40964
+- dConstruct Robotics (Singapore) - Robotics Autonomy Engineer | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/dconstruct-robotics-singapore-robotics-autonomy-engineer/61443
+- Postdoc in Robotics and Geospatial AI (aerial + ground robots, ROS 2), Saint Louis University, USA | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/postdoc-in-robotics-and-geospatial-ai-aerial-ground-robots-ros-2-saint-louis-university-usa/61435
 - darshmenon/quadruped-robotics-stack | 当前：基础软件与系统 | 建议：待复核 | https://github.com/darshmenon/quadruped-robotics-stack
 - Happy Holidays from Open-RMF: Next-Gen Prototype Demos | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/happy-holidays-from-open-rmf-next-gen-prototype-demos/61407
 - RoboChief: A Highly Dynamic Holonomic Robot Platform for Logistics and Multi-Robot Research | 当前：硬件与防爆 | 建议：待复核 | https://arxiv.org/abs/2612.38854
 - Differentiable evolution of agile agents | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.39717
-- Coordinated Control of Multiple Construction Machines Using LLM-Generated Behavior Trees with Flag-Based Synchronization | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2602.01041
-- Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2611.26855
-- MARPLE: Large Language Models Are Scalable Robot Policy Learners | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.39169
-- Risk-based maintenance prediction using enriched digital twins: PUNDIT project demo – January 11, 2027 | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/risk-based-maintenance-prediction-using-enriched-digital-twins-pundit-project-demo-january-11-2027/61381
-- Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.36361
-- World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.36783
-- Ego4Wrist: What the Wrist Sees from Egocentric Videos | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.37306
-- APREBot: Active Perception System for Reflexive Evasion Robot | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2509.24733
 ### THIN_ABSTRACT（185 条）
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation | 当前：感知建图与导航 | 建议：待复核 | https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation
@@ -54,7 +54,7 @@
 - jinyang-ops/go2-sim-test-bench | 当前：基础软件与系统 | 建议：待复核 | https://github.com/jinyang-ops/go2-sim-test-bench
 - sujaypaul27/Firefighting-Robot-AquaFlare | 当前：特种应用与产品 | 建议：待复核 | https://github.com/sujaypaul27/Firefighting-Robot-AquaFlare
 - coverMoon/quadruped_control | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/coverMoon/quadruped_control
-### HW_NO_EVIDENCE（45 条）
+### HW_NO_EVIDENCE（46 条）
 - nacibulkeCZ/bricq | 当前：硬件与防爆 | 建议：待复核 | https://github.com/nacibulkeCZ/bricq
 - aghasalim/electroclimb | 当前：硬件与防爆 | 建议：待复核 | https://github.com/aghasalim/electroclimb
 - Design and Development of a Modular Pipe-Inspection Robot with Interchangeable Locomotion Systems | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.54327/set2027/v7.i1.433
@@ -112,7 +112,7 @@
 - Efficient multitask learning with an embodied predictive model for door opening and entry with whole-body control | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://doi.org/10.1126/scirobotics.aax8177
 ### NAV_AGENT_REVIEW（2 条）
 - Does Research-Paper Context Improve LLM-Generated Quadruped Navigation? An Exploratory Simulation Study | 当前：感知建图与导航 | 建议：大脑与具身智能（待复核）；待复核 | https://arxiv.org/abs/2611.32381
-- Self-Organizing Memory Based on Adaptive Resonance Theory for Vision and Language Navigation | 当前：感知建图与导航 | 建议：大脑与具身智能（待复核） | https://doi.org/10.3390/math11194192
+- Self-Organizing Memory Based on Adaptive Resonance Theory for Vision and Language Navigation | 当前：感知建图与导航 | 建议：大脑与具身智能（待复核）；待复核 | https://doi.org/10.3390/math11194192
 ### APP_ALGORITHM（2 条）
 - Inspection Robot of Industrial Park Plant Based on Deep Learning | 当前：特种应用与产品 | 建议：具体算法主类 | https://doi.org/10.25236/ajets.2024.070215
 - An Indoor Autonomous Inspection and Firefighting Robot Based on SLAM and Flame Image Recognition | 当前：特种应用与产品 | 建议：具体算法主类；待复核 | https://doi.org/10.3390/fire6030093
