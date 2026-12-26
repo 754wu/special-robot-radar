@@ -2,33 +2,35 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2972；出现一项或以上疑点：1410。
+总资源：2978；出现一项或以上疑点：1424。
 
 ## 分类数量
 
 - 感知建图与导航: 1003
-- 小脑与运动控制: 841
-- 基础软件与系统: 414
-- 大脑与具身智能: 261
-- 特种应用与产品: 235
+- 小脑与运动控制: 840
+- 基础软件与系统: 415
+- 大脑与具身智能: 265
+- 特种应用与产品: 237
 - 硬件与防爆: 218
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1291
+- EXISTING_REVIEW: 1307
 - THIN_ABSTRACT: 185
 - HW_NO_EVIDENCE: 46
-- SOFT_ALGORITHM: 21
+- SOFT_ALGORITHM: 22
 - HW_ALGORITHM: 12
 - BRAIN_POLICY_REVIEW: 9
 - BRAIN_CONTROL: 6
 - NAV_AGENT_REVIEW: 2
 - APP_ALGORITHM: 2
-- NAV_AGENT: 1
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1291 条）
+### EXISTING_REVIEW（1307 条）
+- Tahsinnazar/TerraWalkDogRobAI | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/Tahsinnazar/TerraWalkDogRobAI
+- Jokejoker-designer/real2dsim | 当前：基础软件与系统 | 建议：待复核 | https://github.com/Jokejoker-designer/real2dsim
+- wei-hsuan-cheng/legged_robot_teleop | 当前：基础软件与系统 | 建议：待复核 | https://github.com/wei-hsuan-cheng/legged_robot_teleop
 - CountryRat/wl-vmc-rl | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/CountryRat/wl-vmc-rl
 - Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.13137
 - NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.40204
@@ -38,9 +40,6 @@
 - dConstruct Robotics (Singapore) - Robotics Autonomy Engineer | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/dconstruct-robotics-singapore-robotics-autonomy-engineer/61443
 - Postdoc in Robotics and Geospatial AI (aerial + ground robots, ROS 2), Saint Louis University, USA | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/postdoc-in-robotics-and-geospatial-ai-aerial-ground-robots-ros-2-saint-louis-university-usa/61435
 - darshmenon/quadruped-robotics-stack | 当前：基础软件与系统 | 建议：待复核 | https://github.com/darshmenon/quadruped-robotics-stack
-- Happy Holidays from Open-RMF: Next-Gen Prototype Demos | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/happy-holidays-from-open-rmf-next-gen-prototype-demos/61407
-- RoboChief: A Highly Dynamic Holonomic Robot Platform for Logistics and Multi-Robot Research | 当前：硬件与防爆 | 建议：待复核 | https://arxiv.org/abs/2612.38854
-- Differentiable evolution of agile agents | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.39717
 ### THIN_ABSTRACT（185 条）
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation | 当前：感知建图与导航 | 建议：待复核 | https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation
@@ -67,7 +66,7 @@
 - Huzaifa-Rahim-Malik/12-DOF-Quadrupled-Dog | 当前：硬件与防爆 | 建议：待复核 | https://github.com/Huzaifa-Rahim-Malik/12-DOF-Quadrupled-Dog
 - We made a new ROS robot: Mini Pupper 4 | 当前：硬件与防爆 | 建议：待复核 | https://discourse.openrobotics.org/t/we-made-a-new-ros-robot-mini-pupper-4/59197
 - Enhanced Acoustic Adhesion Enabling Agile and Small Wall‐Climbing Robot Design With Anisotropic Origami Structure | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.1002/advs.78084
-### SOFT_ALGORITHM（21 条）
+### SOFT_ALGORITHM（22 条）
 - Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigation? | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://arxiv.org/abs/2611.38808
 - AGROS: An Integrated Multimodal AI Framework for Autonomous Navigation, Robotic Manipulation, and Intelligent Task Automation | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://doi.org/10.26434/chemrxiv.15012903/v1
 - iit-DLSLab/basic-locomotion-isaaclab | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://github.com/iit-DLSLab/basic-locomotion-isaaclab
@@ -116,5 +115,3 @@
 ### APP_ALGORITHM（2 条）
 - Inspection Robot of Industrial Park Plant Based on Deep Learning | 当前：特种应用与产品 | 建议：具体算法主类 | https://doi.org/10.25236/ajets.2024.070215
 - An Indoor Autonomous Inspection and Firefighting Robot Based on SLAM and Flame Image Recognition | 当前：特种应用与产品 | 建议：具体算法主类；待复核 | https://doi.org/10.3390/fire6030093
-### NAV_AGENT（1 条）
-- ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation | 当前：感知建图与导航 | 建议：大脑与具身智能 | https://arxiv.org/abs/2612.02981
