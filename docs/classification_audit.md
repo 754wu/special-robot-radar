@@ -2,32 +2,32 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2978；出现一项或以上疑点：1424。
+总资源：2993；出现一项或以上疑点：1434。
 
 ## 分类数量
 
-- 感知建图与导航: 1003
-- 小脑与运动控制: 840
-- 基础软件与系统: 415
-- 大脑与具身智能: 265
+- 感知建图与导航: 1000
+- 小脑与运动控制: 850
+- 基础软件与系统: 419
+- 大脑与具身智能: 269
 - 特种应用与产品: 237
 - 硬件与防爆: 218
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1307
+- EXISTING_REVIEW: 1317
 - THIN_ABSTRACT: 185
 - HW_NO_EVIDENCE: 46
-- SOFT_ALGORITHM: 22
+- SOFT_ALGORITHM: 25
 - HW_ALGORITHM: 12
-- BRAIN_POLICY_REVIEW: 9
-- BRAIN_CONTROL: 6
+- BRAIN_POLICY_REVIEW: 8
+- BRAIN_CONTROL: 5
 - NAV_AGENT_REVIEW: 2
 - APP_ALGORITHM: 2
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1307 条）
+### EXISTING_REVIEW（1317 条）
 - Tahsinnazar/TerraWalkDogRobAI | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/Tahsinnazar/TerraWalkDogRobAI
 - Jokejoker-designer/real2dsim | 当前：基础软件与系统 | 建议：待复核 | https://github.com/Jokejoker-designer/real2dsim
 - wei-hsuan-cheng/legged_robot_teleop | 当前：基础软件与系统 | 建议：待复核 | https://github.com/wei-hsuan-cheng/legged_robot_teleop
@@ -37,9 +37,9 @@
 - DFM-VLA: Iterative Action Refinement for Robot Manipulation via Discrete Flow Matching | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2603.26320
 - PiP-X revisited: Online global feedback motion planning in dynamic workspaces using forward reachable funnels | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.40079
 - MoRA-World: A World Robots Can Practice In | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.40964
+- From Trial Counts to Evidence: Effective Sample Sizes and a Reporting Standard for Real-Robot VLA Benchmarks | 当前：基础软件与系统 | 建议：待复核 | https://doi.org/10.5281/zenodo.25606950
 - dConstruct Robotics (Singapore) - Robotics Autonomy Engineer | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/dconstruct-robotics-singapore-robotics-autonomy-engineer/61443
 - Postdoc in Robotics and Geospatial AI (aerial + ground robots, ROS 2), Saint Louis University, USA | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/postdoc-in-robotics-and-geospatial-ai-aerial-ground-robots-ros-2-saint-louis-university-usa/61435
-- darshmenon/quadruped-robotics-stack | 当前：基础软件与系统 | 建议：待复核 | https://github.com/darshmenon/quadruped-robotics-stack
 ### THIN_ABSTRACT（185 条）
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation | 当前：感知建图与导航 | 建议：待复核 | https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation
@@ -66,7 +66,10 @@
 - Huzaifa-Rahim-Malik/12-DOF-Quadrupled-Dog | 当前：硬件与防爆 | 建议：待复核 | https://github.com/Huzaifa-Rahim-Malik/12-DOF-Quadrupled-Dog
 - We made a new ROS robot: Mini Pupper 4 | 当前：硬件与防爆 | 建议：待复核 | https://discourse.openrobotics.org/t/we-made-a-new-ros-robot-mini-pupper-4/59197
 - Enhanced Acoustic Adhesion Enabling Agile and Small Wall‐Climbing Robot Design With Anisotropic Origami Structure | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.1002/advs.78084
-### SOFT_ALGORITHM（22 条）
+### SOFT_ALGORITHM（25 条）
+- ai-path: Open-source (MIT) first-principles robotics & autonomy curriculum (Math/Lie Groups, Modern C++, 3D Vision, SLAM, Control & UAVs) | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://discourse.openrobotics.org/t/ai-path-open-source-mit-first-principles-robotics-autonomy-curriculum-math-lie-groups-modern-c-3d-vision-slam-control-uavs/61358
+- Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://arxiv.org/abs/2612.31680
+- CoEgoGuide: Learning Handler-Aware Navigation for Robot Guide Dogs from Paired Robot and Human Egocentric Views | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://arxiv.org/abs/2612.19403
 - Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigation? | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://arxiv.org/abs/2611.38808
 - AGROS: An Integrated Multimodal AI Framework for Autonomous Navigation, Robotic Manipulation, and Intelligent Task Automation | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://doi.org/10.26434/chemrxiv.15012903/v1
 - iit-DLSLab/basic-locomotion-isaaclab | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://github.com/iit-DLSLab/basic-locomotion-isaaclab
@@ -76,9 +79,6 @@
 - Rendering-Free Event Frame Simulation for Fast Reinforcement Learning of Autonomous Robot Navigation | 当前：基础软件与系统 | 建议：感知导航/小脑 | https://arxiv.org/abs/2610.37543
 - Towards Reinforcement Learning for Space Robotics: Fast Training and Reliable Real-World Transfer | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://arxiv.org/abs/2610.24241
 - 42 Gazebo Harmonic Simulation Worlds for Navigation, Exploration and SLAM workflows | 当前：基础软件与系统 | 建议：感知导航/小脑 | https://discourse.openrobotics.org/t/42-gazebo-harmonic-simulation-worlds-for-navigation-exploration-and-slam-workflows/58934
-- Spatial and Semantic Reasoning for LLM-Driven Robot Navigation via MCP | 当前：基础软件与系统 | 建议：感知导航/小脑 | https://doi.org/10.48550/arxiv.2609.27340
-- Open-DiffLoco: Open-Source Differentiable Learning for Deployable Blind Quadruped Locomotion | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | http://arxiv.org/abs/2608.02069v1
-- MRREP: Mixed Reality-Based Hand-Drawn Reference Path Editing Interface for Mobile Robot Navigation | 当前：基础软件与系统 | 建议：感知导航/小脑；待复核 | https://doi.org/10.1109/ro-man72286.2026.11714993
 ### HW_ALGORITHM（12 条）
 - Design, analysis, and implementation of ZER0: A low-cost, modular autonomous mobile robot vacuum cleaner using additive manufacturing and SLAM | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.11591/ijra.v15i4.pp902-912
 - GLAMDRING: Gait Learning And Morphology co-Design via Reinforcement LearnING of CPGs | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.48550/arxiv.2609.19452
@@ -92,8 +92,7 @@
 - PaTS-Wheel: A Passively-Transformable Single-Part Wheel for Mobile Robot Navigation on Unstructured Terrain | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.1109/lra.2024.3389828
 - DeforMoBot: A Bio-Inspired Deformable Mobile Robot for Navigation Among Obstacles | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.1109/lra.2023.3273393
 - Research on the Design of Omni-Directional Mobile Robot for Sound Seeking, Positioning and Navigation | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.1109/incet57972.2023.10170055
-### BRAIN_POLICY_REVIEW（9 条）
-- Learning Natural Quadruped Locomotion: Token by Token | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://doi.org/10.1088/1748-3190/aeceed
+### BRAIN_POLICY_REVIEW（8 条）
 - LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核） | https://arxiv.org/abs/2612.15247
 - AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing | 当前：大脑与具身智能 | 建议：小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2612.12289
 - ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation | 当前：大脑与具身智能 | 建议：小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2610.34370
@@ -102,8 +101,7 @@
 - MAPL: Multi-Objective Preference Learning for Robot Locomotion | 当前：大脑与具身智能 | 建议：小脑与运动控制（待复核）；待复核 | http://arxiv.org/abs/2606.25398v1
 - Neural Scene Representation for Locomotion on Structured Terrain | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://doi.org/10.1109/lra.2022.3184779
 - Efficient multitask learning with an embodied predictive model for door opening and entry with whole-body control | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://doi.org/10.1126/scirobotics.aax8177
-### BRAIN_CONTROL（6 条）
-- Learning Natural Quadruped Locomotion: Token by Token | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://doi.org/10.1088/1748-3190/aeceed
+### BRAIN_CONTROL（5 条）
 - LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核） | https://arxiv.org/abs/2612.15247
 - PointWalker: Mapless Quadruped Locomotion Directly From Raw LiDAR Point Clouds | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2610.15548
 - OIL: An Object Interaction Layer for Humanoid Whole-Body Control | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2610.14033

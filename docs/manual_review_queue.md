@@ -2,12 +2,13 @@
 
 模型最多审核两次，首次复核后第4至第7天安排二次复核；若API额度或故障未能及时执行则持续优先重试。两次后仍不明确的资源列于此处。
 
-- 资源数量：1193
+- 资源数量：1199
 
 - wei-hsuan-cheng/legged_robot_teleop | 基础软件与系统 | https://github.com/wei-hsuan-cheng/legged_robot_teleop
 - Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation | 小脑与运动控制 | https://arxiv.org/abs/2612.13137
 - darshmenon/quadruped-robotics-stack | 基础软件与系统 | https://github.com/darshmenon/quadruped-robotics-stack
 - Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies | 大脑与具身智能 | https://arxiv.org/abs/2611.26855
+- gaitOS: a ROS 2 framework for legged robots (Go2, R1, NAO) with MuJoCo, Gazebo, vendor interface emulation and learned policies | 基础软件与系统 | https://discourse.openrobotics.org/t/gaitos-a-ros-2-framework-for-legged-robots-go2-r1-nao-with-mujoco-gazebo-vendor-interface-emulation-and-learned-policies/61303
 - drtikov/microbrainsforagents | 基础软件与系统 | https://github.com/drtikov/microbrainsforagents
 - darshmenon/isaac-sim-robots | 基础软件与系统 | https://github.com/darshmenon/isaac-sim-robots
 - FOSDEM 2027: Robotics & Simulation Devroom, schedule | 基础软件与系统 | https://discourse.openrobotics.org/t/fosdem-2027-robotics-simulation-devroom-schedule/61175
@@ -20,6 +21,7 @@
 - VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms | 基础软件与系统 | https://arxiv.org/abs/2612.13613
 - MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers | 基础软件与系统 | https://arxiv.org/abs/2612.28923
 - COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks | 基础软件与系统 | https://arxiv.org/abs/2612.27404
+- Cloud–fog–edge collaborative digital twin for multi-objective scheduling in aircraft assembly workshops | 基础软件与系统 | https://doi.org/10.1080/27525783.2026.2779379
 - A Learning-Factory Implementation of a Cyber-Physical Pick-and-Place Process with Collaborative Mobile Robots and AIoT | 特种应用与产品 | https://doi.org/10.21203/rs.3.rs-12153183/v1
 - Saidao: a free test bench for robots using the Hospital Controller (ROS 2 Jazzy) | 基础软件与系统 | https://discourse.openrobotics.org/t/saidao-a-free-test-bench-for-robots-using-the-hospital-controller-ros-2-jazzy/61111
 - [Open Hardware] Micro LIO: A Compact, RPi-Cam-Sized 3D ToF LiDAR + IMU Module (VL53L9CX + LSM6DSV16X) with ROS 2 Driver | 硬件与防爆 | https://discourse.openrobotics.org/t/open-hardware-micro-lio-a-compact-rpi-cam-sized-3d-tof-lidar-imu-module-vl53l9cx-lsm6dsv16x-with-ros-2-driver/61107
@@ -37,6 +39,7 @@
 - TTRG-Planner: A Robust Multi-Story Global Path Planner | 感知建图与导航 | https://arxiv.org/abs/2612.22667
 - SeeBFM: Behavior Foundation Model That Sees | 大脑与具身智能 | https://arxiv.org/abs/2612.20633
 - PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs | 大脑与具身智能 | https://arxiv.org/abs/2612.21807
+- Learning Natural Quadruped Locomotion: Token by Token | 小脑与运动控制 | https://doi.org/10.1088/1748-3190/aeceed
 - SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation | 大脑与具身智能 | https://arxiv.org/abs/2612.25417
 - Privacy-Preserving SLAM Algorithms for Mobile Robots Operating in Sensitive Indoor Environments | 感知建图与导航 | https://doi.org/10.13052/jcsm2245-1439.15612
 - Mid-level Embedded Systems & Robotics Engineer (C++/Linux) @ TracFtech, São Paulo, Brazil (on-site) | 基础软件与系统 | https://discourse.openrobotics.org/t/mid-level-embedded-systems-robotics-engineer-c-linux-tracftech-sao-paulo-brazil-on-site/60972
@@ -52,6 +55,7 @@
 - Aerial Robotics Meeting - December 17th 2026 | 基础软件与系统 | https://discourse.openrobotics.org/t/aerial-robotics-meeting-december-17th-2026/60853
 - Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models | 大脑与具身智能 | https://arxiv.org/abs/2612.15069
 - Quantised GBP: Information Theoretic Compression For Multi-Robot Communication | 感知建图与导航 | https://arxiv.org/abs/2612.17096
+- Targeting World Models to Compromise Robot Learning Pipelines | 大脑与具身智能 | https://arxiv.org/abs/2606.09499
 - What Happens to the Goal? Distinct Failures of Policy Alignment in Goal Misgeneralization | 大脑与具身智能 | https://arxiv.org/abs/2610.19731
 - Adaptive Arbitration in Command Space for Target Following Under Passability Mismatch | 小脑与运动控制 | https://arxiv.org/abs/2612.16210
 - Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding | 小脑与运动控制 | https://arxiv.org/abs/2612.16946
@@ -141,6 +145,7 @@
 - batchplan-ros update: workcell collisions, planner controls, and batchplan 0.15 | 基础软件与系统 | https://discourse.openrobotics.org/t/batchplan-ros-update-workcell-collisions-planner-controls-and-batchplan-0-15/60411
 - Free hands-on ROS 2 Jazzy course: from turtlesim to a MoveIt 2 pick-and-place (browser lab + real Jazzy) | 基础软件与系统 | https://discourse.openrobotics.org/t/free-hands-on-ros-2-jazzy-course-from-turtlesim-to-a-moveit-2-pick-and-place-browser-lab-real-jazzy/60409
 - Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model | 小脑与运动控制 | https://doi.org/10.48550/arxiv.2611.41771
+- НАПРАВЛЕНИЯ ВНЕДРЕНИЯ СОВРЕМЕННЫХ ЦИФРОВЫХ ТЕХНОЛОГИЙ И РОБОТОТЕХНИЧЕСКИХ КОМПЛЕКСОВ В ДЕЯТЕЛЬНОСТИ МЧС РОССИИ | 特种应用与产品 | http://openaccessscience.ru/index.php/ijcse/article/view/1508
 - Land-Water Co-Simulation of an Amphibious Quadruped Leg: Joint Loads, Speed Effects and Hydrodynamic Sensitivity | 小脑与运动控制 | https://doi.org/10.48550/arxiv.2611.41707
 - RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds? | 基础软件与系统 | https://doi.org/10.48550/arxiv.2611.41314
 - ros2-snapshot: save the whole running ROS 2 graph to one YAML file and diff it later | 基础软件与系统 | https://discourse.openrobotics.org/t/ros2-snapshot-save-the-whole-running-ros-2-graph-to-one-yaml-file-and-diff-it-later/60403
@@ -190,8 +195,10 @@
 - One Behavior, Out of Order: Deterministic Execution and Parallel Simulation of ROS 2 Applications | 基础软件与系统 | https://arxiv.org/abs/2611.26676
 - RoboCap-10k: A Metrically Accurate Egocentric Dataset for Robot Learning | 基础软件与系统 | https://arxiv.org/abs/2611.26916
 - EgoSurgHands: An Egocentric 3D Hand Pose Dataset & Benchmark for Open Surgery Training | 基础软件与系统 | https://arxiv.org/abs/2611.27101
+- SiMDex: Mining Similar Egocentric Videos for Cross-Embodiment Dexterous Manipulation | 大脑与具身智能 | https://arxiv.org/abs/2608.04196
 - TrajRealm: A Large-Scale Point Tracking Dataset with Diverse Dynamics | 基础软件与系统 | https://arxiv.org/abs/2611.27136
 - Grana: Compositional Reward Modeling for Long-Horizon Robot Manipulation | 大脑与具身智能 | https://arxiv.org/abs/2611.24926
+- MomentMem: Memorizing Key Moments for Robot Manipulation | 大脑与具身智能 | https://arxiv.org/abs/2611.26745
 - rokbenko/quackd | 基础软件与系统 | https://github.com/rokbenko/quackd
 - Recent advances in multi-agent human trajectory prediction: A comprehensive review | 大脑与具身智能 | https://doi.org/10.1177/02783649261505482
 - Mobile ROS: an open-source ROS 2 app for your phone | 基础软件与系统 | https://discourse.openrobotics.org/t/mobile-ros-an-open-source-ros-2-app-for-your-phone/60045
@@ -1196,4 +1203,3 @@
 - Grounding Language to Natural Human-Robot Interaction in Robot Navigation Tasks | 感知建图与导航 | https://doi.org/10.1109/robio54168.2021.9739344
 - Bioinspiration to Robot Locomotion implementing 3D printed Foxtail Grass | 硬件与防爆 | https://doi.org/10.1109/robio54168.2021.9739623
 - Human-Aware Robot Navigation Based on Asymmetric Gaussian Model | 感知建图与导航 | https://doi.org/10.1109/robio54168.2021.9739433
-- A multi‐objective approach for local path planning of autonomous mobile robot based on metaheuristics | 感知建图与导航 | https://doi.org/10.1002/cpe.6801
