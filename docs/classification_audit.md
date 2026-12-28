@@ -2,44 +2,44 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2993；出现一项或以上疑点：1434。
+总资源：2975；出现一项或以上疑点：1428。
 
 ## 分类数量
 
-- 感知建图与导航: 1000
-- 小脑与运动控制: 850
-- 基础软件与系统: 419
-- 大脑与具身智能: 269
-- 特种应用与产品: 237
-- 硬件与防爆: 218
+- 感知建图与导航: 987
+- 小脑与运动控制: 844
+- 基础软件与系统: 420
+- 大脑与具身智能: 271
+- 特种应用与产品: 236
+- 硬件与防爆: 217
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1317
+- EXISTING_REVIEW: 1311
 - THIN_ABSTRACT: 185
-- HW_NO_EVIDENCE: 46
+- HW_NO_EVIDENCE: 45
 - SOFT_ALGORITHM: 25
 - HW_ALGORITHM: 12
-- BRAIN_POLICY_REVIEW: 8
-- BRAIN_CONTROL: 5
+- BRAIN_POLICY_REVIEW: 9
+- BRAIN_CONTROL: 6
 - NAV_AGENT_REVIEW: 2
 - APP_ALGORITHM: 2
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1317 条）
+### EXISTING_REVIEW（1311 条）
+- chenbinzhiegg/DDT_Lab_EGG | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/chenbinzhiegg/DDT_Lab_EGG
+- Richard-2718/isaaclab-robot-rl-reproductions | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/Richard-2718/isaaclab-robot-rl-reproductions
+- survive-in-night/SteadyBot | 当前：基础软件与系统 | 建议：待复核 | https://github.com/survive-in-night/SteadyBot
 - Tahsinnazar/TerraWalkDogRobAI | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/Tahsinnazar/TerraWalkDogRobAI
 - Jokejoker-designer/real2dsim | 当前：基础软件与系统 | 建议：待复核 | https://github.com/Jokejoker-designer/real2dsim
 - wei-hsuan-cheng/legged_robot_teleop | 当前：基础软件与系统 | 建议：待复核 | https://github.com/wei-hsuan-cheng/legged_robot_teleop
 - CountryRat/wl-vmc-rl | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/CountryRat/wl-vmc-rl
 - Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.13137
 - NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.40204
+- LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.40699
 - DFM-VLA: Iterative Action Refinement for Robot Manipulation via Discrete Flow Matching | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2603.26320
 - PiP-X revisited: Online global feedback motion planning in dynamic workspaces using forward reachable funnels | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.40079
-- MoRA-World: A World Robots Can Practice In | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.40964
-- From Trial Counts to Evidence: Effective Sample Sizes and a Reporting Standard for Real-Robot VLA Benchmarks | 当前：基础软件与系统 | 建议：待复核 | https://doi.org/10.5281/zenodo.25606950
-- dConstruct Robotics (Singapore) - Robotics Autonomy Engineer | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/dconstruct-robotics-singapore-robotics-autonomy-engineer/61443
-- Postdoc in Robotics and Geospatial AI (aerial + ground robots, ROS 2), Saint Louis University, USA | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/postdoc-in-robotics-and-geospatial-ai-aerial-ground-robots-ros-2-saint-louis-university-usa/61435
 ### THIN_ABSTRACT（185 条）
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation | 当前：感知建图与导航 | 建议：待复核 | https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation
@@ -53,7 +53,7 @@
 - jinyang-ops/go2-sim-test-bench | 当前：基础软件与系统 | 建议：待复核 | https://github.com/jinyang-ops/go2-sim-test-bench
 - sujaypaul27/Firefighting-Robot-AquaFlare | 当前：特种应用与产品 | 建议：待复核 | https://github.com/sujaypaul27/Firefighting-Robot-AquaFlare
 - coverMoon/quadruped_control | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/coverMoon/quadruped_control
-### HW_NO_EVIDENCE（46 条）
+### HW_NO_EVIDENCE（45 条）
 - nacibulkeCZ/bricq | 当前：硬件与防爆 | 建议：待复核 | https://github.com/nacibulkeCZ/bricq
 - aghasalim/electroclimb | 当前：硬件与防爆 | 建议：待复核 | https://github.com/aghasalim/electroclimb
 - Design and Development of a Modular Pipe-Inspection Robot with Interchangeable Locomotion Systems | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.54327/set2027/v7.i1.433
@@ -92,17 +92,19 @@
 - PaTS-Wheel: A Passively-Transformable Single-Part Wheel for Mobile Robot Navigation on Unstructured Terrain | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.1109/lra.2024.3389828
 - DeforMoBot: A Bio-Inspired Deformable Mobile Robot for Navigation Among Obstacles | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.1109/lra.2023.3273393
 - Research on the Design of Omni-Directional Mobile Robot for Sound Seeking, Positioning and Navigation | 当前：硬件与防爆 | 建议：小脑与运动控制/感知建图与导航；待复核 | https://doi.org/10.1109/incet57972.2023.10170055
-### BRAIN_POLICY_REVIEW（8 条）
+### BRAIN_POLICY_REVIEW（9 条）
 - LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核） | https://arxiv.org/abs/2612.15247
 - AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing | 当前：大脑与具身智能 | 建议：小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2612.12289
+- SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2612.03074
 - ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation | 当前：大脑与具身智能 | 建议：小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2610.34370
 - PointWalker: Mapless Quadruped Locomotion Directly From Raw LiDAR Point Clouds | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2610.15548
 - OIL: An Object Interaction Layer for Humanoid Whole-Body Control | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2610.14033
 - MAPL: Multi-Objective Preference Learning for Robot Locomotion | 当前：大脑与具身智能 | 建议：小脑与运动控制（待复核）；待复核 | http://arxiv.org/abs/2606.25398v1
 - Neural Scene Representation for Locomotion on Structured Terrain | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://doi.org/10.1109/lra.2022.3184779
 - Efficient multitask learning with an embodied predictive model for door opening and entry with whole-body control | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://doi.org/10.1126/scirobotics.aax8177
-### BRAIN_CONTROL（5 条）
+### BRAIN_CONTROL（6 条）
 - LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核） | https://arxiv.org/abs/2612.15247
+- SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2612.03074
 - PointWalker: Mapless Quadruped Locomotion Directly From Raw LiDAR Point Clouds | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2610.15548
 - OIL: An Object Interaction Layer for Humanoid Whole-Body Control | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://arxiv.org/abs/2610.14033
 - Neural Scene Representation for Locomotion on Structured Terrain | 当前：大脑与具身智能 | 建议：小脑与运动控制；小脑与运动控制（待复核）；待复核 | https://doi.org/10.1109/lra.2022.3184779
