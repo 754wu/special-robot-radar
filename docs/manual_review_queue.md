@@ -2,19 +2,28 @@
 
 模型最多审核两次，首次复核后第4至第7天安排二次复核；若API额度或故障未能及时执行则持续优先重试。两次后仍不明确的资源列于此处。
 
-- 资源数量：1198
+- 资源数量：1233
 
+- drtikov/microbrainsforagents | 基础软件与系统 | https://github.com/drtikov/microbrainsforagents
 - survive-in-night/SteadyBot | 基础软件与系统 | https://github.com/survive-in-night/SteadyBot
 - wei-hsuan-cheng/legged_robot_teleop | 基础软件与系统 | https://github.com/wei-hsuan-cheng/legged_robot_teleop
 - Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation | 小脑与运动控制 | https://arxiv.org/abs/2612.13137
 - darshmenon/quadruped-robotics-stack | 基础软件与系统 | https://github.com/darshmenon/quadruped-robotics-stack
+- Happy Holidays from Open-RMF: Next-Gen Prototype Demos | 基础软件与系统 | https://discourse.openrobotics.org/t/happy-holidays-from-open-rmf-next-gen-prototype-demos/61407
+- RoboChief: A Highly Dynamic Holonomic Robot Platform for Logistics and Multi-Robot Research | 硬件与防爆 | https://arxiv.org/abs/2612.38854
+- Differentiable evolution of agile agents | 小脑与运动控制 | https://arxiv.org/abs/2612.39717
+- Coordinated Control of Multiple Construction Machines Using LLM-Generated Behavior Trees with Flag-Based Synchronization | 大脑与具身智能 | https://arxiv.org/abs/2602.01041
 - Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies | 大脑与具身智能 | https://arxiv.org/abs/2611.26855
+- Risk-based maintenance prediction using enriched digital twins: PUNDIT project demo – January 11, 2027 | 基础软件与系统 | https://discourse.openrobotics.org/t/risk-based-maintenance-prediction-using-enriched-digital-twins-pundit-project-demo-january-11-2027/61381
+- Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs | 基础软件与系统 | https://arxiv.org/abs/2612.36361
+- World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction | 大脑与具身智能 | https://arxiv.org/abs/2612.36783
+- Ego4Wrist: What the Wrist Sees from Egocentric Videos | 感知建图与导航 | https://arxiv.org/abs/2612.37306
 - APREBot: Active Perception System for Reflexive Evasion Robot | 感知建图与导航 | https://arxiv.org/abs/2509.24733
 - I put a cmd_vel gate behind Nav2 Jazzy. Idle silence tripped it right away | 基础软件与系统 | https://discourse.openrobotics.org/t/i-put-a-cmd-vel-gate-behind-nav2-jazzy-idle-silence-tripped-it-right-away/61349
 - horim73/saving-forest | 基础软件与系统 | https://github.com/horim73/saving-forest
 - Six-wheel rover with a robotic arm in ROS 2 Jazzy + Gazebo Harmonic | 基础软件与系统 | https://discourse.openrobotics.org/t/six-wheel-rover-with-a-robotic-arm-in-ros-2-jazzy-gazebo-harmonic/61326
 - gaitOS: a ROS 2 framework for legged robots (Go2, R1, NAO) with MuJoCo, Gazebo, vendor interface emulation and learned policies | 基础软件与系统 | https://discourse.openrobotics.org/t/gaitos-a-ros-2-framework-for-legged-robots-go2-r1-nao-with-mujoco-gazebo-vendor-interface-emulation-and-learned-policies/61303
-- drtikov/microbrainsforagents | 基础软件与系统 | https://github.com/drtikov/microbrainsforagents
+- Counterfactual Residual Learning for Arm-Induced Dynamic Coupling in Wheeled Bipedal Robots | 小脑与运动控制 | https://doi.org/10.48550/arxiv.2612.34182
 - darshmenon/isaac-sim-robots | 基础软件与系统 | https://github.com/darshmenon/isaac-sim-robots
 - From Distributional Operators to Single-Trajectory Simulated Quadruped Control: Online Slow-Jacobian Surrogates and Stratified Experience Replay | 小脑与运动控制 | https://doi.org/10.5281/zenodo.25455050
 - FOSDEM 2027: Robotics & Simulation Devroom, schedule | 基础软件与系统 | https://discourse.openrobotics.org/t/fosdem-2027-robotics-simulation-devroom-schedule/61175
@@ -33,6 +42,7 @@
 - [Open Hardware] Micro LIO: A Compact, RPi-Cam-Sized 3D ToF LiDAR + IMU Module (VL53L9CX + LSM6DSV16X) with ROS 2 Driver | 硬件与防爆 | https://discourse.openrobotics.org/t/open-hardware-micro-lio-a-compact-rpi-cam-sized-3d-tof-lidar-imu-module-vl53l9cx-lsm6dsv16x-with-ros-2-driver/61107
 - A Reconfigurable Tracked Robot for Enhanced Obstacle Traversal Through Movable Articulation Point and Internal Mass Relocation | 硬件与防爆 | https://arxiv.org/abs/2608.07624
 - Correct Me (Not): Effect of Robot Motion Predictability on Human Corrections | 大脑与具身智能 | https://arxiv.org/abs/2612.26165
+- ATHENA: A Task-agnostic Harness for Embodied Navigation Agents | 大脑与具身智能 | https://doi.org/10.48550/arxiv.2612.27944
 - Is ROS 2 / Nav2 commonly used for open-source quadrupeds, or what are the alternatives? | 基础软件与系统 | https://discourse.openrobotics.org/t/is-ros-2-nav2-commonly-used-for-open-source-quadrupeds-or-what-are-the-alternatives/61045
 - Jettgal09/smart-tunnel-explorer-bot | 特种应用与产品 | https://github.com/Jettgal09/smart-tunnel-explorer-bot
 - What Should the Operator See? Evaluating Visualization Modalities for XR Robot Teleoperation | 基础软件与系统 | https://arxiv.org/abs/2604.03730
@@ -60,6 +70,7 @@
 - Aerial Robotics Meeting - December 17th 2026 | 基础软件与系统 | https://discourse.openrobotics.org/t/aerial-robotics-meeting-december-17th-2026/60853
 - Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models | 大脑与具身智能 | https://arxiv.org/abs/2612.15069
 - Quantised GBP: Information Theoretic Compression For Multi-Robot Communication | 感知建图与导航 | https://arxiv.org/abs/2612.17096
+- Meridian: Metric-Semantic Primitive Matching for Cross-View Geo-Localization Beyond Urban Environments | 感知建图与导航 | https://arxiv.org/abs/2606.06312
 - Targeting World Models to Compromise Robot Learning Pipelines | 大脑与具身智能 | https://arxiv.org/abs/2606.09499
 - What Happens to the Goal? Distinct Failures of Policy Alignment in Goal Misgeneralization | 大脑与具身智能 | https://arxiv.org/abs/2610.19731
 - Adaptive Arbitration in Command Space for Target Following Under Passability Mismatch | 小脑与运动控制 | https://arxiv.org/abs/2612.16210
@@ -70,6 +81,7 @@
 - NablaEngine: Efficient Differentiable Simulation with Exact Gradients of Convex Soft-Contact Dynamics for Robotics | 基础软件与系统 | https://arxiv.org/abs/2612.14423
 - AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots | 基础软件与系统 | https://arxiv.org/abs/2612.15111
 - PREM: Prediction-Regulated Recurrent Memory for Robot Manipulation | 小脑与运动控制 | https://arxiv.org/abs/2611.00634
+- Design and Multi-Mode Locomotion of a Tensegrity Mobile Robot for Complex Terrains | 小脑与运动控制 | https://doi.org/10.1088/2631-8695/aecd49
 - AMM: An Aerial–Terrestrial Morphing Mobile Robot with Foldable Landing Gear | 小脑与运动控制 | https://doi.org/10.3390/act15120658
 - Running the Universal Robots ROS 2 driver on the camera: OAK 4 Lite ToF on a UR7e wrist | 特种应用与产品 | https://discourse.openrobotics.org/t/running-the-universal-robots-ros-2-driver-on-the-camera-oak-4-lite-tof-on-a-ur7e-wrist/60761
 - som-anshu/house_cleaner_ws | 特种应用与产品 | https://github.com/som-anshu/house_cleaner_ws
@@ -92,10 +104,12 @@
 - A Review of Deep Reinforcement Learning and SLAM Fusion for Mobile Robot Navigation | 感知建图与导航 | https://doi.org/10.54254/2755-2721/2026.ld39778
 - MULTIMODAL CONTROL METHODS FOR A MOBILE ROBO | 小脑与运动控制 | https://doi.org/10.17683/ijomam/issue26/v2.5
 - MultiModal UW Dataset and ROS2 Synchronization | 基础软件与系统 | https://discourse.openrobotics.org/t/multimodal-uw-dataset-and-ros2-synchronization/60672
+- STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning | 感知建图与导航 | https://arxiv.org/abs/2612.07222
 - Simulator-as-Proxy World Model for Robot Manipulation | 基础软件与系统 | https://arxiv.org/abs/2611.32786
 - AOPSI: Assisted On-Policy Self-Improvement for World Action Models | 小脑与运动控制 | https://arxiv.org/abs/2612.07980
 - Input-Output Identification of Rhythmic Hybrid Dynamical Systems via Discrete-Time Harmonic Transfer Functions and Lifting | 小脑与运动控制 | https://doi.org/10.48550/arxiv.2612.11291
 - Camera-Agnostic Robot Navigation via Cross-Embodiment Transfer | 感知建图与导航 | https://doi.org/10.48550/arxiv.2612.10789
+- ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer | 大脑与具身智能 | https://doi.org/10.48550/arxiv.2612.11007
 - R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents | 大脑与具身智能 | https://doi.org/10.48550/arxiv.2612.11024
 - NikoHsu/VLN-Dog | 感知建图与导航 | https://github.com/NikoHsu/VLN-Dog
 - mertcookimg/robot-system-quest | 基础软件与系统 | https://github.com/mertcookimg/robot-system-quest
@@ -113,6 +127,7 @@
 - Not Where You Think: Which Steps Matter to Robot Policies | 小脑与运动控制 | https://arxiv.org/abs/2612.03212
 - HAM-VLN: Harnessing Hierarchical Agentic Memory for Zero-Shot Vision-and-Language Navigation | 感知建图与导航 | https://arxiv.org/abs/2607.29600
 - MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation | 大脑与具身智能 | https://arxiv.org/abs/2612.03290
+- WARM-T: A Whole Arm Teleoperation Framework for Dexterous Manipulation and Robot Learning | 小脑与运动控制 | https://arxiv.org/abs/2612.03667
 - SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain | 大脑与具身智能 | https://arxiv.org/abs/2612.03074
 - Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning | 大脑与具身智能 | https://arxiv.org/abs/2612.02557
 - RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos | 大脑与具身智能 | https://arxiv.org/abs/2612.03019
@@ -120,6 +135,7 @@
 - NavOCR: A Dataset Generator for Navigation-Relevant Text Detection in Mobile Robots | 基础软件与系统 | https://arxiv.org/abs/2612.03322
 - USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation | 基础软件与系统 | https://arxiv.org/abs/2612.03411
 - AffordCraft: Scalable Construction of Task-Ready Simulation Assets from Single Images | 基础软件与系统 | https://arxiv.org/abs/2610.06643
+- CoKIO: Command-Conditioned Kinematic-Inertial Odometry with Visual Fusion for Quadruped Robots | 感知建图与导航 | https://doi.org/10.48550/arxiv.2612.04854
 - Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents | 大脑与具身智能 | https://arxiv.org/abs/2612.05002
 - Diagnosing and Characterizing Actuator Latency and Estimation Mismatch in Low-Cost Servo-Actuated Quadruped Locomotion | 小脑与运动控制 | https://arxiv.org/abs/2612.01882
 - HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation | 大脑与具身智能 | https://arxiv.org/abs/2612.01281
@@ -129,11 +145,13 @@
 - RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction? | 基础软件与系统 | https://arxiv.org/abs/2612.00957
 - WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image | 基础软件与系统 | https://arxiv.org/abs/2612.00969
 - Application-Oriented Evaluation of Embodied Manipulation: A Capability-Centered Review and Design Guide | 基础软件与系统 | https://arxiv.org/abs/2612.01333
+- Underwater robotic navigation for offshore aquaculture net-cage inspection: advances, challenges, and future directions in localization, planning, and autonomous operation | 感知建图与导航 | https://doi.org/10.3389/fmars.2026.1967709
 - Aswinmurugan4455/ros2-robotics-learning | 基础软件与系统 | https://github.com/Aswinmurugan4455/ros2-robotics-learning
 - Support Open Source this Holiday Season! | 基础软件与系统 | https://discourse.openrobotics.org/t/support-open-source-this-holiday-season/60474
 - Norbit WBMS ROS2 driver, existent or ongoing efforts? | 基础软件与系统 | https://discourse.openrobotics.org/t/norbit-wbms-ros2-driver-existent-or-ongoing-efforts/60464
 - How can I use CPU Lidar on Gazebo Harmonic? | 基础软件与系统 | https://discourse.openrobotics.org/t/how-can-i-use-cpu-lidar-on-gazebo-harmonic/60463
 - Ros2_pulse 0.9: topic rates per DDS domain, now in apt testing for Humble to Lyrical | 基础软件与系统 | https://discourse.openrobotics.org/t/ros2-pulse-0-9-topic-rates-per-dds-domain-now-in-apt-testing-for-humble-to-lyrical/60453
+- Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigation? | 基础软件与系统 | https://arxiv.org/abs/2611.38808
 - ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation | 大脑与具身智能 | https://arxiv.org/abs/2611.39103
 - PaletteSim: Fast Multi-Engine Neural Simulation | 基础软件与系统 | https://arxiv.org/abs/2611.38697
 - Nothing to Disagree About: Ensemble Disagreement as an Uncertainty Estimate in Frozen-Feature World Models | 大脑与具身智能 | https://arxiv.org/abs/2611.38748
@@ -306,6 +324,7 @@
 - EgoKit: Towards Unified Low-Cost Egocentric Data Collection with Heterogeneous Devices | 基础软件与系统 | https://arxiv.org/abs/2605.16797
 - LSD-3D: Large-Scale 3D Driving Scene Generation with Geometry Grounding | 基础软件与系统 | https://arxiv.org/abs/2508.19204
 - A ROS-based Simulation Framework for Industrial Robotics Pick-and-Place Application: Integration of Vision-based Pose Estimation and 3-DOF Inverse Kinematics | 基础软件与系统 | https://doi.org/10.35378/gujs.1819416
+- ManyForge: a new manipulation framework | 基础软件与系统 | https://discourse.openrobotics.org/t/manyforge-a-new-manipulation-framework/59559
 - SCRUB: Contact-Based Surface-Frame Estimation for Force-Motion Control with an Armless Quadruped | 小脑与运动控制 | https://arxiv.org/abs/2611.06649
 - GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks | 大脑与具身智能 | https://arxiv.org/abs/2607.05369
 - Test-Time Improvement of VLA Policies via Selected Diffusion Noise for Spurious-Robust Action Smoothing | 小脑与运动控制 | https://arxiv.org/abs/2606.14084
@@ -446,12 +465,14 @@
 - RTISSLAM-3D: Full 6-DoF SLAM With an In-Air 3D Imaging Sonar | 感知建图与导航 | https://arxiv.org/abs/2610.22552
 - AWAM: Active Trajectory-Conditioned View Imagination for Robust Robot Manipulation | 大脑与具身智能 | https://arxiv.org/abs/2610.23396
 - Enhancing Visual Task-Redirection Attacks on Vision-Language-Action Models via Closed-Loop Optimization | 大脑与具身智能 | https://arxiv.org/abs/2610.23566
+- PATH PLANNING FOR AUTONOMOUS ROBOTS USING A LARGE LANGUAGE MODEL WITH ACCESS TO LOCAL BUILDING MODELS | 感知建图与导航 | https://doi.org/10.3130/aijt.32.1464
 - naceur-gn/Quadruped-Robot-Simulator-Neural-Network-Controller | 基础软件与系统 | https://github.com/naceur-gn/Quadruped-Robot-Simulator-Neural-Network-Controller
 - SOMA: Stack-of-Objects Manipulation using a Quadruped Robot | 小脑与运动控制 | https://arxiv.org/abs/2610.20968
 - ProTracer: Proprioception-Guided Failure Diagnosis in Robot Manipulation | 大脑与具身智能 | https://arxiv.org/abs/2609.21369
 - CQDC-Warp: GPU-Accelerated Differentiable Quasi-Dynamic Simulation for Contact-Rich Manipulation | 基础软件与系统 | https://arxiv.org/abs/2610.21349
 - BubbleCBF: Constructive Safety for Second-Order Systems and Application to Autonomous Robot Navigation in Unknown Environments | 小脑与运动控制 | https://arxiv.org/abs/2610.20895
 - Cross-Embodiment Causal Transfer from Human Videos to Robot Manipulation | 小脑与运动控制 | https://arxiv.org/abs/2610.21798
+- E2DRL: End-to-End Differentiable Reinforcement Learning for 3D Obstacle Avoidance in Quadruped Robots | 小脑与运动控制 | https://arxiv.org/abs/2610.19627
 - AutoRSR: Automated Real-to-Sim-to-Real Data Generation for Scalable Robot Learning | 基础软件与系统 | https://arxiv.org/abs/2610.20336
 - Tactile-Guided Robot Learning: From Representation Learning to Foundation Models | 大脑与具身智能 | https://arxiv.org/abs/2610.20134
 - Beyond Kinematic Tracking: Preserving Expressive Characteristics in Humanoid Whole-Body Control | 小脑与运动控制 | https://arxiv.org/abs/2610.19393
@@ -558,6 +579,7 @@
 - NavWAM: A Navigation World Action Model for Goal-Conditioned Visual Navigation | 感知建图与导航 | https://doi.org/10.48550/arxiv.2606.13494
 - Design and Greenhouse Sensing-Layer Validation of a Low-Cost Modular Agricultural Robot for Environmental Sensing, Telemetry and Remote Supervision in Precision Agriculture | 特种应用与产品 | https://doi.org/10.3390/agronomy16121139
 - EgoExo++: Integrating on-demand exocentric visuals with 2.5D ground surface estimation for interactive teleoperation of underwater ROVs | 感知建图与导航 | https://doi.org/10.1177/02783649261455065
+- A Foot Resistive Force Model for Legged Locomotion on Muddy Terrains | 小脑与运动控制 | https://doi.org/10.1109/tmech.2026.3694687
 - QuadVerse: An Integrated Framework Aligning Visual-Physical Reality for Quadruped Simulation | 基础软件与系统 | https://doi.org/10.48550/arxiv.2606.07118
 - RadiusFPS: Efficient Farthest Point Sampling on CPUs and GPUs via Spherical Voxel Pruning | 基础软件与系统 | https://doi.org/10.48550/arxiv.2606.06255
 - Vision-Language-Action and Vision Language Models for Robot Manipulation: A Comprehensive Review Towards Real-World Applications | 大脑与具身智能 | https://doi.org/10.20944/preprints202606.0400.v1
@@ -565,6 +587,7 @@
 - Omnidirectional autonomous mobile robot navigation in cluttered environments using a neuro-fuzzy control framework | 小脑与运动控制 | https://doi.org/10.1108/ir-10-2025-0387
 - Enhanced A* Pathfinding Using Distance-Dependent Octile Annealing for Mobile Robot Navigation in Agricultural Field Terrains | 感知建图与导航 | https://doi.org/10.3390/agriengineering8060223
 - RF communication & localization in metallic waveguides for applications in aerospace robotic inspection | 感知建图与导航 | https://doi.org/10.1016/j.robot.2026.105396
+- A hierarchical optimization control method for whole-body control and arm manipulation of a single-arm wheel-legged robot | 小脑与运动控制 | https://doi.org/10.1016/j.jer.2026.01.015
 - Research and Practical Exploration on the Reform of Robotics Engineering Curriculum System Empowered by Petroleum Industry Features | 基础软件与系统 | https://doi.org/10.62381/h261615
 - Sample-Based Model Predictive Control for a Quadruped Robot Under Oscillation of Walking Locomotion | 小脑与运动控制 | https://doi.org/10.1109/ascc70886.2026.11702040
 - Conformal Risk-Adaptive Navigation for Mobile Robot in Crowded Environments | 感知建图与导航 | https://doi.org/10.1109/iv66570.2026.11624051
@@ -602,7 +625,9 @@
 - Cooperative Informative Sensing for Monitoring Dynamic Indoor Environments via Multi-Agent Reinforcement Learning | 大脑与具身智能 | https://doi.org/10.48550/arxiv.2604.23179
 - False Feasibility in Variable Impedance MPC for Legged Locomotion | 小脑与运动控制 | https://doi.org/10.48550/arxiv.2604.22251
 - X2-N: A Transformable Wheel-legged Humanoid Robot with Dual-mode Locomotion and Manipulation | 硬件与防爆 | http://arxiv.org/abs/2604.21541v2
+- An ESP32-Based Autonomous Mobile Robot for Rough Terrain Navigation Using Multi-Sensor Obstacle Avoidance and Hazard Detection | 硬件与防爆 | https://doi.org/10.64751/ijaene.2026.v2.n2(1)..420
 - Sensor-Independent Vision-based Terrain Classification for Autonomous Outdoor Robot Navigation | 感知建图与导航 | https://doi.org/10.64751/ijdim.2026.v5.n2(2).785
+- A Deployable Embodied Vision-Language Navigation System with Hierarchical Cognition and Context-Aware Exploration | 大脑与具身智能 | https://doi.org/10.48550/arxiv.2604.21363
 - A Survey of Legged Robotics in Non-Inertial Environments: Past, Present, and Future | 小脑与运动控制 | https://doi.org/10.48550/arxiv.2604.20990
 - An Adaptive Mobility Architecture for Uneven Surface Navigation Using Rocker–Bogie Kinematic Structuring | 硬件与防爆 | https://doi.org/10.64751/ajmimc.2026.v5.n2(1).pp86-94
 - QR Code based Indoor Navigation for Mobile Robot | 感知建图与导航 | https://doi.org/10.1109/icoei68323.2026.11541935
@@ -618,6 +643,7 @@
 - XRZero-G0: Pushing the Frontier of Dexterous Robotic Manipulation with Interfaces, Quality and Ratios | 基础软件与系统 | https://doi.org/10.48550/arxiv.2604.13001
 - Toward Zero-Human-Intervention Autonomous Robot Learning: A Continuous Result-Driven Self-Reward and Correction Framework | 大脑与具身智能 | https://doi.org/10.21203/rs.3.rs-9398282/v1
 - Dynamic Legged Ball Manipulation on Rugged Terrains With Hierarchical Reinforcement Learning | 小脑与运动控制 | https://doi.org/10.1109/lra.2026.3682979
+- Simulator Adaptation for Sim-to-Real Learning of Legged Locomotion via Proprioceptive Distribution Matching | 小脑与运动控制 | https://doi.org/10.48550/arxiv.2604.11090
 - MoDeSuite: Robot Learning Task Suite for Benchmarking Mobile Manipulation With Deformable Objects | 基础软件与系统 | https://doi.org/10.1109/lra.2026.3683316
 - Design and Development of a Smart F ire Fighting Robot for Hazardous Environment Applications | 特种应用与产品 | https://doi.org/10.55041/ijcope.v2i4.186
 - Integrating self-attention and LSTM into TD3 for robust mobile robot navigation in dynamic environments | 小脑与运动控制 | https://doi.org/10.1038/s41598-026-45819-0
@@ -671,6 +697,7 @@
 - Semantically-informed Constraint Configuration for Distributed OnlineTrajectory Generators: an Application to Mobile Robot Navigation | 小脑与运动控制 | https://doi.org/10.2139/ssrn.6168513
 - Performance Evaluation of LiDAR and Ultrasonic Sensors in Autonomous Mobile Robot Navigation | 感知建图与导航 | https://doi.org/10.2139/ssrn.6897960
 - Quadruped Robot Locomotion in the Learning Era | 小脑与运动控制 | https://doi.org/10.2139/ssrn.7231779
+- Map Informed Path Planning for Human-Aware Mobile Robot Navigation | 感知建图与导航 | https://doi.org/10.2139/ssrn.7083284
 - Comparative Evaluation of Path Planning Algorithms and Control Strategies for Omnidirectional Mobile Robot Navigation | 感知建图与导航 | https://doi.org/10.5220/0015361200004979
 - Indoor SLAM and Waypoint Navigation for a Low-Cost Mobile Robot: A Heterogeneous FPGA and Embedded GPU Architecture with BLE-Assisted Localization | 感知建图与导航 | https://doi.org/10.5220/0015473700004979
 - Risk-Adaptive Dynamic Window Approach for Mobile Robot Navigation | 感知建图与导航 | https://doi.org/10.1109/access.2026.3701771
@@ -782,11 +809,13 @@
 - NaVILA: Legged Robot Vision-Language-Action Model for Navigation | 大脑与具身智能 | https://doi.org/10.15607/rss.2025.xxi.018
 - Landing Impact Simulation of a One-Legged Robot with a Series Elastic Actuator | 基础软件与系统 | https://doi.org/10.20965/jrm.2025.p0627
 - Mobile Robot Navigation Based on Artificial Markers: A Systematic Mapping Study | 感知建图与导航 | https://doi.org/10.20965/jrm.2025.p0762
+- Optimizing Autonomous Mobile Robot Navigation in Smart Logistics: A Comparative Study | 感知建图与导航 | https://doi.org/10.1109/iccsc66714.2025.11135431
 - Automotive navigation for mobile robots: Comprehensive review | 感知建图与导航 | https://doi.org/10.1016/j.rineng.2025.105837
 - Autonomous Quadruped Robot System with LiDAR Sensor Navigation and Task Execution | 特种应用与产品 | https://doi.org/10.1109/meco66322.2025.11049177
 - Leveraging Large Language Models for Modular Robot Navigation | 感知建图与导航 | https://doi.org/10.1109/raiie65740.2025.11140161
 - Study on Electric Power Fittings Identification Method for Snake Inspection Robot Based on Non-Contact Inductive Coils | 感知建图与导航 | https://doi.org/10.3390/s25113562
 - Improving robot legged locomotion through mechanics-aware design and control | 小脑与运动控制 | https://doi.org/10.1117/12.3057358
+- A MPC-based Planner Applied on a Parallel Wheel-legged Robot for Obstacle Avoidance | 感知建图与导航 | https://doi.org/10.1145/3727648.3727737
 - FUTURE TO WHEELED AND LEGGED ROBOT LOCOMOTION | 小脑与运动控制 | https://doi.org/10.36948/ijfmr.2025.v07i03.37131
 - Intelligent Quadruped Robot Locomotion using PPO Agent | 小脑与运动控制 | https://doi.org/10.1109/incet64471.2025.11140434
 - OLiVia-Nav: An Online Lifelong Vision Language Approach for Mobile Robot Social Navigation | 大脑与具身智能 | https://doi.org/10.1109/icra55743.2025.11128004
@@ -849,6 +878,7 @@
 - TidyBot++: An Open-Source Holonomic Mobile Manipulator for Robot Learning | 硬件与防爆 | https://doi.org/10.48550/arxiv.2412.10447
 - Fine-Grained Alignment in Vision-and-Language Navigation through Bayesian Optimization | 感知建图与导航 | https://doi.org/10.32388/0ix4xz
 - Locomotion Control With Slip Detection for Quadruped Robot, PongBot | 小脑与运动控制 | https://doi.org/10.1007/s12555-024-0029-7
+- Traversing Mars: Cooperative Informative Path Planning to Efficiently Navigate Unknown Scenes | 感知建图与导航 | https://doi.org/10.1109/lra.2024.3513036
 - A Biomimetic Pose Estimation and Target Perception Strategy for Transmission Line Maintenance UAVs | 感知建图与导航 | https://doi.org/10.3390/biomimetics9120745
 - Dynamic Resonance Frequency Identification for Economic Insect-Scale Legged Robot Locomotion | 小脑与运动控制 | https://doi.org/10.1109/iccr64365.2024.10927506
 - Efficient, Responsive, and Robust Hopping on Deformable Terrain | 小脑与运动控制 | https://doi.org/10.1109/tro.2024.3509023
@@ -859,7 +889,7 @@
 - Design and gait research of pneumatic soft quadruped robot | 硬件与防爆 | https://doi.org/10.1177/16878132241307827
 - Innovations in Fire Detection and Suppression Systems for Oil Refinery Operations | 特种应用与产品 | https://doi.org/10.22178/pos.111-7
 - DEVELOPMENT OF AUTONOMOUS MOBILE ROBOT ON ROS2 FOR DIS-INFECTION APPLICATION | 特种应用与产品 | https://doi.org/10.70127/irjedt.vol.7.issue03.2306
-- Quadruped Robot’s Gait Planning and Kinematic Analysis | 小脑与运动控制 | https://doi.org/10.54254/2755-2721/111/2024ch0116
+- Quadruped Robots Gait Planning and Kinematic Analysis | 小脑与运动控制 | https://doi.org/10.54254/2755-2721/111/2024ch0116
 - A Comprehensive Review of UAV-UGV Collaboration: Advancements and Challenges | 基础软件与系统 | https://doi.org/10.3390/jsan13060081
 - Point clouds to as-built two-node wireframe digital twin: a novel method to support autonomous robotic inspection | 感知建图与导航 | https://doi.org/10.1007/s43684-024-00082-w
 - A Review of Simultaneous Localization and Mapping Algorithms Based on Lidar | 感知建图与导航 | https://doi.org/10.20944/preprints202411.2260.v1
@@ -870,6 +900,7 @@
 - Path planning of mobile robot based on ant colony algorithm-improved genetic algorithm | 感知建图与导航 | https://doi.org/10.1117/12.3032661
 - A Comprehensive Review of Mobile Robot Navigation Using Deep Reinforcement Learning Algorithms in Crowded Environments | 感知建图与导航 | https://doi.org/10.1007/s10846-024-02198-w
 - DEVELOPMENT AND EVALUATION OF A VERSATILE CONTROL SYSTEM IN AN ADAPTABLE MULTI-LEGGED ROBOT USING A MODIFIED PEAUCELLIER-LIPKIN MECHANISM | 小脑与运动控制 | https://doi.org/10.26782/jmcms.2024.11.00012
+- Dynamical System based Socially-aware Navigation for Mobile Robot | 感知建图与导航 | https://doi.org/10.1109/iecon55916.2024.10905578
 - Design and Control Co-Optimization for Dynamic Loco-Manipulation With a Robotic Arm on a Quadruped Robot | 小脑与运动控制 | https://doi.org/10.1115/1.4066852
 - Lunar Leap Robot: 3M Architecture–Enhanced Deep Reinforcement Learning Method for Quadruped Robot Jumping in Low-Gravity Environment | 小脑与运动控制 | https://doi.org/10.1061/jaeeez.aseng-5619
 - Research on Autonomous Mobile Robot Navigation Technology Based on Deep Reinforcement Learning | 感知建图与导航 | https://doi.org/10.54097/krgznc69
@@ -908,6 +939,7 @@
 - Autonomous Stair-Climbing Locomotion of Quadruped Robot Using Visual Perception | 小脑与运动控制 | https://doi.org/10.1109/cyber63482.2024.10748848
 - A low-cost robotic system for simultaneous localization and mapping | 感知建图与导航 | https://doi.org/10.1186/s44147-024-00486-8
 - Towards metachronal coordination of coupled flexible filaments for terrestrial robot locomotion | 小脑与运动控制 | https://doi.org/10.23919/acc60939.2024.10645030
+- LLaRA: Supercharging Robot Learning Data for Vision-Language Policy | 大脑与具身智能 | https://doi.org/10.48550/arxiv.2406.20095
 - Using the set of informative features of a binding object to construct a decision function by the system of technical vision when localizing mobile robots | 感知建图与导航 | https://doi.org/10.15587/1729-4061.2024.303989
 - On the analysis and control of a bipedal legged locomotion model via partial feedback linearization | 小脑与运动控制 | https://doi.org/10.1088/1748-3190/ad5cb6
 - Mobile Robot Navigation in Known Environment | 感知建图与导航 | https://doi.org/10.61416/ceai.v26i2.8969
@@ -1076,6 +1108,7 @@
 - Planning Mobile Robot Behavior in an Uncertain Multi-agent Environment | 感知建图与导航 | https://doi.org/10.2139/ssrn.4664781
 - Mobile robot vision navigation strategy based on Pixy2 camera | 感知建图与导航 | https://doi.org/10.1016/j.matpr.2023.04.327
 - Robot Navigation in Complex Workspaces Using Conformal Navigation Transformations | 感知建图与导航 | https://doi.org/10.1109/lra.2022.3222953
+- A Mobile Gait Training System Providing an Active Interaction | 特种应用与产品 | https://doi.org/10.3390/app13010580
 - Rescue and Firefighting Operations During Incidents Involving Vehicles with Alternative Propulsion. Electric Vehicles | 特种应用与产品 | https://doi.org/10.12845/sft.60.2.2022.1
 - Advances in legged robots control, perception and learning | 小脑与运动控制 | https://doi.org/10.1049/csy2.12075
 - A Study on Implementation of Autonomous Navigation Robot System in Unity-Based Digital Smart Farm | 感知建图与导航 | https://doi.org/10.5391/jkiis.2022.32.6.507
@@ -1092,6 +1125,7 @@
 - Offline Reinforcement Learning for Visual Navigation | 感知建图与导航 | https://doi.org/10.48550/arxiv.2212.08244
 - $\mathbf{\alpha }$-WaLTR: Adaptive Wheel-and-Leg Transformable Robot for Versatile Multiterrain Locomotion | 硬件与防爆 | https://doi.org/10.1109/tro.2022.3226114
 - A Dueling Twin Delayed DDPG Architecture for mobile robot navigation | 小脑与运动控制 | https://doi.org/10.1109/icarcv57592.2022.10004320
+- Optimal Control for Quadruped Locomotion using LTV MPC | 小脑与运动控制 | https://doi.org/10.48550/arxiv.2212.05154
 - Design and Development of Pipe inspection Snake Locomotion Robot | 硬件与防爆 | https://doi.org/10.1109/icpects56089.2022.10047028
 - Vision-based Dynamic Gait Stair Climbing Algorithm for Quadruped Robot | 小脑与运动控制 | https://doi.org/10.1109/robio55434.2022.10011934
 - Convolutional Auto-Encoder and Independent Component Analysis Based Automatic Place Recognition for Moving Robot in Invariant Season Condition | 感知建图与导航 | https://doi.org/10.1007/s44230-022-00013-z
@@ -1125,6 +1159,7 @@
 - Deformation-Driven Closed-Chain Soft Mobile Robot Aimed for Rolling and Climbing Locomotion | 硬件与防爆 | https://doi.org/10.1109/lra.2022.3191798
 - Legged locomotion over irregular terrains: state of the art of human and robot performance | 小脑与运动控制 | https://doi.org/10.1088/1748-3190/ac92b3
 - Heterogeneous robots coordination for industrial plant inspection and evaluation at World Robot Summit 2020 | 特种应用与产品 | https://doi.org/10.1080/01691864.2022.2111230
+- Modeling of 2R Planar Dumbbell Stacker Robot Locomotion Using Force Control for Gripper Dexterous Manipulation | 小脑与运动控制 | https://doi.org/10.3390/computation10090143
 - Traversability analysis with vision and terrain probing for safe legged robot navigation | 感知建图与导航 | https://doi.org/10.3389/frobt.2022.887910
 - Design and Development of Internal Pipe Inspection Robot | 特种应用与产品 | https://doi.org/10.24321/2454.8650.202202
 - Visual navigation system for generator stator wedge inspection mobile robot | 感知建图与导航 | https://doi.org/10.1049/ell2.12592
@@ -1191,6 +1226,7 @@
 - Toward Autonomous Mobile Robot Navigation in Early-Stage Crop Growth | 感知建图与导航 | https://doi.org/10.5220/0011265600003271
 - Mobile Robot Autonomous Navigation: A Path Planning Approach | 感知建图与导航 | https://doi.org/10.1016/j.ifacol.2022.07.379
 - A Mobile Sensing System for Future Gas Mapping in Confined Space Using an Olfactory Quadruped Robot | 感知建图与导航 | https://doi.org/10.2139/ssrn.4197688
+- Mutual Relative Localization in Heterogeneous Air-ground Robot Teams | 感知建图与导航 | https://doi.org/10.5220/0011267800003271
 - Modeling and Analysis of a Vibration-Driven Friction-Induced Locomotion Robot with Time-Varying Stiffness | 小脑与运动控制 | https://doi.org/10.2139/ssrn.4195812
 - Machine vision based enhanced self-navigation for agricultural mobile robot | 感知建图与导航 | https://doi.org/10.1063/5.0095717
 - Deep Learning Applications in Simultaneous Localization and Mapping | 感知建图与导航 | https://doi.org/10.1088/1742-6596/2181/1/012012
@@ -1201,4 +1237,3 @@
 - Localization of Mobile Robot Aided for Large-Scale Construction Based on Optimized Artificial Landmark Map in Ongoing Scene | 感知建图与导航 | https://doi.org/10.32604/cmes.2022.018004
 - Gait Control Applications on Four Legged Robot | 小脑与运动控制 | https://doi.org/10.54732/jeecs.v6i2.198
 - Thermoelasticity and ArUco marker-based model validation of polymer structure: application to the San Giorgio’s bridge inspection robot | 基础软件与系统 | https://doi.org/10.21014/acta_imeko.v10i4.1148
-- Robust Walking Based on MPC With Viability Guarantees | 小脑与运动控制 | https://doi.org/10.1109/tro.2021.3127388

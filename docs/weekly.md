@@ -1,15 +1,13 @@
 # 特种机器人七日技术简报
 
-生成时间：2026-12-28T08:48:44.479127+00:00
+生成时间：2026-12-29T09:22:53.513588+00:00
 
-最近 7 天首次记录 **111** 条；本轮新增 **0** 条；总库存 **2975** 条。
+最近 7 天首次记录 **107** 条；本轮新增 **0** 条；总库存 **2971** 条。
 
 **注意：**‘七日’按首次入库时间统计，不代表论文发表于最近七天；相关度评分只是初筛优先级，不是成熟度或质量评级。
 
 ## 硬件与防爆
 
-- [Design and Development of Fire Fighting Robot with Live Streaming](https://doi.org/10.46243/jst.2023.v8.i05.pp95-103) | 论文（摘要） | 特种场景直接相关 | 匹配度 71/100
-  - 行业筛选：特种场景直接相关；方向：硬件与防爆；关联：消防与应急救援。来源期刊/会议：Journal of Science and Technology。This project presents the design and development of a firefighting robot equipped with a came（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [RoboChief: A Highly Dynamic Holonomic Robot Platform for Logistics and Multi-Robot Research](https://arxiv.org/abs/2612.38854) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 70/100
   - 行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2612.38854v1 Announce Type: new Abstract: This paper presents RoboChief, a compact, affordable omnidirectional ground robot for a（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 
@@ -42,14 +40,14 @@
   - 行业筛选：特种场景直接相关；方向：小脑与运动控制；关联：野外与特种地形。来源期刊/会议：Journal of Field Robotics。Wheel‐legged biped robots combine the agility of legged robots with the efficiency of wheeled systems（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [From Distributional Operators to Single-Trajectory Simulated Quadruped Control: Online Slow-Jacobian Surrogates and Stratified Experience Replay](https://doi.org/10.5281/zenodo.25455050) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 72/100
   - 行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Zenodo (CERN European Organization for Nuclear Research)。Author's Accepted Manuscript (preprint) accepted for publication in Pr（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
-- [Automating Aircraft Scanning For Inspection With A UAV And Reinforcement Learning Technique](https://doi.org/10.21203/rs.3.rs-1193469/v1) | 论文（摘要） | 特种场景直接相关 | 匹配度 72/100
-  - 行业筛选：特种场景直接相关；方向：小脑与运动控制；关联：工业与能源巡检。Abstract Visual inspections of aircraft exterior surface are usually required in aircraft maintenance routine. It becomes a trend to us（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Koopman global linearization of contact dynamics for robot locomotion and manipulation enables elaborate control](https://doi.org/10.1038/s41467-026-72485-7) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 70/100
   - 行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Nature Communications。Controlling robots that dynamically engage in contact with their environment is a pressing challenge. Whe（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Differentiable evolution of agile agents](https://arxiv.org/abs/2612.39717) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 68/100
   - 行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。arXiv:2612.39717v1 Announce Type: new Abstract: It is usually much easier to compute meaningful policy gradients than meaningful design（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [From Joint Angles to Path: Learning a Forward Dynamics Model of a Quadruped Joint Controller for Planning Around and Under Obstacles](https://doi.org/10.1002/jmar.70010) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 66/100
   - 行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Journal of Mechanisms and Robotics。Recent work on joint controllers for quadruped robots trained via reinforcement learning (RL（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [A Differentiable Stabilization Layer for Blind Quadruped Stair Locomotion](https://arxiv.org/abs/2612.40524) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 65/100
+  - 行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：arXiv。Blind quadruped locomotion has achieved strong robustness through reinforcement learning, but many existing policies rely（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 
 ## 大脑与具身智能
 
@@ -72,27 +70,29 @@
 
 ## 感知建图与导航
 
-- [GEAR Station: Vision-Language-Guided Semantic Waypoint Generation with Metric Grounding for Mobile Robot Navigation](https://doi.org/10.21203/rs.3.rs-11514395/v1) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 76/100
-  - 行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。Abstract Vision-language models (VLMs) support language-conditioned visual target recognition, but their outputs are not necessarily me（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Dynamic Response and LiDAR-Based SLAM Performance of a Rocker–Bogie Mobile Robot for Underground Exploration](https://doi.org/10.3390/robotics0004640817) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 75/100
   - 行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Robotics。Underground mapping robots must localise with LiDAR without satellite positioning. Platforms are compared by mobility （仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [Survey of Visual Simultaneous Localization and Mapping Methods for Quadruped Robots in Intelligent Surveying and Mapping](https://doi.org/10.18494/sam6498) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 73/100
+  - 行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Sensors and Materials。Quadruped robots are emerging as mobile platforms for intelligent surveying and mapping, owing to their s（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Context-adaptive method for determining the waypoint-reaching tolerance of a mobile robot](https://doi.org/10.17586/2226-1494-2026-26-6-1169-1177) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 72/100
   - 行业筛选：可迁移的机器人关键技术；方向：特种应用与产品；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：Scientific and technical journal of information technologies, mechanics and optics。When a mobile robot follows a route defined （仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [TerraPlan: An Agentic Terrain Adaptation Framework for Robot Navigation Across Platforms](https://doi.org/10.48550/arxiv.2612.34900) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 72/100
   - 行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：arXiv。Planners often use LiDAR elevation maps to assess terrain. A shrub can look as tall as a rock, yet pushing through flexib（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
-- [DCTM‐RRT: Distributed and Communication‐Aware Temporal Memory‐Based RRT Exploration for Multi‐AGV in Unknown Environments](https://doi.org/10.1002/rob.70408) | 论文（摘要） | 特种场景直接相关 | 匹配度 71/100
-  - 行业筛选：特种场景直接相关；方向：感知建图与导航；关联：野外与特种地形。来源期刊/会议：Journal of Field Robotics。With the increasing need for multi‐robots to explore unknown regions, the integration of efficient co（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Human‐in‐the‐Loop Swarms: A Bionic Swarm Approach to Real‐World Soil Mapping](https://doi.org/10.1002/aisy.202501218) | 论文（摘要） | 特种场景直接相关 | 匹配度 71/100
   - 行业筛选：特种场景直接相关；方向：感知建图与导航；关联：野外与特种地形。来源期刊/会议：Advanced Intelligent Systems。Swarm and field robotics face significant barriers to real‐world validation due to the high cost a（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Mini Pupper 4 on an obstacle course: Nav2 reports "goal reached" too early](https://discourse.openrobotics.org/t/mini-pupper-4-on-an-obstacle-course-nav2-reports-goal-reached-too-early/61373) | 社区动态 | 可迁移的机器人关键技术 | 匹配度 70/100
   - 行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。Hi everyone, We’ve been getting our small quadruped, Mini Pupper 4, to navigate a mini obstacle course with a little staircase, using a（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 - [Sampling visual SLAM with a wide‐angle camera for legged mobile robots](https://doi.org/10.1049/csy2.12074) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 69/100
   - 行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：IET Cyber-Systems and Robotics。Precise localisation and navigation are the two most important tasks for mobile robots. Visual s（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [Anytime Spatio-Semantic 3D Grounding for Online Navigation](https://arxiv.org/abs/2612.38041) | 论文（摘要） | 可迁移的机器人关键技术 | 匹配度 68/100
+  - 行业筛选：可迁移的机器人关键技术；方向：感知建图与导航；关联：特种机器人共性技术（需核验应用适配性）。来源期刊/会议：arXiv。Safe robot navigation often requires satisfying semantic and spatial constraints disclosed via natural language, beyond t（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 
 ## 特种应用与产品
 
-- [НАПРАВЛЕНИЯ ВНЕДРЕНИЯ СОВРЕМЕННЫХ ЦИФРОВЫХ ТЕХНОЛОГИЙ И РОБОТОТЕХНИЧЕСКИХ КОМПЛЕКСОВ В ДЕЯТЕЛЬНОСТИ МЧС РОССИИ](http://openaccessscience.ru/index.php/ijcse/article/view/1508) | 论文（摘要） | 特种场景直接相关 | 匹配度 71/100
-  - 行业筛选：特种场景直接相关；方向：特种应用与产品；关联：消防与应急救援。来源期刊/会议：Международный журнал информационных технологий и энергоэффективности。Тhe article discusses the directions of implementation and（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [Design and Development of Fire Fighting Robot with Live Streaming](https://doi.org/10.46243/jst.2023.v8.i05.pp95-103) | 论文（摘要） | 特种场景直接相关 | 匹配度 71/100
+  - 行业筛选：特种场景直接相关；方向：硬件与防爆；关联：消防与应急救援。来源期刊/会议：Journal of Science and Technology。This project presents the design and development of a firefighting robot equipped with a came（仅按标题/摘要/仓库简介筛选，未验证实际部署。）
+- [acestarkzip/baekgu](https://github.com/acestarkzip/baekgu) | 代码仓库更新 | 可迁移的机器人关键技术 | 匹配度 68/100
+  - 行业筛选：可迁移的机器人关键技术；方向：小脑与运动控制；关联：特种机器人共性技术（需核验应用适配性）。BAEKGU (백구) — A Korean open-source quadruped robot based on Yertle, developed by SSS Robotics for Physical AI, ROS 2, Isaac Sim, Isaac （仅按标题/摘要/仓库简介筛选，未验证实际部署。）
 
 ## 采集状态
 

@@ -2,22 +2,22 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2975；出现一项或以上疑点：1428。
+总资源：2971；出现一项或以上疑点：1425。
 
 ## 分类数量
 
-- 感知建图与导航: 987
-- 小脑与运动控制: 844
-- 基础软件与系统: 420
-- 大脑与具身智能: 271
-- 特种应用与产品: 236
-- 硬件与防爆: 217
+- 感知建图与导航: 986
+- 小脑与运动控制: 843
+- 基础软件与系统: 418
+- 大脑与具身智能: 272
+- 特种应用与产品: 238
+- 硬件与防爆: 214
 
 ## 疑点分布
 
 - EXISTING_REVIEW: 1311
 - THIN_ABSTRACT: 185
-- HW_NO_EVIDENCE: 45
+- HW_NO_EVIDENCE: 44
 - SOFT_ALGORITHM: 25
 - HW_ALGORITHM: 12
 - BRAIN_POLICY_REVIEW: 9
@@ -28,9 +28,11 @@
 ## 重点疑点逐篇示例
 
 ### EXISTING_REVIEW（1311 条）
+- drtikov/microbrainsforagents | 当前：基础软件与系统 | 建议：待复核 | https://github.com/drtikov/microbrainsforagents
+- acestarkzip/baekgu | 当前：特种应用与产品 | 建议：待复核 | https://github.com/acestarkzip/baekgu
+- survive-in-night/SteadyBot | 当前：基础软件与系统 | 建议：待复核 | https://github.com/survive-in-night/SteadyBot
 - chenbinzhiegg/DDT_Lab_EGG | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/chenbinzhiegg/DDT_Lab_EGG
 - Richard-2718/isaaclab-robot-rl-reproductions | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/Richard-2718/isaaclab-robot-rl-reproductions
-- survive-in-night/SteadyBot | 当前：基础软件与系统 | 建议：待复核 | https://github.com/survive-in-night/SteadyBot
 - Tahsinnazar/TerraWalkDogRobAI | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/Tahsinnazar/TerraWalkDogRobAI
 - Jokejoker-designer/real2dsim | 当前：基础软件与系统 | 建议：待复核 | https://github.com/Jokejoker-designer/real2dsim
 - wei-hsuan-cheng/legged_robot_teleop | 当前：基础软件与系统 | 建议：待复核 | https://github.com/wei-hsuan-cheng/legged_robot_teleop
@@ -38,8 +40,6 @@
 - Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.13137
 - NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.40204
 - LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.40699
-- DFM-VLA: Iterative Action Refinement for Robot Manipulation via Discrete Flow Matching | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2603.26320
-- PiP-X revisited: Online global feedback motion planning in dynamic workspaces using forward reachable funnels | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.40079
 ### THIN_ABSTRACT（185 条）
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation | 当前：感知建图与导航 | 建议：待复核 | https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation
@@ -53,7 +53,7 @@
 - jinyang-ops/go2-sim-test-bench | 当前：基础软件与系统 | 建议：待复核 | https://github.com/jinyang-ops/go2-sim-test-bench
 - sujaypaul27/Firefighting-Robot-AquaFlare | 当前：特种应用与产品 | 建议：待复核 | https://github.com/sujaypaul27/Firefighting-Robot-AquaFlare
 - coverMoon/quadruped_control | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/coverMoon/quadruped_control
-### HW_NO_EVIDENCE（45 条）
+### HW_NO_EVIDENCE（44 条）
 - nacibulkeCZ/bricq | 当前：硬件与防爆 | 建议：待复核 | https://github.com/nacibulkeCZ/bricq
 - aghasalim/electroclimb | 当前：硬件与防爆 | 建议：待复核 | https://github.com/aghasalim/electroclimb
 - Design and Development of a Modular Pipe-Inspection Robot with Interchangeable Locomotion Systems | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.54327/set2027/v7.i1.433
