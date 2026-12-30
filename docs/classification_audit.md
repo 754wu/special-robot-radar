@@ -2,22 +2,22 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2971；出现一项或以上疑点：1425。
+总资源：2996；出现一项或以上疑点：1432。
 
 ## 分类数量
 
-- 感知建图与导航: 986
-- 小脑与运动控制: 843
-- 基础软件与系统: 418
-- 大脑与具身智能: 272
-- 特种应用与产品: 238
-- 硬件与防爆: 214
+- 感知建图与导航: 989
+- 小脑与运动控制: 857
+- 基础软件与系统: 420
+- 大脑与具身智能: 274
+- 特种应用与产品: 240
+- 硬件与防爆: 216
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1311
-- THIN_ABSTRACT: 185
-- HW_NO_EVIDENCE: 44
+- EXISTING_REVIEW: 1319
+- THIN_ABSTRACT: 184
+- HW_NO_EVIDENCE: 43
 - SOFT_ALGORITHM: 25
 - HW_ALGORITHM: 12
 - BRAIN_POLICY_REVIEW: 9
@@ -27,20 +27,20 @@
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1311 条）
+### EXISTING_REVIEW（1319 条）
+- jpyaaa3/elesim | 当前：特种应用与产品 | 建议：待复核 | https://github.com/jpyaaa3/elesim
+- shanzhetong/tron1-rl-getup | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/shanzhetong/tron1-rl-getup
+- Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.24290
+- SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.45878
+- Accelerating World Action Models at Test Time via Parallel Sampling | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.46000
+- CharmHand: Camera-Space Hand Reconstruction via Anatomical Region Modeling | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.46540
+- CompWorld: Compositional Action Control for Video World Models | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.46951
+- Runtime policy changes: Where should mission revalidation live in a ROS 2 architecture? | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/runtime-policy-changes-where-should-mission-revalidation-live-in-a-ros-2-architecture/61584
 - drtikov/microbrainsforagents | 当前：基础软件与系统 | 建议：待复核 | https://github.com/drtikov/microbrainsforagents
 - acestarkzip/baekgu | 当前：特种应用与产品 | 建议：待复核 | https://github.com/acestarkzip/baekgu
 - survive-in-night/SteadyBot | 当前：基础软件与系统 | 建议：待复核 | https://github.com/survive-in-night/SteadyBot
 - chenbinzhiegg/DDT_Lab_EGG | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/chenbinzhiegg/DDT_Lab_EGG
-- Richard-2718/isaaclab-robot-rl-reproductions | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/Richard-2718/isaaclab-robot-rl-reproductions
-- Tahsinnazar/TerraWalkDogRobAI | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/Tahsinnazar/TerraWalkDogRobAI
-- Jokejoker-designer/real2dsim | 当前：基础软件与系统 | 建议：待复核 | https://github.com/Jokejoker-designer/real2dsim
-- wei-hsuan-cheng/legged_robot_teleop | 当前：基础软件与系统 | 建议：待复核 | https://github.com/wei-hsuan-cheng/legged_robot_teleop
-- CountryRat/wl-vmc-rl | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/CountryRat/wl-vmc-rl
-- Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.13137
-- NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.40204
-- LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning | 当前：基础软件与系统 | 建议：待复核 | https://arxiv.org/abs/2612.40699
-### THIN_ABSTRACT（185 条）
+### THIN_ABSTRACT（184 条）
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation | 当前：感知建图与导航 | 建议：待复核 | https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation
 - rajagopal95/bumpy_ws | 当前：基础软件与系统 | 建议：待复核 | https://github.com/rajagopal95/bumpy_ws
@@ -53,7 +53,7 @@
 - jinyang-ops/go2-sim-test-bench | 当前：基础软件与系统 | 建议：待复核 | https://github.com/jinyang-ops/go2-sim-test-bench
 - sujaypaul27/Firefighting-Robot-AquaFlare | 当前：特种应用与产品 | 建议：待复核 | https://github.com/sujaypaul27/Firefighting-Robot-AquaFlare
 - coverMoon/quadruped_control | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/coverMoon/quadruped_control
-### HW_NO_EVIDENCE（44 条）
+### HW_NO_EVIDENCE（43 条）
 - nacibulkeCZ/bricq | 当前：硬件与防爆 | 建议：待复核 | https://github.com/nacibulkeCZ/bricq
 - aghasalim/electroclimb | 当前：硬件与防爆 | 建议：待复核 | https://github.com/aghasalim/electroclimb
 - Design and Development of a Modular Pipe-Inspection Robot with Interchangeable Locomotion Systems | 当前：硬件与防爆 | 建议：待复核 | https://doi.org/10.54327/set2027/v7.i1.433
