@@ -2,20 +2,20 @@
 
 本表对每条已入库资源扫描标题、摘要及现有分类；疑点不等于确证错分。
 
-总资源：2996；出现一项或以上疑点：1432。
+总资源：3029；出现一项或以上疑点：1457。
 
 ## 分类数量
 
-- 感知建图与导航: 989
-- 小脑与运动控制: 857
-- 基础软件与系统: 420
-- 大脑与具身智能: 274
-- 特种应用与产品: 240
-- 硬件与防爆: 216
+- 感知建图与导航: 993
+- 小脑与运动控制: 870
+- 基础软件与系统: 431
+- 大脑与具身智能: 279
+- 特种应用与产品: 241
+- 硬件与防爆: 215
 
 ## 疑点分布
 
-- EXISTING_REVIEW: 1319
+- EXISTING_REVIEW: 1345
 - THIN_ABSTRACT: 184
 - HW_NO_EVIDENCE: 43
 - SOFT_ALGORITHM: 25
@@ -27,19 +27,19 @@
 
 ## 重点疑点逐篇示例
 
-### EXISTING_REVIEW（1319 条）
+### EXISTING_REVIEW（1345 条）
 - jpyaaa3/elesim | 当前：特种应用与产品 | 建议：待复核 | https://github.com/jpyaaa3/elesim
-- shanzhetong/tron1-rl-getup | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/shanzhetong/tron1-rl-getup
-- Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.24290
-- SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents | 当前：小脑与运动控制 | 建议：待复核 | https://arxiv.org/abs/2612.45878
-- Accelerating World Action Models at Test Time via Parallel Sampling | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.46000
-- CharmHand: Camera-Space Hand Reconstruction via Anatomical Region Modeling | 当前：感知建图与导航 | 建议：待复核 | https://arxiv.org/abs/2612.46540
-- CompWorld: Compositional Action Control for Video World Models | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.46951
-- Runtime policy changes: Where should mission revalidation live in a ROS 2 architecture? | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/runtime-policy-changes-where-should-mission-revalidation-live-in-a-ros-2-architecture/61584
-- drtikov/microbrainsforagents | 当前：基础软件与系统 | 建议：待复核 | https://github.com/drtikov/microbrainsforagents
-- acestarkzip/baekgu | 当前：特种应用与产品 | 建议：待复核 | https://github.com/acestarkzip/baekgu
-- survive-in-night/SteadyBot | 当前：基础软件与系统 | 建议：待复核 | https://github.com/survive-in-night/SteadyBot
-- chenbinzhiegg/DDT_Lab_EGG | 当前：小脑与运动控制 | 建议：待复核 | https://github.com/chenbinzhiegg/DDT_Lab_EGG
+- What Physics Do Embodied In-Context Learners Infer from Demonstrations? | 当前：大脑与具身智能 | 建议：待复核 | https://arxiv.org/abs/2612.42983
+- Seeking Robotics Mentorship and Technical Collaboration. | 当前：特种应用与产品 | 建议：待复核 | https://discourse.openrobotics.org/t/seeking-robotics-mentorship-and-technical-collaboration/61665
+- itwalks: check if a legged robot walks, and which servos it needs, before building it | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/itwalks-check-if-a-legged-robot-walks-and-which-servos-it-needs-before-building-it/61663
+- I built a small ROS-like stack in C++20 to understand ROS 2 better | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/i-built-a-small-ros-like-stack-in-c-20-to-understand-ros-2-better/61661
+- Six-wheel rover with a robotic arm in ROS 2 Jazzy and Gazebo Harmonic (demo video) | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/six-wheel-rover-with-a-robotic-arm-in-ros-2-jazzy-and-gazebo-harmonic-demo-video/61660
+- Rejecting false surfaces in passive-stereo TSDF maps: results on ETH3D and EuRoC | 当前：感知建图与导航 | 建议：待复核 | https://discourse.openrobotics.org/t/rejecting-false-surfaces-in-passive-stereo-tsdf-maps-results-on-eth3d-and-euroc/61654
+- Open-Source MIT ROS 2 Drivers (10 Packages), Calibrated URDFs & 6-DOF Manipulator SDK for Modular Mobile Bases | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/open-source-mit-ros-2-drivers-10-packages-calibrated-urdfs-6-dof-manipulator-sdk-for-modular-mobile-bases/61649
+- DO Fleet v1.0: Open-source multi-brand robot traffic control & battery handoff (ROS 2 + VDA5050) | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/do-fleet-v1-0-open-source-multi-brand-robot-traffic-control-battery-handoff-ros-2-vda5050/61647
+- Robotics Wiki: open robots, parts and ROS 2 software in one place. What is wrong in it? | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/robotics-wiki-open-robots-parts-and-ros-2-software-in-one-place-what-is-wrong-in-it/61646
+- ros_trace package | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/ros-trace-package/61643
+- I need some guidance regarding GSoc | 当前：基础软件与系统 | 建议：待复核 | https://discourse.openrobotics.org/t/i-need-some-guidance-regarding-gsoc/61640
 ### THIN_ABSTRACT（184 条）
 - YueBit/robodiag-harness | 当前：基础软件与系统 | 建议：待复核 | https://github.com/YueBit/robodiag-harness
 - youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation | 当前：感知建图与导航 | 建议：待复核 | https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation
