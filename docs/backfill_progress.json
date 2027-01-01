@@ -1591,6 +1591,25 @@
     "Crossref|robot vision language action model|2021-12-31|2021-12-31": "2026-12-31T07:57:58.083438+00:00",
     "Crossref|robot llm task planning|2021-12-31|2021-12-31": "2026-12-31T07:57:58.083438+00:00",
     "Crossref|agentic vision language navigation|2021-12-31|2021-12-31": "2026-12-31T07:57:58.083438+00:00",
-    "Crossref|quadruped robot|2021-12-31|2021-12-31": "2026-12-31T07:57:58.083438+00:00"
+    "Crossref|quadruped robot|2021-12-31|2021-12-31": "2026-12-31T07:57:58.083438+00:00",
+    "OpenAlex|embodied robot agent|2026-01-01|2026-06-30": "2027-01-01T08:11:54.301024+00:00",
+    "OpenAlex|embodied robot agent|2026-07-01|2026-12-31": "2027-01-01T08:11:54.301024+00:00",
+    "OpenAlex|agentic vision language navigation|2026-01-01|2026-06-30": "2027-01-01T08:11:54.301024+00:00",
+    "OpenAlex|agentic vision language navigation|2026-07-01|2026-12-31": "2027-01-01T08:11:54.301024+00:00",
+    "OpenAlex|vision language action robot|2026-01-01|2026-06-30": "2027-01-01T08:11:54.301024+00:00",
+    "OpenAlex|vision language action robot|2026-07-01|2026-12-31": "2027-01-01T08:11:54.301024+00:00",
+    "OpenAlex|robot tool calling skill planning|2026-01-01|2026-06-30": "2027-01-01T08:11:54.301024+00:00",
+    "OpenAlex|robot tool calling skill planning|2026-07-01|2026-12-31": "2027-01-01T08:11:54.301024+00:00",
+    "OpenAlex|robot long term memory reasoning|2026-01-01|2026-06-30": "2027-01-01T08:11:54.301024+00:00",
+    "OpenAlex|robot long term memory reasoning|2026-07-01|2026-12-31": "2027-01-01T08:11:54.301024+00:00",
+    "OpenAlex|collaborative vision language navigation|2026-01-01|2026-06-30": "2027-01-01T08:11:54.301024+00:00",
+    "OpenAlex|collaborative vision language navigation|2026-07-01|2026-12-31": "2027-01-01T08:11:54.301024+00:00",
+    "OpenAlex|quadruped robot|2026-01-01|2026-06-30": "2027-01-01T08:11:54.301024+00:00",
+    "OpenAlex|quadruped robot|2026-07-01|2026-12-31": "2027-01-01T08:11:54.301024+00:00",
+    "Crossref|embodied robot agent|2026-01-01|2026-06-30": "2027-01-01T08:11:54.301024+00:00",
+    "Crossref|embodied robot agent|2026-07-01|2026-12-31": "2027-01-01T08:11:54.301024+00:00",
+    "Crossref|robot vision language action model|2026-01-01|2026-06-30": "2027-01-01T08:11:54.301024+00:00",
+    "Crossref|robot vision language action model|2026-07-01|2026-12-31": "2027-01-01T08:11:54.301024+00:00",
+    "Crossref|robot llm task planning|2026-01-01|2026-06-30": "2027-01-01T08:11:54.301024+00:00"
   }
 }
